@@ -1,0 +1,13 @@
+{
+  "ClientServicePort": "8021",
+  "GatewayBaseURL": "https://dwar1.gims.gov.in/v2/api",
+  "ClientID": "7d2f6e31-bb9a-45a2-bb60-2cc2523d01ea",
+  "ClientSecret": "4a287a3ad88b7b73e20ea22ec00073d8",
+  "HMACKey": "a56064635140201deaaa19293ea33cf2a275a43fc262290632afa3d7d9c27f32",
+  "DebugMode": true,
+  "DisableCache": false,
+  "MaxFileSize": 52428800,
+  "HttpUploadBaseURL": "http://localhost/yuva",
+  "FileShareTimeOut": 1,
+  "MultiTenantClient": false
+}

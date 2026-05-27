@@ -1,0 +1,155 @@
+﻿<%@ Master Language="VB" AutoEventWireup="false" CodeBehind="Site_old.Master.vb" Inherits="CMScholarship.Site" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<head runat="server">
+    <title>Mukhyamantri Yuva Swavalamban Yojana</title>
+    <meta http-equiv="Expires" content="0">
+    <meta http-equiv="Cache-Control" content="no-cache">
+    <meta http-equiv="Pragma" content="no-cache">
+    <noscript>
+        <div style="font-size: 25px; top: 0px; left: 0px; color: White; width: 100%; height: 100%;
+            position: absolute; background-color: #000000; opacity: 0.7; vertical-align: middle;
+            padding-top: 300px; text-align: center; z-index: 1005;">
+            Javascript is disabled.<br />
+            Please Enable browser javascript first and then hit F5.
+        </div>
+    </noscript>
+    <link href="~/Styles/Site.css" rel="stylesheet" type="text/css" />
+    <link href="Styles/Manualy_site/style.css" rel="stylesheet" type="text/css" />
+    <link href="Styles/Manualy_site/cms.css" rel="stylesheet" type="text/css" />
+    <%-- <link id="Link1" runat="server" rel="shortcut icon" href="~/image/logo.ico" type="image/x-icon" />
+    <link id="Link2" runat="server" rel="icon" href="~/image/logo.ico" type="image/ico" />
+    --%>
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form runat="server" method="post" autocomplete="off" autocompletetype="disabled" > 
+    <div class="page" style="background-color: #F6F0ED">
+        <div class="header">
+            <div class="title" style="height: 100px">
+                <asp:Image ID="Image1" runat="server" ImageUrl="./Images/CMSTitle3.jpg"></asp:Image>
+                <%--                <h1>
+                    CMScholarship
+                </h1>--%>
+            </div>
+            <%--  <div class="loginDisplay">
+                <asp:LinkButton ID="btn_logout" runat="server">Logout</asp:LinkButton>
+               <asp:LoginView ID="HeadLoginView" runat="server" EnableViewState="false">
+                    <AnonymousTemplate>
+                        [ <a href="~/Account/Login.aspx" ID="HeadLoginStatus" runat="server">Log In</a> ]
+                    </AnonymousTemplate>
+                    <LoggedInTemplate>
+                        Welcome <span class="bold"><asp:LoginName ID="HeadLoginName" runat="server" /></span>!
+                        [ <asp:LoginStatus ID="HeadLoginStatus" runat="server" LogoutAction="Redirect" LogoutText="Log Out" LogoutPageUrl="~/"/> ]
+                    </LoggedInTemplate>
+                </asp:LoginView> 
+            </div>--%>
+            <div class="clear hideSkiplink" dir="ltr" runat="server" id="menu">
+                <asp:Menu ID="NavigationMenu" runat="server" CssClass="menu" EnableViewState="false"
+                    IncludeStyleBlock="false" Orientation="Horizontal" Width="100%" RenderingMode="List"
+                    SkipLinkText="">
+                    <Items>
+                        <%--  <asp:MenuItem Text="Bank Loan Application" Value="Bank Loan Application" NavigateUrl="~/frm_BnkLoanApplication.aspx">
+                        </asp:MenuItem>--%>
+                <%--        <asp:MenuItem NavigateUrl="~/frm_stu_Registration.aspx" Text="Application" />
+                        <asp:MenuItem Text="Admission Entry" Value="Admission Entry" NavigateUrl="~/Frm_Admission.aspx">
+                        </asp:MenuItem>--%>
+                          <asp:MenuItem NavigateUrl="~/frm_stu_Reg.aspx" Text="Application" />
+                        <asp:MenuItem Text="Admission Entry" Value="Admission Entry" NavigateUrl="~/Frm_Adm.aspx">
+                        </asp:MenuItem>
+
+                        <asp:MenuItem NavigateUrl="~/Frm_Scan_document.aspx" Text="Scan Document" />
+                        <asp:MenuItem Text="Action">
+                            <asp:MenuItem NavigateUrl="~/Frm_Lock_application.aspx" Text="Lock Application" />
+                            <asp:MenuItem NavigateUrl="~/Frm_print.aspx" Value="print" Text="Print Application"
+                                Target="_blank" />
+                        </asp:MenuItem>
+                    <%--    <asp:MenuItem NavigateUrl="~/frm_stu_status.aspx" Text="Status" Value="Status">
+                        </asp:MenuItem>--%>
+                             <asp:MenuItem NavigateUrl="~/Frm_unlock_bystu.aspx" Text="Unlock Application" Value="Unlock Application">
+                        </asp:MenuItem>
+                        <asp:MenuItem Text="Logout" Value="Logout"></asp:MenuItem>
+
+                        <asp:MenuItem NavigateUrl="~/Frm_Reg_Entry.aspx" Text="Back" Value="Back">
+                        </asp:MenuItem>
+
+
+                    </Items>
+                </asp:Menu>
+            </div>
+        </div>
+   <%--      <table>
+        <tr>
+        <td>
+            <asp:Label ID="Lbl_spec_remarks" runat="server" Text=""  ForeColor="Red" ></asp:Label>
+        </td>
+        </tr>
+        </table>--%>
+        <div class="main" style="padding: 0px; margin: 0px; background-color: #F6F0ED" >
+            <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+        </div>
+        <div class="footer">
+
+       
+            <table style="width: 100%;" border="0">
+                <tbody>
+             <%--       <tr>
+                        <td style="width: 100%; text-align: center; color: #fff;">
+                            Contact Us:Knowledge Consortium of Gujarat,Opp:PRL,Nr:L.D.College of Engineering,Navrangpura,Ahmedabad.
+                          
+
+                        </td>
+                    </tr>--%>
+              <%--      <tr>
+                        <td style="width: 100%; text-align: center; color: #fff;">
+                            <strong>E-mail: mysygujarat2016@gmail.com Help Line No.(079-26566000)</strong>
+                        </td>
+                    </tr>--%>
+          <%--                   <tr>
+                        <td style="width: 100%; text-align: center; color: #fff;">
+                            <strong><img alt="" src="image/nunew_e0.gif" style="height: 10px;
+                                                width: 20px; vertical-align: middle" />એમવાયએસવાય ફ્રેશ અને રીન્યુઅલ અરજી તથા વેરીફીકેશન કરવાની છેલ્લી તારીખ 31/01/2019 રાખવામાં આવેલ છે.</strong>
+                        </td>
+                    </tr>
+                             <tr>
+                        <td style="width: 100%; text-align: center; color: #fff;">
+                            <strong><img alt="" src="image/nunew_e0.gif" style="height: 10px;
+                                                width: 20px; vertical-align: middle" />Last date for MYSY Fresh(New) and Renewal Application and Help center verification date is extended to 31/01/2019.</strong>
+                        </td>
+                    </tr>--%>
+                          <tr>
+                        <td style="width: 100%; text-align: center; color: #fff;">
+                            <strong>MYSY helpline numbers: 079-26566000,7043333181  (10:30 AM to 01:00 PM & 02:00 PM to 06:00 PM) </strong>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="width: 100%; text-align: center; color: #fff;">
+                        <asp:HyperLink ID="hl_contact" runat="server" NavigateUrl="~/Frm_Stu_contact.aspx">Contact Us</asp:HyperLink>
+                        &nbsp;</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <strong>Contact KCG only for payment query on Tuesday and Friday (3:00 PM to 06:00 PM)</strong>
+
+                        </td>
+
+                    </tr>
+                    <tr>
+                        <td style="width: 100%; text-align: center; color: #fff;">
+                            Designed, Developed &amp; Hosted by : <a href="http://www.guj.nic.in" target="_blank">
+                                National Informatics Centre, Gujarat State Centre </a>- All Rights Reserved     
+                            <asp:LinkButton ID="lnkPrvcy" runat="server">Privacy Policy</asp:LinkButton>
+
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="clear">
+        </div>
+    </div>
+    </form>
+</body>
+</html>

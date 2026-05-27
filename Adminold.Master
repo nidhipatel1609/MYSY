@@ -1,0 +1,326 @@
+﻿<%@ Master Language="VB" AutoEventWireup="false" CodeBehind="Adminold.Master.vb" Inherits="CMScholarship.Admin" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title>Mukhyamantri Yuva Swavalamban Yojana</title>
+    <link href="Styles/Manualy_site/style.css" rel="stylesheet" type="text/css" />
+    <link href="Styles/Manualy_site/cms.css" rel="stylesheet" type="text/css" />
+    <link href="~/Styles/Site.css" rel="stylesheet" type="text/css" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="Form1" runat="server" method="post" autocomplete="off"  >
+    <div class="page">
+        <div class="header">
+                 <div class="title" style="height: 100px" >
+                <asp:Image ID="Image1" runat="server" ImageUrl="~/Images/CMSTitle3.jpg"></asp:Image>
+
+
+            </div>
+      <%--      <div style="background-image: url(../Images/CMSTitle3.jpg); height: 100px;  "  align="left"
+                >
+              
+                <br />
+                <br />
+                <br />
+                <br />
+                <br />
+              <br />
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <asp:Label 
+                    ID="Admin_year" runat="server" Text="Scholarship Year-2015" Font-Bold="True"
+                    ForeColor="#F6BD02" Font-Size="Medium" Font-Italic="True" 
+                    Font-Strikeout="False"></asp:Label>
+            </div>--%>
+            <%--  <div id="nav" runat="server" clientidmode="Static" style="float: left">
+            </div>--%>
+            <div class="clear hideSkiplink" dir="ltr" runat="server" id="menu">
+                <asp:Menu ID="NavigationMenu" runat="server" CssClass="menu" EnableViewState="false"
+                    IncludeStyleBlock="false" Orientation="Horizontal" RenderingMode="List" SkipLinkText=""
+                    ClientIDMode="Static">
+                    <Items>
+                        <%--  <asp:MenuItem Text="Bank Loan Application" Value="Bank Loan Application" NavigateUrl="~/frm_BnkLoanApplication.aspx">
+                        </asp:MenuItem>--%>
+                        <%--  <asp:MenuItem NavigateUrl="~/Frm_Bnk_Verification.aspx" Text="Bank Varification" />--%>
+                        <%--  <asp:MenuItem NavigateUrl="" Text="Final Verification" />
+                        <asp:MenuItem NavigateUrl="~/Frm_Reset_Passwrd.aspx" Text="Reset Password" Value="Reset Password">
+                        </asp:MenuItem>--%>
+                        <asp:MenuItem NavigateUrl="~/uni_hod_home.aspx" Text="Home" Value="Home"></asp:MenuItem>
+                        <asp:MenuItem Text="University user" Value="University user" Selectable="False">
+                            <asp:MenuItem NavigateUrl="~/uni_update_enroll.aspx" Text="Update Enroll" Value="Update Enroll">
+                            </asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/uni_lock.aspx" Text="Update lock" Value="Update lock">
+                            </asp:MenuItem>
+                        </asp:MenuItem>
+                        <asp:MenuItem Selectable="False" Text="KCG" Value="KCG">
+                            <%--<asp:MenuItem NavigateUrl="~/Frm_helpcenter_stuwise.aspx" Text="Individual Document Reconcile"
+                                Value="Individual Document Reconcile"></asp:MenuItem>
+                            <asp:MenuItem Text="Bulk Document Reconcile"
+                                Value="Bulk Document Reconcile" Selectable="False">
+                                <asp:MenuItem NavigateUrl="~/Frm_helpcenter.aspx" Text="Fresh Applications" 
+                                    Value="Fresh Applications"></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/Frm_helpcenter_ren.aspx" 
+                                    Text="Renewal Applications" Value="Renewal Applications"></asp:MenuItem>
+                            </asp:MenuItem>--%>
+                            <asp:MenuItem NavigateUrl="~/Rpt_phase.aspx" Text="Phase report" 
+                                Value="Phase report"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/frm_bank_list.aspx" Text="List for Bank" Value="List for Bank">
+                            </asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Frm_send_phase_tobank.aspx" 
+                                Text="Send phase to bank" Value="Send phase to bank"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Frm_bank_reconcile.aspx" Text="Bank Reconcile" Value="Bank Reconcile">
+                            </asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Rpt_datewise_kcg.aspx" 
+                                Text="Datewise reconcile report" Value="Datewise reconcile report">
+                            </asp:MenuItem>
+                            <asp:MenuItem Text="Unlock the application" Value="Unlock the application">
+                                <asp:MenuItem NavigateUrl="~/Frm_Unlock_Student.aspx" Text="Fresh" 
+                                    Value="Fresh"></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/Frm_Unlock_Student_ren.aspx" Text="Renewal" 
+                                    Value="Renewal"></asp:MenuItem>
+                            </asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Rpt_Student_stat.aspx" 
+                                Text="Pending Rejected Report" Value="Pending Rejected Report">
+                            </asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/frm_excel_tran.aspx" Text="Update from excel" 
+                                Value="Update from excel"></asp:MenuItem>
+                             <asp:MenuItem NavigateUrl="~/Frm_Reg_Entry.aspx" Text="Offline Entry" Value="Offline Entry">
+                            </asp:MenuItem>
+                             <asp:MenuItem NavigateUrl="~/Frm_Doc_Verification.aspx" Text="Document Verification"
+                                Value="Document Verification"></asp:MenuItem>
+                              <asp:MenuItem NavigateUrl="~/Frm_Doc_Verification_Ren.aspx" 
+                                Text="Renewal Document Verification" Value="Renewal Document Verification" />
+                            <asp:MenuItem NavigateUrl="~/Rpt_stu_status.aspx" Text="Student Status" Value="Student Status"></asp:MenuItem>
+                        </asp:MenuItem>
+                        <asp:MenuItem Text="Sanction Sahay" Value="Sanction Sahay">
+                            <asp:MenuItem NavigateUrl="~/uni_hod_update.aspx" Text="University wise selection"
+                                Value="University wise selection"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/uni_hod_update_ren.aspx" 
+                                Text="University wise selection Renewal" 
+                                Value="University wise selection Renewal"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Uni_Barcode_insert.aspx" Text="Individual student selection"
+                                Value="Individual student selection"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/frm_create_phase.aspx" Text="Create Phase" Value="Create Phase"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/frm_edit_phase.aspx" Text="Add Phase for KCG" 
+                                Value="Add Phase for KCG"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Rpt_phase.aspx" Text="Phase Report" 
+                                Value="Phase Report"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Rpt_phase_sent.aspx" Text="Sent Phase Report" 
+                                Value="Sent Phase Report"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/frm_add_phase.aspx" Text="Send phase to KCG" 
+                                Value="Send phase to KCG"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Rpt_datewise_hod_lock.aspx" Text="Date wise student lock report"
+                                Value="Date wise student lock report"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Frm_Modify_Record.aspx" Text="Update Record" 
+                                Value="Update Record"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Rpt_Student_stat.aspx" 
+                                Text="Pending Rejected Report" Value="Pending Rejected Report">
+                            </asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/Frm_Doc_Verification.aspx" Text="Document Verification"
+                                Value="Document Verification"></asp:MenuItem>
+                                  <asp:MenuItem NavigateUrl="~/Reports/Frm_Application_Receipt.aspx" 
+                                Text="Acknowledgement Receipt" Value="Acknowledgement Receipt" 
+                                Target="_blank">
+
+                            </asp:MenuItem>
+                                  <asp:MenuItem NavigateUrl="~/Frm_Doc_Verification_Ren.aspx" 
+                                Text="Renewal Document Verification" Value="Renewal Document Verification" />
+                                <asp:MenuItem NavigateUrl="~/Renew/Frm_Application_Receipt_ren.aspx" 
+                                Text="Renewal Acknowledgement Receipt " 
+                                Value="Renewal Acknowledgement Receipt " />
+                        </asp:MenuItem>
+
+                     <%--      <asp:MenuItem Text="Sanction Sahay for operator" Value="Sanction Sahay for operator">
+                            <asp:MenuItem NavigateUrl="~/uni_hod_update.aspx" Text="University wise selection"
+                                Value="University wise selection"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/uni_hod_update_ren.aspx" 
+                                Text="University wise selection Renewal" 
+                                Value="University wise selection Renewal"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Uni_Barcode_insert.aspx" Text="Individual student selection"
+                                Value="Individual student selection"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/frm_create_phase.aspx" Text="Create Phase" Value="Create Phase"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/frm_edit_phase.aspx" Text="Add Phase for KCG" 
+                                Value="Add Phase for KCG"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Rpt_phase.aspx" Text="Phase Report" 
+                                Value="Phase Report"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Rpt_phase_sent.aspx" Text="Sent Phase Report" 
+                                Value="Sent Phase Report"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/frm_add_phase.aspx" Text="Send phase to KCG" 
+                                Value="Send phase to KCG"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Rpt_datewise_hod_lock.aspx" Text="Date wise student lock report"
+                                Value="Date wise student lock report"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Frm_Modify_Record.aspx" Text="Update Record" 
+                                Value="Update Record"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Rpt_Student_stat.aspx" 
+                                Text="Pending Rejected Report" Value="Pending Rejected Report">
+                            </asp:MenuItem>
+                        </asp:MenuItem>
+--%>
+          <%--              <asp:MenuItem NavigateUrl="~/Frm_sahay_verification_sheet.aspx" Text="Verification Sheet"
+                            Value="Verification Sheet"></asp:MenuItem>--%>
+                        <asp:MenuItem Text="Help Center" Value="Help Center">
+                            <asp:MenuItem NavigateUrl="~/frm_stu_det.aspx" Text="Check Percentage/Percentile" Value="Check Percentage/Percentile"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Frm_Doc_Verification.aspx" Text="Document Verification"
+                                Value="Document Verification"></asp:MenuItem>
+                                  <asp:MenuItem NavigateUrl="~/Reports/Frm_Application_Receipt.aspx" 
+                                Text="Acknowledgement Receipt" Value="Acknowledgement Receipt" 
+                                Target="_blank">
+                            </asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Frm_Doc_Verification_pen.aspx" Text="Pending Document Verification" Value="Pending Document Verification"></asp:MenuItem>
+                        </asp:MenuItem>
+                        <asp:MenuItem Text="Renewal Help Center" Value="Renewal Help Center" 
+                            Selectable="False" >
+                            <asp:MenuItem NavigateUrl="~/Frm_Doc_Verification_Ren.aspx" 
+                                Text="Renewal Document Verification" Value="Renewal Document Verification" />
+                                <asp:MenuItem NavigateUrl="~/Renew/Frm_Application_Receipt_ren.aspx" 
+                                Text="Renewal Acknowledgement Receipt " 
+                                Value="Renewal Acknowledgement Receipt " />
+                            <asp:MenuItem NavigateUrl="~/Frm_Doc_Verification_Ren_pen.aspx" Text="Pending Renewal Document Verification" Value="Pending Renewal Document Verification"></asp:MenuItem>
+                        </asp:MenuItem>
+                        <asp:MenuItem Text="System Admin">
+                            <%--<asp:MenuItem NavigateUrl="~/Frm_Update_date.aspx" Text="Birth Date Modify" />--%>
+                            <%--<asp:MenuItem NavigateUrl="~/Frm_Update_Gender.aspx" Text="Gender Modify" />--%>
+                            <%--<asp:MenuItem NavigateUrl="~/Frm_Update_Adm_Details.aspx" Text="Admission details update" />--%>
+                            <%-- <asp:MenuItem NavigateUrl="~/Frm_Unlock_Student.aspx" Text="Unlock the application" />--%>
+                            <%--<asp:MenuItem NavigateUrl="~/Frm_Recansile_tag.aspx" Text="Recansile Tag" />--%>
+                            <asp:MenuItem NavigateUrl="~/Frm_Modify_Record.aspx" Text="Update Record"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Frm_Modify_stu_Bank.aspx" 
+                                Text="Update bank details" Value="Update bank details"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Frm_UserWise_App_locked.aspx" Text="Application Locked by Help Centr List">
+                            </asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Frm_stu_block.aspx" Text="Block student application"
+                                Value="Block student application"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Frm_Studata_insert.aspx" Text="Insert studentdata" Value="Insert studentdata">
+                            </asp:MenuItem>
+                        </asp:MenuItem>
+                        <asp:MenuItem Text="MIS Reports" Value="MIS Reports" Selectable="False">
+                            <asp:MenuItem NavigateUrl="~/Rpt_comm_total.aspx" 
+                                Text="Commissionratewise Total" Value="Commissionratewise Total">
+                            </asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/commwise_summery.aspx" Text="Commissionratewise Summary"
+                                Value="Commissionratewise Summary"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Districtwise_Enrollment_Summary.aspx" Text="Universitywise Summary"
+                                Value="Universitywise Summary"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Rpt_Total_count_Application.aspx" Text="Total Application Received"
+                                Value="Total Application Received"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Rpt_Aadhar_Info.aspx" Text="List of missing Aadhaar Number "
+                                Value="List of missing Aadhaar Number "></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Rpt_kcg_commi_stu_report.aspx" Text="Appl verified at Helpcenter (KCG)"
+                                Value="Appl verified at Helpcenter (KCG)"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Rpt_Aadhar_summary.aspx" Text="Summary for pending Aadhaar Number"
+                                Value="Summary for pending Aadhaar Number"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/District_commi_sahay.aspx" Text="District-Departmentwise Sahay Summary"
+                                Value="District-Departmentwise Sahay Summary"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/District_commi_sahay_taluka.aspx" Text="District-Taluka-Departmentwise Sahay Summary" Value="District-Taluka-Departmentwise Sahay Summary"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/category_gender_sahay.aspx" Text="Department-category-genderwise  Sahay Summary" Value="Department-category-genderwise  Sahay Summary"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Rpt_dist_adh_rec_sahay_summery.aspx" Text="Districtwise Aadhaar-Sahay Summary"
+                                Value="Districtwise Aadhar-Sahay Summary"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Rpt_dist_adh_docverfy_sum.aspx" Text="Districtwise Verified student-Aadhaar summary."
+                                Value="Districtwise Verified student-Aadhaar summary."></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Frm_UserWise_App_locked.aspx" 
+                                Text="Helpcenter wise lock summary" Value="Helpcenter wise lock summary">
+                            </asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Rpt_stu_status.aspx" Text="Student Status" 
+                                Value="Student Status"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Rpt_pend_days.aspx" Text="Unprocessed summary" 
+                                Value="Unprocessed summary"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Rpt_month_summary.aspx" Text="Monthly summary" 
+                                Value="Monthly summary"></asp:MenuItem>
+                        </asp:MenuItem>
+                        <asp:MenuItem Text="Reports">
+                            <asp:MenuItem NavigateUrl="~/Rpt_Total_count_Application.aspx" Text="Total Application Received" />
+                            <asp:MenuItem NavigateUrl="~/Rpt_StudentData.aspx" Text="Student Data" />
+                            <asp:MenuItem NavigateUrl="~/Rpt_Appli_Lock_Btw_Datewise.aspx" Text="Application Locked Between Given Dates" />
+                            <%--<asp:MenuItem NavigateUrl="~/Rpt_BankWise.aspx" Text="Bank Wise" />--%>
+                            <asp:MenuItem NavigateUrl="~/Districtwise_Enrollment_Summary.aspx" 
+                                Text="Universitywise Summary" Value="Universitywise Summary"></asp:MenuItem>
+                        </asp:MenuItem>
+                        <asp:MenuItem Text="Update Master" Value="Update Master">
+                            <asp:MenuItem NavigateUrl="~/frm_add_master.aspx" Text="Add University" 
+                                Value="Add University"></asp:MenuItem>
+<asp:MenuItem NavigateUrl="~/frm_add_pmaster_new.aspx" Text="Add Programme" Value="Add Programme"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/frm_add_Pmaster.aspx" Text="Assign Programme" 
+                                Value="Assign Programme"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/frm_add_imaster.aspx" Text="Add Institute" 
+                                Value="Add Institute"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/frm_add_cmaster.aspx" Text="Add Course" 
+                                Value="Add Course"></asp:MenuItem>
+                        </asp:MenuItem>
+                <%--        <asp:MenuItem Text="HIOPERATOR" Value="HIOPERATOR">
+                             <asp:MenuItem NavigateUrl="~/uni_hod_update.aspx" Text="University wise selection"
+                                Value="University wise selection"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/uni_hod_update_ren.aspx" 
+                                Text="University wise selection Renewal" 
+                                Value="University wise selection Renewal"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Uni_Barcode_insert.aspx" Text="Individual student selection"
+                                Value="Individual student selection"></asp:MenuItem>
+                          
+                            </asp:MenuItem>--%>
+                
+       <%--                 <asp:MenuItem Text="HIOFFICER" Value="HIOFFICER">
+                           
+                            <asp:MenuItem NavigateUrl="~/frm_create_phase.aspx" Text="Create Phase" Value="Create Phase"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/frm_edit_phase.aspx" Text="Add Phase for KCG" 
+                                Value="Add Phase for KCG"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Rpt_phase.aspx" Text="Phase Report" 
+                                Value="Phase Report"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Rpt_phase_sent.aspx" Text="Sent Phase Report" 
+                                Value="Sent Phase Report"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/frm_add_phase.aspx" Text="Send phase to KCG" 
+                                Value="Send phase to KCG"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Rpt_datewise_hod_lock.aspx" Text="Date wise student lock report"
+                                Value="Date wise student lock report"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Frm_Modify_Record.aspx" Text="Update Record" 
+                                Value="Update Record"></asp:MenuItem>
+                            <asp:MenuItem NavigateUrl="~/Rpt_Student_stat.aspx" 
+                                Text="Pending Rejected Report" Value="Pending Rejected Report">
+                            </asp:MenuItem>
+                        </asp:MenuItem>--%>
+                        <asp:MenuItem Text="Logout" Value="Logout"></asp:MenuItem>
+                    </Items>
+                </asp:Menu>
+            </div>
+        </div>
+        <div class="main" style="background-color: White; margin-bottom: 0px; margin-top: 0px;
+            width: 100%">
+            <asp:Table ID ="tbluser" runat="server" BackColor ="#FAC001"  Width ="100%" Height ="20px" BorderStyle ="Solid" BorderColor ="#561420" BorderWidth ="1px">
+                <asp:TableRow>
+                    <asp:TableCell HorizontalAlign ="Left" foreColor ="#561420" Font-Bold ="true"  >
+                        <asp:Label ID ="uname" runat ="server"  ></asp:Label>
+
+                    </asp:TableCell>
+                     <asp:TableCell HorizontalAlign ="right" foreColor ="#561420" Font-Bold ="true"  >
+                        <asp:Label ID ="schyr" runat ="server"  ></asp:Label>
+
+                    </asp:TableCell>
+
+                </asp:TableRow>
+
+            </asp:Table>
+            <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+        </div>
+        <div class="footer">
+            <table style="width: 100%;" border="0">
+                <tbody>
+                    <tr>
+                        <td style="width: 100%; text-align: center; color: #fff;">
+                            <%--Contact Us:Phone:079-232XXXX, E-mail:XXXX@XXX.XXX--%>
+                            Contact Us:Knowledge Consortium of Gujarat,Opp:PRL,Nr:L.D.College of Engineering,Navrangpura,Ahmedabad.Contact
+                            No.079-26302067 E-mail: mysygujarat2018@gmail.com
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="width: 100%; text-align: center; color: #fff;">
+                            Designed, Developed &amp; Hosted by : <a href="http://www.guj.nic.in" target="_blank">
+                                National Informatics Centre, Gujarat State Centre </a>- All Rights Reserved®.
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    </form>
+
+</body>
+</html>

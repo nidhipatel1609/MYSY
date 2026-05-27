@@ -1,0 +1,2573 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <SignAssembly>false</SignAssembly>
+    <TargetFrameworkProfile />
+    <UseIISExpress>false</UseIISExpress>
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <Use64BitIISExpress />
+    <UseGlobalApplicationHostFile />
+  </PropertyGroup>
+  <PropertyGroup>
+    <AssemblyOriginatorKeyFile>
+    </AssemblyOriginatorKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <DelaySign>true</DelaySign>
+  </PropertyGroup>
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>
+    </SchemaVersion>
+    <ProjectGuid>{CB9A8D0F-F0B9-44A7-9CD5-CEFD7DE9BF58}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <RootNamespace>CMScholarship</RootNamespace>
+    <AssemblyName>CMScholarship</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <MyType>Custom</MyType>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>4.0</OldToolsVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>CMScholarship.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022,42353,42354,42355</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>CMScholarship.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022,42353,42354,42355</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AjaxControlToolkit, Version=4.1.40412.0, Culture=neutral, PublicKeyToken=28f01b0e84b6d53e, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\AjaxControlToolkit.dll</HintPath>
+    </Reference>
+    <Reference Include="bouncycastle.crypto">
+      <HintPath>..\bouncycastle.crypto.dll</HintPath>
+    </Reference>
+    <Reference Include="CaptchaGen">
+      <HintPath>packages\CaptchaGen.1.0.0\lib\net40\CaptchaGen.dll</HintPath>
+    </Reference>
+    <Reference Include="ClosedXML">
+      <HintPath>..\excelltosql\ReadExcelToGrid\Bin\ClosedXML.dll</HintPath>
+    </Reference>
+    <Reference Include="DocumentFormat.OpenXml">
+      <HintPath>..\excelltosql\ReadExcelToGrid\Bin\DocumentFormat.OpenXml.dll</HintPath>
+    </Reference>
+    <Reference Include="Elmah, Version=1.2.13605.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>DDL\Elmah.dll</HintPath>
+    </Reference>
+    <Reference Include="eScholarship">
+      <HintPath>..\..\eScholarships\eScholarship\bin\eScholarship.dll</HintPath>
+    </Reference>
+    <Reference Include="eScholarship.XmlSerializers, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\eScholarships\eScholarship\bin\eScholarship.XmlSerializers.dll</HintPath>
+    </Reference>
+    <Reference Include="IKVM.AWT.WinForms, Version=8.1.5717.0, Culture=neutral, PublicKeyToken=13235d27fcbfff58, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\IKVM.AWT.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="IKVM.OpenJDK.Beans, Version=8.1.5717.0, Culture=neutral, PublicKeyToken=13235d27fcbfff58, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\IKVM.OpenJDK.Beans.dll</HintPath>
+    </Reference>
+    <Reference Include="IKVM.OpenJDK.Charsets, Version=8.1.5717.0, Culture=neutral, PublicKeyToken=13235d27fcbfff58, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\IKVM.OpenJDK.Charsets.dll</HintPath>
+    </Reference>
+    <Reference Include="IKVM.OpenJDK.Cldrdata, Version=8.1.5717.0, Culture=neutral, PublicKeyToken=13235d27fcbfff58, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\IKVM.OpenJDK.Cldrdata.dll</HintPath>
+    </Reference>
+    <Reference Include="IKVM.OpenJDK.Corba, Version=8.1.5717.0, Culture=neutral, PublicKeyToken=13235d27fcbfff58, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\IKVM.OpenJDK.Corba.dll</HintPath>
+    </Reference>
+    <Reference Include="IKVM.OpenJDK.Core, Version=8.1.5717.0, Culture=neutral, PublicKeyToken=13235d27fcbfff58, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\IKVM.OpenJDK.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="IKVM.OpenJDK.Jdbc, Version=8.1.5717.0, Culture=neutral, PublicKeyToken=13235d27fcbfff58, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\IKVM.OpenJDK.Jdbc.dll</HintPath>
+    </Reference>
+    <Reference Include="IKVM.OpenJDK.Localedata, Version=8.1.5717.0, Culture=neutral, PublicKeyToken=13235d27fcbfff58, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\IKVM.OpenJDK.Localedata.dll</HintPath>
+    </Reference>
+    <Reference Include="IKVM.OpenJDK.Management, Version=8.1.5717.0, Culture=neutral, PublicKeyToken=13235d27fcbfff58, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\IKVM.OpenJDK.Management.dll</HintPath>
+    </Reference>
+    <Reference Include="IKVM.OpenJDK.Media, Version=8.1.5717.0, Culture=neutral, PublicKeyToken=13235d27fcbfff58, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\IKVM.OpenJDK.Media.dll</HintPath>
+    </Reference>
+    <Reference Include="IKVM.OpenJDK.Misc, Version=8.1.5717.0, Culture=neutral, PublicKeyToken=13235d27fcbfff58, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\IKVM.OpenJDK.Misc.dll</HintPath>
+    </Reference>
+    <Reference Include="IKVM.OpenJDK.Naming, Version=8.1.5717.0, Culture=neutral, PublicKeyToken=13235d27fcbfff58, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\IKVM.OpenJDK.Naming.dll</HintPath>
+    </Reference>
+    <Reference Include="IKVM.OpenJDK.Nashorn, Version=8.1.5717.0, Culture=neutral, PublicKeyToken=13235d27fcbfff58, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\IKVM.OpenJDK.Nashorn.dll</HintPath>
+    </Reference>
+    <Reference Include="IKVM.OpenJDK.Remoting, Version=8.1.5717.0, Culture=neutral, PublicKeyToken=13235d27fcbfff58, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\IKVM.OpenJDK.Remoting.dll</HintPath>
+    </Reference>
+    <Reference Include="IKVM.OpenJDK.Security, Version=8.1.5717.0, Culture=neutral, PublicKeyToken=13235d27fcbfff58, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\IKVM.OpenJDK.Security.dll</HintPath>
+    </Reference>
+    <Reference Include="IKVM.OpenJDK.SwingAWT, Version=8.1.5717.0, Culture=neutral, PublicKeyToken=13235d27fcbfff58, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\IKVM.OpenJDK.SwingAWT.dll</HintPath>
+    </Reference>
+    <Reference Include="IKVM.OpenJDK.Text, Version=8.1.5717.0, Culture=neutral, PublicKeyToken=13235d27fcbfff58, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\IKVM.OpenJDK.Text.dll</HintPath>
+    </Reference>
+    <Reference Include="IKVM.OpenJDK.Tools, Version=8.1.5717.0, Culture=neutral, PublicKeyToken=13235d27fcbfff58, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\IKVM.OpenJDK.Tools.dll</HintPath>
+    </Reference>
+    <Reference Include="IKVM.OpenJDK.Util, Version=8.1.5717.0, Culture=neutral, PublicKeyToken=13235d27fcbfff58, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\IKVM.OpenJDK.Util.dll</HintPath>
+    </Reference>
+    <Reference Include="IKVM.OpenJDK.XML.API, Version=8.1.5717.0, Culture=neutral, PublicKeyToken=13235d27fcbfff58, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\IKVM.OpenJDK.XML.API.dll</HintPath>
+    </Reference>
+    <Reference Include="IKVM.OpenJDK.XML.Bind, Version=8.1.5717.0, Culture=neutral, PublicKeyToken=13235d27fcbfff58, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\IKVM.OpenJDK.XML.Bind.dll</HintPath>
+    </Reference>
+    <Reference Include="IKVM.OpenJDK.XML.Crypto, Version=8.1.5717.0, Culture=neutral, PublicKeyToken=13235d27fcbfff58, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\IKVM.OpenJDK.XML.Crypto.dll</HintPath>
+    </Reference>
+    <Reference Include="IKVM.OpenJDK.XML.Parse, Version=8.1.5717.0, Culture=neutral, PublicKeyToken=13235d27fcbfff58, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\IKVM.OpenJDK.XML.Parse.dll</HintPath>
+    </Reference>
+    <Reference Include="IKVM.OpenJDK.XML.Transform, Version=8.1.5717.0, Culture=neutral, PublicKeyToken=13235d27fcbfff58, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\IKVM.OpenJDK.XML.Transform.dll</HintPath>
+    </Reference>
+    <Reference Include="IKVM.OpenJDK.XML.WebServices, Version=8.1.5717.0, Culture=neutral, PublicKeyToken=13235d27fcbfff58, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\IKVM.OpenJDK.XML.WebServices.dll</HintPath>
+    </Reference>
+    <Reference Include="IKVM.OpenJDK.XML.XPath, Version=8.1.5717.0, Culture=neutral, PublicKeyToken=13235d27fcbfff58, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\IKVM.OpenJDK.XML.XPath.dll</HintPath>
+    </Reference>
+    <Reference Include="IKVM.Runtime, Version=8.1.5717.0, Culture=neutral, PublicKeyToken=13235d27fcbfff58, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\IKVM.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="IKVM.Runtime.JNI, Version=8.1.5717.0, Culture=neutral, PublicKeyToken=13235d27fcbfff58, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\IKVM.Runtime.JNI.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.1440.0\lib\net40\Microsoft.ReportViewer.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.DataVisualization, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.1440.0\lib\net40\Microsoft.ReportViewer.DataVisualization.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Design, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.1440.0\lib\net40\Microsoft.ReportViewer.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.ProcessingObjectModel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.1440.0\lib\net40\Microsoft.ReportViewer.ProcessingObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WebDesign, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.1440.0\lib\net40\Microsoft.ReportViewer.WebDesign.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WebForms, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.ReportingServices.ReportViewerControl.WebForms.150.1440.0\lib\net40\Microsoft.ReportViewer.WebForms.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>F:\AAshish_E_drive\project\cmss with\CMS\bin\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.Types, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.SqlServer.Types.14.0.314.76\lib\net40\Microsoft.SqlServer.Types.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=4.5.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>E:\2022_backup\14-11-2022\final Mysy Yuva(with diploma &amp; Scholarship Changes)\Yuva\bin\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="NicSecurity, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\NicSecurity.dll</HintPath>
+    </Reference>
+    <Reference Include="Renci.SshNet, Version=0.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>packages\SSH.NET.2013.1.8\lib\net40\Renci.SshNet.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Net.Http.Formatting, Version=5.2.7.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.AspNet.WebApi.Client.5.2.7\lib\net45\System.Net.Http.Formatting.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.ServiceModel.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Http, Version=5.2.7.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.AspNet.WebApi.Core.5.2.7\lib\net45\System.Web.Http.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Http.WebHost, Version=5.2.7.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.AspNet.WebApi.WebHost.5.2.7\lib\net45\System.Web.Http.WebHost.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Mvc, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="WebControlCaptcha">
+      <HintPath>..\..\eScholarships\eScholarship\bin\WebControlCaptcha.dll</HintPath>
+    </Reference>
+    <Reference Include="Zen.Barcode.Core, Version=2.0.3.0, Culture=neutral, PublicKeyToken=b5ae55aa76d2d9de, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>DDL\Zen.Barcode.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Zen.Barcode.Design, Version=2.0.3.0, Culture=neutral, PublicKeyToken=b5ae55aa76d2d9de, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>DDL\Zen.Barcode.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="Zen.Barcode.Web, Version=2.0.3.0, Culture=neutral, PublicKeyToken=b5ae55aa76d2d9de, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>DDL\Zen.Barcode.Web.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Collections.Specialized" />
+    <Import Include="System.Configuration" />
+    <Import Include="System.Text" />
+    <Import Include="System.Text.RegularExpressions" />
+    <Import Include="System.Web" />
+    <Import Include="System.Web.Caching" />
+    <Import Include="System.Web.SessionState" />
+    <Import Include="System.Web.Security" />
+    <Import Include="System.Web.Profile" />
+    <Import Include="System.Web.UI" />
+    <Import Include="System.Web.UI.WebControls" />
+    <Import Include="System.Web.UI.WebControls.WebParts" />
+    <Import Include="System.Web.UI.HtmlControls" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Aadhar_vault.aspx" />
+    <Content Include="Account_verification_service.asmx" />
+    <Content Include="Additional_payment.aspx" />
+    <Content Include="allocation_report.aspx" />
+    <Content Include="apperror.aspx" />
+    <Content Include="App_Offline1.htm" />
+    <Content Include="BankDoc_verification_pen.aspx" />
+    <Content Include="Bill_details.aspx" />
+    <Content Include="bin\AjaxControlToolkit.dll" />
+    <Content Include="bin\ClosedXML.dll" />
+    <Content Include="bin\CMScholarship.dll" />
+    <Content Include="bin\CMScholarship.pdb" />
+    <Content Include="bin\CMScholarship.xml">
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="bin\Elmah.dll" />
+    <Content Include="bin\Microsoft.ReportViewer.WebForms.dll" />
+    <Content Include="bin\Microsoft.ReportViewer.WinForms.dll" />
+    <Content Include="bin\Newtonsoft.Json.dll" />
+    <Content Include="bin\NicSecurity.dll" />
+    <Content Include="bin\Renci.SshNet.dll" />
+    <Content Include="bin\System.Web.Http.dll" />
+    <Content Include="bin\WebControlCaptcha.dll" />
+    <Content Include="bin\Zen.Barcode.Core.dll" />
+    <Content Include="bin\Zen.Barcode.Design.dll" />
+    <Content Include="bin\Zen.Barcode.Web.dll" />
+    <Content Include="Bulk_pending.aspx" />
+    <Content Include="CaptchaImage.aspx" />
+    <Content Include="category_gender_sahay.aspx" />
+    <Content Include="CMScholarship.Publish.xml">
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="commwise_summery.aspx" />
+    <Content Include="DDL\Elmah.dll" />
+    <Content Include="DDL\Zen.Barcode.Core.dll" />
+    <Content Include="DDL\Zen.Barcode.Design.dll" />
+    <Content Include="DDL\Zen.Barcode.Web.dll" />
+    <Content Include="Districtwise_Enrollment_Summary.aspx" />
+    <Content Include="District_commi_sahay.aspx" />
+    <Content Include="District_commi_sahay_taluka.aspx" />
+    <Content Include="Exceltoxmlaspx.aspx" />
+    <Content Include="frm_aadh_verify.aspx" />
+    <Content Include="frm_activity.aspx" />
+    <Content Include="frm_add_cmaster.aspx" />
+    <Content Include="frm_add_imaster.aspx" />
+    <Content Include="frm_add_master.aspx" />
+    <Content Include="frm_add_phase.aspx" />
+    <Content Include="frm_add_Pmaster.aspx" />
+    <Content Include="frm_add_pmaster_new.aspx" />
+    <Content Include="Frm_Adm.aspx" />
+    <Content Include="Frm_AdminHome.aspx" />
+    <Content Include="frm_admin_inst.aspx" />
+    <Content Include="frm_bank_list.aspx" />
+    <Content Include="Frm_bank_reconcile.aspx" />
+    <Content Include="frm_change_year.aspx" />
+    <Content Include="frm_create_phase.aspx" />
+    <Content Include="frm_debug.aspx" />
+    <Content Include="Frm_Del_Adm.aspx" />
+    <Content Include="Frm_Del_Home.aspx" />
+    <Content Include="Frm_Del_Lock_application.aspx" />
+    <Content Include="Frm_Del_Login.aspx" />
+    <Content Include="Frm_Del_notice.aspx" />
+    <Content Include="Frm_Del_Reg.aspx" />
+    <Content Include="Frm_Del_ren.aspx" />
+    <Content Include="Frm_Del_Scan_document.aspx" />
+    <Content Include="Frm_Doc_Verification.aspx" />
+    <Content Include="Frm_Doc_Verification_pen.aspx" />
+    <Content Include="Frm_Doc_Verification_Ren.aspx" />
+    <Content Include="Frm_Doc_Verification_Ren_pen.aspx" />
+    <Content Include="frm_edit_phase.aspx" />
+    <Content Include="frm_excel_tran.aspx" />
+    <Content Include="Frm_forgotpassword.aspx" />
+    <Content Include="frm_gr.aspx" />
+    <Content Include="Frm_grievance.aspx" />
+    <Content Include="Frm_helpcenter.aspx" />
+    <Content Include="Frm_helpcenter_ren.aspx" />
+    <Content Include="Frm_helpcenter_stuwise.aspx" />
+    <Content Include="Frm_Admin.aspx" />
+    <Content Include="Frm_home.aspx" />
+    <Content Include="Frm_home_del.aspx" />
+    <Content Include="Frm_home_renew.aspx" />
+    <Content Include="frm_it_docs.aspx" />
+    <Content Include="Frm_Lock_application.aspx" />
+    <Content Include="Frm_Lock_application_ren.aspx" />
+    <Content Include="Frm_Modify_Record.aspx" />
+    <Content Include="Frm_Modify_stu_Bank.aspx" />
+    <Content Include="frm_openforgot.aspx" />
+    <Content Include="Frm_open_stat.aspx" />
+    <Content Include="frm_prev_notice.aspx" />
+    <Content Include="Frm_print.aspx" />
+    <Content Include="Frm_print_renew.aspx" />
+    <Content Include="Frm_print_sahay_verification.aspx" />
+    <Content Include="Frm_Renewal_Scan_document.aspx" />
+    <Content Include="Frm_Renewal_Scan_document_oth.aspx" />
+    <Content Include="Frm_Ren_entry.aspx" />
+    <Content Include="Frm_Scan_document.aspx" />
+    <Content Include="Frm_Scan_document_oth.aspx" />
+    <Content Include="frm_send_datafor_bankverification.aspx" />
+    <Content Include="Frm_send_phase_tobank.aspx" />
+    <Content Include="Frm_Studata_insert.aspx" />
+    <Content Include="Frm_stu_block.aspx" />
+    <Content Include="Frm_Stu_contact.aspx" />
+    <Content Include="frm_stu_det.aspx" />
+    <Content Include="frm_stu_docs.aspx" />
+    <Content Include="frm_stu_docs_new.aspx" />
+    <Content Include="frm_stu_doc_list.aspx" />
+    <Content Include="frm_stu_doc_list_prev.aspx" />
+    <Content Include="frm_stu_gr.aspx" />
+    <Content Include="Frm_Stu_Login.aspx" />
+    <Content Include="Frm_Stu_Login_ren.aspx" />
+    <Content Include="frm_stu_notice.aspx" />
+    <Content Include="Frm_stu_off.aspx" />
+    <Content Include="frm_stu_Reg.aspx" />
+    <Content Include="frm_stu_Registration.aspx" />
+    <Content Include="frm_stu_ren.aspx" />
+    <Content Include="frm_stu_Renewal.aspx" />
+    <Content Include="Frm_stu_tot_rej.aspx" />
+    <Content Include="Frm_stu_tot_rej_tech.aspx" />
+    <Content Include="frm_test_pdf.aspx" />
+    <Content Include="Frm_unlock_bystu.aspx" />
+    <Content Include="Frm_unlock_bystu_del.aspx" />
+    <Content Include="Frm_unlock_bystu_ren.aspx" />
+    <Content Include="frm_unlock_phase.aspx">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Frm_Unlock_Student.aspx" />
+    <Content Include="Frm_Unlock_Student_ren.aspx" />
+    <Content Include="Frm_Update_Adm_Details.aspx" />
+    <Content Include="Frm_UserWise_App_locked.aspx" />
+    <Content Include="Generate_batch.aspx" />
+    <Content Include="GenericErrorsPage.aspx" />
+    <Content Include="gims-gateway-cli-srv.exe" />
+    <Content Include="hostel_food.asmx" />
+    <Content Include="HTMLPage1.htm" />
+    <Content Include="HtmlPage1.html" />
+    <Content Include="Images\ap2.jpg" />
+    <Content Include="Images\CMStitle copy.jpg" />
+    <Content Include="Images\CMStitle1.jpg" />
+    <Content Include="Images\CMSTitle3.jpg" />
+    <Content Include="Images\CMSTitle3re.jpg" />
+    <Content Include="Images\CMSTitle4.jpg" />
+    <Content Include="Images\cooltext1549071694.png" />
+    <Content Include="Images\cooltext1549109088.png" />
+    <Content Include="Images\cooltext1549116345.png" />
+    <Content Include="Images\Emblem.png" />
+    <Content Include="Images\Har-Ghar-Tiranga-Campaign-1.jpg" />
+    <Content Include="Images\maintenencefinal.gif" />
+    <Content Include="Images\nm1.jpg" />
+    <Content Include="Images\vivek_background.jpg" />
+    <Content Include="Images\vivek_jpg1.jpg" />
+    <Content Include="Images\vivek_png.png" />
+    <Content Include="image\lock.png" />
+    <Content Include="image\nunew_e0.gif" />
+    <Content Include="image\unlock.png" />
+    <Content Include="js\bootstrap.min.css" />
+    <Content Include="js\bootstrap.min.js" />
+    <Content Include="js\crypto-js.js" />
+    <Content Include="js\jquery-3.7.0.min.js" />
+    <Content Include="mysystat.asmx" />
+    <Content Include="nm1.jpg" />
+    <Content Include="Noticeboard\Count.txt" />
+    <Content Include="Noticeboard\Webservice_Reference_URL_topublish.txt" />
+    <Content Include="obj\Debug\CMScholarship.dll" />
+    <Content Include="obj\Debug\CMScholarship.pdb" />
+    <Content Include="obj\Debug\CMScholarship.vbproj.FileListAbsolute.txt" />
+    <Content Include="obj\Debug\CMScholarship.xml">
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="obj\Debug\TempPE\My Project.Resources.Designer.vb.dll" />
+    <Content Include="OpenDoc.aspx" />
+    <Content Include="OpenFile.aspx" />
+    <Content Include="PFMS\Accveri.asmx" />
+    <Content Include="PFMS_Batch_History.aspx" />
+    <Content Include="PFMS_BEnificiary_Registration_pdf.aspx" />
+    <Content Include="PFMS_BillList.aspx" />
+    <Content Include="PFMS_Genarate_Batch_XML.aspx" />
+    <Content Include="PFMS_Generate_bill.aspx" />
+    <Content Include="PFMS_Print_Batch_Generated_data.aspx" />
+    <Content Include="PFMS_Studentwise_data.aspx" />
+    <Content Include="PFMS_Total_benificary_batch_generated_Detail.aspx" />
+    <Content Include="PFMS_Total_benificary_bill_generated_Detail.aspx" />
+    <Content Include="PFMS_VerifyBill.aspx" />
+    <Content Include="Renew\Frm_Application_Receipt_ren.aspx" />
+    <Content Include="Renew\Frm_Application_Recipt_ren_print.aspx" />
+    <Content Include="Renew\Frm_printform_renewal.aspx" />
+    <Content Include="Reports\Frm_Application_Receipt.aspx" />
+    <Content Include="Reports\Frm_PrintForm.aspx" />
+    <Content Include="RestAuthorizationManager.cs" />
+    <Content Include="Rpt_Aadhar_Info.aspx" />
+    <Content Include="Rpt_Aadhar_summary.aspx" />
+    <Content Include="Rpt_active_user_list.aspx" />
+    <Content Include="Rpt_Appli_Lock_Btw_Datewise.aspx" />
+    <Content Include="Rpt_Appli_Lock_Datewise.aspx" />
+    <Content Include="Rpt_comm_total.aspx" />
+    <Content Include="Rpt_datewise_hod_lock.aspx" />
+    <Content Include="Rpt_datewise_kcg.aspx" />
+    <Content Include="Rpt_datewise_lock.aspx" />
+    <Content Include="Rpt_dist_adh_docverfy_sum.aspx" />
+    <Content Include="Rpt_dist_adh_rec_sahay_summery.aspx" />
+    <Content Include="Rpt_hcwise_lock.aspx" />
+    <Content Include="Rpt_kcg_commi_stu_report.aspx" />
+    <Content Include="Rpt_month_summary.aspx" />
+    <Content Include="Rpt_pend_days.aspx" />
+    <Content Include="Rpt_phase.aspx" />
+    <Content Include="Rpt_phase_kkn.aspx" />
+    <Content Include="Rpt_phase_sent.aspx" />
+    <Content Include="Rpt_reconcile.aspx" />
+    <Content Include="Rpt_reconcile_btn_date.aspx" />
+    <Content Include="Rpt_sms_count.aspx" />
+    <Content Include="Rpt_StudentData.aspx" />
+    <Content Include="Rpt_Student_stat.aspx" />
+    <Content Include="Rpt_stu_status.aspx" />
+    <Content Include="Rpt_Total_count_Application.aspx" />
+    <Content Include="Scheme_on_off.aspx" />
+    <Content Include="Scripts\aes.js" />
+    <Content Include="Scripts\crypto-js.js" />
+    <Content Include="Scripts\crypto-js.min.js" />
+    <Content Include="Scripts\encryptPassword.js" />
+    <Content Include="Scripts\jquery-3.7.0.min.js" />
+    <Content Include="Scripts\JScript1.js" />
+    <Content Include="Scripts\password.js" />
+    <Content Include="Scripts\sha1.js" />
+    <Content Include="Scripts\Validation.js" />
+    <Content Include="Scripts\webtoolkit.sha1.js" />
+    <Content Include="Service.svc" />
+    <Content Include="Service1.svc" />
+    <Content Include="Service2.svc" />
+    <Content Include="servicetest.aspx" />
+    <Content Include="Site.Master" />
+    <Content Include="SqlServerTypes\Loader.cs" />
+    <Content Include="SqlServerTypes\readme.htm" />
+    <Content Include="SqlServerTypes\x64\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x64\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqltoCouchdbdoctransfer.aspx" />
+    <Content Include="sqltocouchphysicalfile.aspx" />
+    <Content Include="SQLTopdf.aspx" />
+    <Content Include="srvMYSYbill.svc" />
+    <Content Include="styleres\resmysy.css" />
+    <Content Include="styleres\resmysy_old.css" />
+    <Content Include="Global.asax" />
+    <Content Include="styleres\resmysy_ol.css" />
+    <Content Include="testaadh.aspx" />
+    <Content Include="um_ser\um_data.svc" />
+    <Content Include="um_ser\um_mast.svc" />
+    <Content Include="um_ser\um_prnt.svc" />
+    <Content Include="Update_bank_detail.aspx" />
+    <Content Include="Upload_Data_Excel.aspx" />
+    <Content Include="User_Wise_App_Lock.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="User_Wise_App_Lock_sub.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Admin.Master" />
+    <Content Include="verification.aspx" />
+    <Content Include="Verification2.aspx" />
+    <Content Include="Verification_distribution.aspx" />
+    <Content Include="ws\mysystatnew.asmx" />
+    <None Include="cache.db" />
+    <None Include="cache.db.lock" />
+    <None Include="ClassDiagram1.cd" />
+    <Content Include="delay_old.Master" />
+    <Content Include="delay.Master" />
+    <None Include="cmd.json" />
+    <None Include="DSdynamic.xsc">
+      <DependentUpon>DSdynamic.xsd</DependentUpon>
+    </None>
+    <None Include="DSdynamic.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DSdynamic.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DSdynamic.xss">
+      <DependentUpon>DSdynamic.xsd</DependentUpon>
+    </None>
+    <None Include="DS_Appln_Verification.xsc">
+      <DependentUpon>DS_Appln_Verification.xsd</DependentUpon>
+    </None>
+    <None Include="DS_Appln_Verification.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DS_Appln_Verification.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DS_Appln_Verification.xss">
+      <DependentUpon>DS_Appln_Verification.xsd</DependentUpon>
+    </None>
+    <None Include="ds_dyanmic.xsc">
+      <DependentUpon>ds_dyanmic.xsd</DependentUpon>
+    </None>
+    <None Include="ds_dyanmic.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>ds_dyanmic.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="ds_dyanmic.xss">
+      <DependentUpon>ds_dyanmic.xsd</DependentUpon>
+    </None>
+    <None Include="DS_dynamic1.xsc">
+      <DependentUpon>DS_dynamic1.xsd</DependentUpon>
+    </None>
+    <None Include="DS_dynamic1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DS_dynamic1.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DS_dynamic1.xss">
+      <DependentUpon>DS_dynamic1.xsd</DependentUpon>
+    </None>
+    <None Include="DS_dynamics.xsc">
+      <DependentUpon>DS_dynamics.xsd</DependentUpon>
+    </None>
+    <None Include="DS_dynamics.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DS_dynamics.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DS_dynamics.xss">
+      <DependentUpon>DS_dynamics.xsd</DependentUpon>
+    </None>
+    <None Include="ds_general.xsc">
+      <DependentUpon>ds_general.xsd</DependentUpon>
+    </None>
+    <None Include="ds_general.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>ds_general.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="ds_general.xss">
+      <DependentUpon>ds_general.xsd</DependentUpon>
+    </None>
+    <None Include="ds_generals.xsc">
+      <DependentUpon>ds_generals.xsd</DependentUpon>
+    </None>
+    <None Include="ds_generals.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>ds_generals.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="ds_generals.xss">
+      <DependentUpon>ds_generals.xsd</DependentUpon>
+    </None>
+    <None Include="ds_general_report.xsc">
+      <DependentUpon>ds_general_report.xsd</DependentUpon>
+    </None>
+    <None Include="ds_general_report.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>ds_general_report.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="ds_general_report.xss">
+      <DependentUpon>ds_general_report.xsd</DependentUpon>
+    </None>
+    <None Include="ds_mtch_record.xsc">
+      <DependentUpon>ds_mtch_record.xsd</DependentUpon>
+    </None>
+    <None Include="ds_mtch_record.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>ds_mtch_record.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="ds_mtch_record.xss">
+      <DependentUpon>ds_mtch_record.xsd</DependentUpon>
+    </None>
+    <None Include="DS_Rpt_header.xsc">
+      <DependentUpon>DS_Rpt_header.xsd</DependentUpon>
+    </None>
+    <None Include="DS_Rpt_header.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DS_Rpt_header.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DS_Rpt_header.xss">
+      <DependentUpon>DS_Rpt_header.xsd</DependentUpon>
+    </None>
+    <Content Include="index.Master" />
+    <Content Include="FileVB.ashx" />
+    <None Include="gim-gateway-cli-srv.log" />
+    <None Include="gims-gateway-cli-srv.log" />
+    <None Include="install-service.bat" />
+    <None Include="kcg_reconcile.mht" />
+    <None Include="My Project\PublishProfiles\yuva.pubxml" />
+    <None Include="Noticeboard\Affidavit format_New.pdf" />
+    <Content Include="Noticeboard\Important instrucations for Aadhaar linking.pdf" />
+    <Content Include="Noticeboard\Documents Formates.pdf" />
+    <Content Include="Noticeboard\Department list_latest.pdf" />
+    <None Include="Noticeboard\Important Instruction and form for returning scholarship.pdf" />
+    <None Include="Noticeboard\Important Instruction and form for returning scholarship_old.pdf" />
+    <None Include="Noticeboard\Important Instruction for Registered Candidates.pdf" />
+    <Content Include="Noticeboard\Important instruction for student..pdf" />
+    <None Include="Noticeboard\List of Help Centers_New.pdf" />
+    <None Include="Noticeboard\TOTALLY REJECTED LIST_BSC %28agri%29.pdf" />
+    <Content Include="pdf\1.pdf" />
+    <None Include="packages.config" />
+    <Content Include="renewalmaster.Master" />
+    <Content Include="PFMS.xsc">
+      <DependentUpon>PFMS.xsd</DependentUpon>
+    </Content>
+    <None Include="PFMS.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>PFMS.Designer.vb</LastGenOutput>
+    </None>
+    <Content Include="PFMS.xss">
+      <DependentUpon>PFMS.xsd</DependentUpon>
+    </Content>
+    <None Include="Renew\renew.xsc">
+      <DependentUpon>renew.xsd</DependentUpon>
+    </None>
+    <None Include="Renew\renew.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>renew.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="Renew\renew.xss">
+      <DependentUpon>renew.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\CMScholarshipDataSetPart2.xsc">
+      <DependentUpon>CMScholarshipDataSetPart2.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\CMScholarshipDataSetPart2.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>CMScholarshipDataSetPart2.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="Reports\CMScholarshipDataSetPart2.xss">
+      <DependentUpon>CMScholarshipDataSetPart2.xsd</DependentUpon>
+    </None>
+    <Content Include="Rpt_bulk_sahay.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Rpt_phase.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Rpt_Aadhar_seed.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Rpt_comm_total.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="rpt_enroll_report.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Rpt_Aadhar_seed_sub.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Pen_rej_reason.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="uidai_auth_encrypt_preprod.cer" />
+    <Content Include="uidai_auth_prod.cer" />
+    <None Include="uninstall-service.bat" />
+    <None Include="Web References\AdminService_local\AdminService.wsdl" />
+    <None Include="Web References\AdminService_local\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.vb</LastGenOutput>
+    </None>
+    <None Include="Web References\Cmpr_data\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.vb</LastGenOutput>
+    </None>
+    <None Include="Web References\Cmpr_data\WebService.disco" />
+    <Content Include="Uni_Barcode_insert.aspx" />
+    <Content Include="uni_hod_home.aspx" />
+    <Content Include="uni_hod_update.aspx" />
+    <Content Include="uni_hod_update_ren.aspx" />
+    <Content Include="uni_lock.aspx" />
+    <Content Include="uni_update_enroll.aspx" />
+    <None Include="Web References\SSO_WebService\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.vb</LastGenOutput>
+    </None>
+    <None Include="Web References\SSO_WebService\SSOService.disco" />
+    <None Include="DS_ApprovedStudent_BnkDetails.xsc">
+      <DependentUpon>DS_ApprovedStudent_BnkDetails.xsd</DependentUpon>
+    </None>
+    <None Include="DS_ApprovedStudent_BnkDetails.xsd" />
+    <None Include="DS_ApprovedStudent_BnkDetails.xss">
+      <DependentUpon>DS_ApprovedStudent_BnkDetails.xsd</DependentUpon>
+    </None>
+    <None Include="DS_RPT_InstWise.xsc">
+      <DependentUpon>DS_RPT_InstWise.xsd</DependentUpon>
+    </None>
+    <None Include="DS_RPT_InstWise.xsd" />
+    <None Include="DS_RPT_InstWise.xss">
+      <DependentUpon>DS_RPT_InstWise.xsd</DependentUpon>
+    </None>
+    <None Include="Noticeboard\CMSS_HELP.pdf" />
+    <None Include="Noticeboard\Important notice only for CBSE students regarding registration.pdf" />
+    <None Include="Web References\AdminService_local\AdminService.disco" />
+    <Content Include="ViewDocument.aspx" />
+    <Content Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Web.config">
+      <SubType>Designer</SubType>
+    </Content>
+    <None Include="Noticeboard\10FORMAT FOR DOMICILE CERTIFICATE.pdf" />
+    <None Include="Noticeboard\11FORMAT FOR MARTYR-PERMANENTLY DISABLED JAWAN.pdf" />
+    <None Include="Noticeboard\12 CM Scholarship FAQ.pdf" />
+    <None Include="Noticeboard\1EDUCATION DEPARTMENT RESOLUTION FOR CMSS.pdf" />
+    <None Include="Noticeboard\2 FORMAT FOR AFFIDAVIT.pdf" />
+    <None Include="Noticeboard\3LIST OF TALUKAS HAVING BELOW 50 LITERACY RATE.pdf" />
+    <None Include="Noticeboard\4FORMAT FOR INCOME CERTIFICATE.pdf" />
+    <None Include="Noticeboard\5FORMAT FOR SC CERTIFICATE.pdf" />
+    <None Include="Noticeboard\6FORMAT FOR ST CERTIFICATE.pdf" />
+    <None Include="Noticeboard\7FORMAT FOR SEBC CASTE CERTIFICATE.pdf" />
+    <None Include="Noticeboard\8FORMAT FOR NON-CREAMY LAYER CERTIFICATE FOR SEBC CA.pdf" />
+    <None Include="Noticeboard\9FORMAT FOR DIFFERENTLY ABLED %28PH%29.pdf" />
+    <None Include="Noticeboard\List of Helpcenter CMSS.pdf" />
+    <None Include="Noticeboard\PH-Form-final.pdf" />
+    <None Include="Reports\CMScholarshipDataSet.xsc">
+      <DependentUpon>CMScholarshipDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\CMScholarshipDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>CMScholarshipDataSet.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Reports\CMScholarshipDataSet.xss">
+      <DependentUpon>CMScholarshipDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Web References\AdminService\adminservice.disco" />
+    <None Include="Web References\AdminService\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.vb</LastGenOutput>
+    </None>
+    <None Include="Web References\Cmpr_data\WebService.wsdl" />
+    <None Include="Web References\SSO_WebService\SSOService.wsdl" />
+    <None Include="Web References\test2client\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.vb</LastGenOutput>
+    </None>
+    <None Include="Web References\test2client\test2.wsdl" />
+    <None Include="yuva.xsc">
+      <DependentUpon>yuva.xsd</DependentUpon>
+    </None>
+    <None Include="yuva.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>yuva.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="yuva.xss">
+      <DependentUpon>yuva.xsd</DependentUpon>
+    </None>
+    <None Include="YuvaDataSet.xsc">
+      <DependentUpon>YuvaDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="YuvaDataSet.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>YuvaDataSet.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="YuvaDataSet.xss">
+      <DependentUpon>YuvaDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="YuvaDataSet1.xsc">
+      <DependentUpon>YuvaDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="YuvaDataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>YuvaDataSet1.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="YuvaDataSet1.xss">
+      <DependentUpon>YuvaDataSet1.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AadharVerifySJED.vb">
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AadharVerifySJEDTEST.vb">
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Aadhar_vault.aspx.designer.vb">
+      <DependentUpon>Aadhar_vault.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Aadhar_vault.aspx.vb">
+      <DependentUpon>Aadhar_vault.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account_verification_service.asmx.vb">
+      <DependentUpon>Account_verification_service.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Additional_payment.aspx.designer.vb">
+      <DependentUpon>Additional_payment.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Additional_payment.aspx.vb">
+      <DependentUpon>Additional_payment.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Admin.Master.designer.vb">
+      <DependentUpon>Admin.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Admin.Master.vb">
+      <DependentUpon>Admin.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admission.vb" />
+    <Compile Include="allocation_report.aspx.designer.vb">
+      <DependentUpon>allocation_report.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="allocation_report.aspx.vb">
+      <DependentUpon>allocation_report.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="apperror.aspx.designer.vb">
+      <DependentUpon>apperror.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="apperror.aspx.vb">
+      <DependentUpon>apperror.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="bank.vb" />
+    <Compile Include="BankDoc_verification_pen.aspx.designer.vb">
+      <DependentUpon>BankDoc_verification_pen.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="BankDoc_verification_pen.aspx.vb">
+      <DependentUpon>BankDoc_verification_pen.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Bill_details.aspx.designer.vb">
+      <DependentUpon>Bill_details.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Bill_details.aspx.vb">
+      <DependentUpon>Bill_details.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Bulk_pending.aspx.designer.vb">
+      <DependentUpon>Bulk_pending.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Bulk_pending.aspx.vb">
+      <DependentUpon>Bulk_pending.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="cAesManaged.vb" />
+    <Compile Include="category_gender_sahay.aspx.designer.vb">
+      <DependentUpon>category_gender_sahay.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="category_gender_sahay.aspx.vb">
+      <DependentUpon>category_gender_sahay.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CMSecutiry.vb" />
+    <Compile Include="CMS_Security.vb" />
+    <Compile Include="commwise_summery.aspx.designer.vb">
+      <DependentUpon>commwise_summery.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="commwise_summery.aspx.vb">
+      <DependentUpon>commwise_summery.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DBmanager.vb" />
+    <Compile Include="delay.Master.designer.vb">
+      <DependentUpon>delay.Master</DependentUpon>
+    </Compile>
+    <Compile Include="delay.Master.vb">
+      <DependentUpon>delay.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="delay_old.Master.designer.vb">
+      <DependentUpon>delay_old.Master</DependentUpon>
+    </Compile>
+    <Compile Include="delay_old.Master.vb">
+      <DependentUpon>delay_old.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Districtwise_Enrollment_Summary.aspx.designer.vb">
+      <DependentUpon>Districtwise_Enrollment_Summary.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Districtwise_Enrollment_Summary.aspx.vb">
+      <DependentUpon>Districtwise_Enrollment_Summary.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="District_commi_sahay.aspx.designer.vb">
+      <DependentUpon>District_commi_sahay.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="District_commi_sahay.aspx.vb">
+      <DependentUpon>District_commi_sahay.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="District_commi_sahay_taluka.aspx.designer.vb">
+      <DependentUpon>District_commi_sahay_taluka.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="District_commi_sahay_taluka.aspx.vb">
+      <DependentUpon>District_commi_sahay_taluka.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DSdynamic.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DSdynamic.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DS_Appln_Verification.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DS_Appln_Verification.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DS_Appln_Verification.vb">
+      <DependentUpon>DS_Appln_Verification.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DS_ApprovedStudent_BnkDetails.Designer.vb" />
+    <Compile Include="ds_dyanmic.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ds_dyanmic.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DS_dynamic1.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DS_dynamic1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DS_dynamics.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DS_dynamics.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="ds_general.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ds_general.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="ds_generals.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ds_generals.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="ds_general_report.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ds_general_report.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="ds_mtch_record.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ds_mtch_record.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DS_Rpt_header.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DS_Rpt_header.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DS_RPT_InstWise.Designer.vb" />
+    <Compile Include="EncryDecry.vb" />
+    <Compile Include="Encryption64.vb" />
+    <Compile Include="Exceltoxmlaspx.aspx.designer.vb">
+      <DependentUpon>Exceltoxmlaspx.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Exceltoxmlaspx.aspx.vb">
+      <DependentUpon>Exceltoxmlaspx.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="frm_aadh_verify.aspx.designer.vb">
+      <DependentUpon>frm_aadh_verify.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_aadh_verify.aspx.vb">
+      <DependentUpon>frm_aadh_verify.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_activity.aspx.designer.vb">
+      <DependentUpon>frm_activity.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_activity.aspx.vb">
+      <DependentUpon>frm_activity.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_add_cmaster.aspx.designer.vb">
+      <DependentUpon>frm_add_cmaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_add_cmaster.aspx.vb">
+      <DependentUpon>frm_add_cmaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_add_imaster.aspx.designer.vb">
+      <DependentUpon>frm_add_imaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_add_imaster.aspx.vb">
+      <DependentUpon>frm_add_imaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_add_master.aspx.designer.vb">
+      <DependentUpon>frm_add_master.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_add_master.aspx.vb">
+      <DependentUpon>frm_add_master.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_add_phase.aspx.designer.vb">
+      <DependentUpon>frm_add_phase.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_add_phase.aspx.vb">
+      <DependentUpon>frm_add_phase.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_add_Pmaster.aspx.designer.vb">
+      <DependentUpon>frm_add_Pmaster.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_add_Pmaster.aspx.vb">
+      <DependentUpon>frm_add_Pmaster.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_add_pmaster_new.aspx.designer.vb">
+      <DependentUpon>frm_add_pmaster_new.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_add_pmaster_new.aspx.vb">
+      <DependentUpon>frm_add_pmaster_new.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_Adm.aspx.designer.vb">
+      <DependentUpon>Frm_Adm.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Adm.aspx.vb">
+      <DependentUpon>Frm_Adm.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_AdminHome.aspx.designer.vb">
+      <DependentUpon>Frm_AdminHome.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_AdminHome.aspx.vb">
+      <DependentUpon>Frm_AdminHome.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_admin_inst.aspx.designer.vb">
+      <DependentUpon>frm_admin_inst.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_admin_inst.aspx.vb">
+      <DependentUpon>frm_admin_inst.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_bank_list.aspx.designer.vb">
+      <DependentUpon>frm_bank_list.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_bank_list.aspx.vb">
+      <DependentUpon>frm_bank_list.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_bank_reconcile.aspx.designer.vb">
+      <DependentUpon>Frm_bank_reconcile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_bank_reconcile.aspx.vb">
+      <DependentUpon>Frm_bank_reconcile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_change_year.aspx.designer.vb">
+      <DependentUpon>frm_change_year.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_change_year.aspx.vb">
+      <DependentUpon>frm_change_year.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_create_phase.aspx.designer.vb">
+      <DependentUpon>frm_create_phase.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_create_phase.aspx.vb">
+      <DependentUpon>frm_create_phase.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_debug.aspx.designer.vb">
+      <DependentUpon>frm_debug.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_debug.aspx.vb">
+      <DependentUpon>frm_debug.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_Del_Adm.aspx.designer.vb">
+      <DependentUpon>Frm_Del_Adm.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Del_Adm.aspx.vb">
+      <DependentUpon>Frm_Del_Adm.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_Del_Home.aspx.designer.vb">
+      <DependentUpon>Frm_Del_Home.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Del_Home.aspx.vb">
+      <DependentUpon>Frm_Del_Home.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_Del_Lock_application.aspx.designer.vb">
+      <DependentUpon>Frm_Del_Lock_application.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Del_Lock_application.aspx.vb">
+      <DependentUpon>Frm_Del_Lock_application.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_Del_Login.aspx.designer.vb">
+      <DependentUpon>Frm_Del_Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Del_Login.aspx.vb">
+      <DependentUpon>Frm_Del_Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_Del_notice.aspx.designer.vb">
+      <DependentUpon>Frm_Del_notice.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Del_notice.aspx.vb">
+      <DependentUpon>Frm_Del_notice.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_Del_Reg.aspx.designer.vb">
+      <DependentUpon>Frm_Del_Reg.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Del_Reg.aspx.vb">
+      <DependentUpon>Frm_Del_Reg.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_Del_ren.aspx.designer.vb">
+      <DependentUpon>Frm_Del_ren.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Del_ren.aspx.vb">
+      <DependentUpon>Frm_Del_ren.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_Del_Scan_document.aspx.designer.vb">
+      <DependentUpon>Frm_Del_Scan_document.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Del_Scan_document.aspx.vb">
+      <DependentUpon>Frm_Del_Scan_document.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_Doc_Verification.aspx.designer.vb">
+      <DependentUpon>Frm_Doc_Verification.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Doc_Verification.aspx.vb">
+      <DependentUpon>Frm_Doc_Verification.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_Doc_Verification_pen.aspx.designer.vb">
+      <DependentUpon>Frm_Doc_Verification_pen.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Doc_Verification_pen.aspx.vb">
+      <DependentUpon>Frm_Doc_Verification_pen.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_Doc_Verification_Ren.aspx.designer.vb">
+      <DependentUpon>Frm_Doc_Verification_Ren.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Doc_Verification_Ren.aspx.vb">
+      <DependentUpon>Frm_Doc_Verification_Ren.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_Doc_Verification_Ren_pen.aspx.designer.vb">
+      <DependentUpon>Frm_Doc_Verification_Ren_pen.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Doc_Verification_Ren_pen.aspx.vb">
+      <DependentUpon>Frm_Doc_Verification_Ren_pen.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_edit_phase.aspx.designer.vb">
+      <DependentUpon>frm_edit_phase.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_edit_phase.aspx.vb">
+      <DependentUpon>frm_edit_phase.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_excel_tran.aspx.designer.vb">
+      <DependentUpon>frm_excel_tran.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_excel_tran.aspx.vb">
+      <DependentUpon>frm_excel_tran.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_forgotpassword.aspx.designer.vb">
+      <DependentUpon>Frm_forgotpassword.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_forgotpassword.aspx.vb">
+      <DependentUpon>Frm_forgotpassword.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="frm_gr.aspx.designer.vb">
+      <DependentUpon>frm_gr.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_gr.aspx.vb">
+      <DependentUpon>frm_gr.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Frm_grievance.aspx.designer.vb">
+      <DependentUpon>Frm_grievance.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_grievance.aspx.vb">
+      <DependentUpon>Frm_grievance.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_helpcenter.aspx.designer.vb">
+      <DependentUpon>Frm_helpcenter.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_helpcenter.aspx.vb">
+      <DependentUpon>Frm_helpcenter.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_helpcenter_ren.aspx.designer.vb">
+      <DependentUpon>Frm_helpcenter_ren.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_helpcenter_ren.aspx.vb">
+      <DependentUpon>Frm_helpcenter_ren.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_helpcenter_stuwise.aspx.designer.vb">
+      <DependentUpon>Frm_helpcenter_stuwise.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_helpcenter_stuwise.aspx.vb">
+      <DependentUpon>Frm_helpcenter_stuwise.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_Admin.aspx.designer.vb">
+      <DependentUpon>Frm_Admin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Admin.aspx.vb">
+      <DependentUpon>Frm_Admin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_home.aspx.designer.vb">
+      <DependentUpon>Frm_home.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_home.aspx.vb">
+      <DependentUpon>Frm_home.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_home_del.aspx.designer.vb">
+      <DependentUpon>Frm_home_del.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_home_del.aspx.vb">
+      <DependentUpon>Frm_home_del.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_home_renew.aspx.designer.vb">
+      <DependentUpon>Frm_home_renew.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_home_renew.aspx.vb">
+      <DependentUpon>Frm_home_renew.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_it_docs.aspx.designer.vb">
+      <DependentUpon>frm_it_docs.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_it_docs.aspx.vb">
+      <DependentUpon>frm_it_docs.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_Lock_application.aspx.designer.vb">
+      <DependentUpon>Frm_Lock_application.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Lock_application.aspx.vb">
+      <DependentUpon>Frm_Lock_application.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_Lock_application_ren.aspx.designer.vb">
+      <DependentUpon>Frm_Lock_application_ren.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Lock_application_ren.aspx.vb">
+      <DependentUpon>Frm_Lock_application_ren.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_Modify_Record.aspx.designer.vb">
+      <DependentUpon>Frm_Modify_Record.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Modify_Record.aspx.vb">
+      <DependentUpon>Frm_Modify_Record.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_Modify_stu_Bank.aspx.designer.vb">
+      <DependentUpon>Frm_Modify_stu_Bank.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Modify_stu_Bank.aspx.vb">
+      <DependentUpon>Frm_Modify_stu_Bank.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_openforgot.aspx.designer.vb">
+      <DependentUpon>frm_openforgot.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_openforgot.aspx.vb">
+      <DependentUpon>frm_openforgot.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_open_stat.aspx.designer.vb">
+      <DependentUpon>Frm_open_stat.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_open_stat.aspx.vb">
+      <DependentUpon>Frm_open_stat.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_prev_notice.aspx.designer.vb">
+      <DependentUpon>frm_prev_notice.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_prev_notice.aspx.vb">
+      <DependentUpon>frm_prev_notice.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_print.aspx.designer.vb">
+      <DependentUpon>Frm_print.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_print.aspx.vb">
+      <DependentUpon>Frm_print.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_print_renew.aspx.designer.vb">
+      <DependentUpon>Frm_print_renew.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_print_renew.aspx.vb">
+      <DependentUpon>Frm_print_renew.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_print_sahay_verification.aspx.designer.vb">
+      <DependentUpon>Frm_print_sahay_verification.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_print_sahay_verification.aspx.vb">
+      <DependentUpon>Frm_print_sahay_verification.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_Renewal_Scan_document.aspx.designer.vb">
+      <DependentUpon>Frm_Renewal_Scan_document.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Renewal_Scan_document.aspx.vb">
+      <DependentUpon>Frm_Renewal_Scan_document.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_Renewal_Scan_document_oth.aspx.designer.vb">
+      <DependentUpon>Frm_Renewal_Scan_document_oth.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Renewal_Scan_document_oth.aspx.vb">
+      <DependentUpon>Frm_Renewal_Scan_document_oth.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_Ren_entry.aspx.designer.vb">
+      <DependentUpon>Frm_Ren_entry.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Ren_entry.aspx.vb">
+      <DependentUpon>Frm_Ren_entry.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_Scan_document.aspx.designer.vb">
+      <DependentUpon>Frm_Scan_document.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Scan_document.aspx.vb">
+      <DependentUpon>Frm_Scan_document.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_Scan_document_oth.aspx.designer.vb">
+      <DependentUpon>Frm_Scan_document_oth.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Scan_document_oth.aspx.vb">
+      <DependentUpon>Frm_Scan_document_oth.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_send_datafor_bankverification.aspx.designer.vb">
+      <DependentUpon>frm_send_datafor_bankverification.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_send_datafor_bankverification.aspx.vb">
+      <DependentUpon>frm_send_datafor_bankverification.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Frm_send_phase_tobank.aspx.designer.vb">
+      <DependentUpon>Frm_send_phase_tobank.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_send_phase_tobank.aspx.vb">
+      <DependentUpon>Frm_send_phase_tobank.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_Studata_insert.aspx.designer.vb">
+      <DependentUpon>Frm_Studata_insert.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Studata_insert.aspx.vb">
+      <DependentUpon>Frm_Studata_insert.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_stu_block.aspx.designer.vb">
+      <DependentUpon>Frm_stu_block.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_stu_block.aspx.vb">
+      <DependentUpon>Frm_stu_block.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_Stu_contact.aspx.designer.vb">
+      <DependentUpon>Frm_Stu_contact.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Stu_contact.aspx.vb">
+      <DependentUpon>Frm_Stu_contact.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_stu_det.aspx.designer.vb">
+      <DependentUpon>frm_stu_det.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_stu_det.aspx.vb">
+      <DependentUpon>frm_stu_det.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_stu_docs.aspx.designer.vb">
+      <DependentUpon>frm_stu_docs.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_stu_docs.aspx.vb">
+      <DependentUpon>frm_stu_docs.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_stu_docs_new.aspx.designer.vb">
+      <DependentUpon>frm_stu_docs_new.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_stu_docs_new.aspx.vb">
+      <DependentUpon>frm_stu_docs_new.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_stu_doc_list.aspx.designer.vb">
+      <DependentUpon>frm_stu_doc_list.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_stu_doc_list.aspx.vb">
+      <DependentUpon>frm_stu_doc_list.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_stu_doc_list_prev.aspx.designer.vb">
+      <DependentUpon>frm_stu_doc_list_prev.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_stu_doc_list_prev.aspx.vb">
+      <DependentUpon>frm_stu_doc_list_prev.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_stu_gr.aspx.designer.vb">
+      <DependentUpon>frm_stu_gr.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_stu_gr.aspx.vb">
+      <DependentUpon>frm_stu_gr.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_Stu_Login.aspx.designer.vb">
+      <DependentUpon>Frm_Stu_Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Stu_Login.aspx.vb">
+      <DependentUpon>Frm_Stu_Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_Stu_Login_ren.aspx.designer.vb">
+      <DependentUpon>Frm_Stu_Login_ren.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Stu_Login_ren.aspx.vb">
+      <DependentUpon>Frm_Stu_Login_ren.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_stu_notice.aspx.designer.vb">
+      <DependentUpon>frm_stu_notice.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_stu_notice.aspx.vb">
+      <DependentUpon>frm_stu_notice.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_stu_off.aspx.designer.vb">
+      <DependentUpon>Frm_stu_off.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_stu_off.aspx.vb">
+      <DependentUpon>Frm_stu_off.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_stu_Reg.aspx.designer.vb">
+      <DependentUpon>frm_stu_Reg.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_stu_Reg.aspx.vb">
+      <DependentUpon>frm_stu_Reg.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_stu_Registration.aspx.designer.vb">
+      <DependentUpon>frm_stu_Registration.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_stu_Registration.aspx.vb">
+      <DependentUpon>frm_stu_Registration.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_stu_ren.aspx.designer.vb">
+      <DependentUpon>frm_stu_ren.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_stu_ren.aspx.vb">
+      <DependentUpon>frm_stu_ren.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_stu_Renewal.aspx.designer.vb">
+      <DependentUpon>frm_stu_Renewal.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_stu_Renewal.aspx.vb">
+      <DependentUpon>frm_stu_Renewal.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_stu_tot_rej.aspx.designer.vb">
+      <DependentUpon>Frm_stu_tot_rej.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_stu_tot_rej.aspx.vb">
+      <DependentUpon>Frm_stu_tot_rej.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_stu_tot_rej_tech.aspx.designer.vb">
+      <DependentUpon>Frm_stu_tot_rej_tech.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_stu_tot_rej_tech.aspx.vb">
+      <DependentUpon>Frm_stu_tot_rej_tech.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_test_pdf.aspx.designer.vb">
+      <DependentUpon>frm_test_pdf.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="frm_test_pdf.aspx.vb">
+      <DependentUpon>frm_test_pdf.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_unlock_bystu.aspx.designer.vb">
+      <DependentUpon>Frm_unlock_bystu.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_unlock_bystu.aspx.vb">
+      <DependentUpon>Frm_unlock_bystu.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_unlock_bystu_del.aspx.designer.vb">
+      <DependentUpon>Frm_unlock_bystu_del.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_unlock_bystu_del.aspx.vb">
+      <DependentUpon>Frm_unlock_bystu_del.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_unlock_bystu_ren.aspx.designer.vb">
+      <DependentUpon>Frm_unlock_bystu_ren.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_unlock_bystu_ren.aspx.vb">
+      <DependentUpon>Frm_unlock_bystu_ren.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="frm_unlock_phase.aspx.designer.vb">
+      <DependentUpon>frm_unlock_phase.aspx</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="frm_unlock_phase.aspx.vb">
+      <DependentUpon>frm_unlock_phase.aspx</DependentUpon>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_Unlock_Student.aspx.designer.vb">
+      <DependentUpon>Frm_Unlock_Student.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Unlock_Student.aspx.vb">
+      <DependentUpon>Frm_Unlock_Student.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_Unlock_Student_ren.aspx.designer.vb">
+      <DependentUpon>Frm_Unlock_Student_ren.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Unlock_Student_ren.aspx.vb">
+      <DependentUpon>Frm_Unlock_Student_ren.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_Update_Adm_Details.aspx.designer.vb">
+      <DependentUpon>Frm_Update_Adm_Details.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Update_Adm_Details.aspx.vb">
+      <DependentUpon>Frm_Update_Adm_Details.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Frm_UserWise_App_locked.aspx.designer.vb">
+      <DependentUpon>Frm_UserWise_App_locked.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_UserWise_App_locked.aspx.vb">
+      <DependentUpon>Frm_UserWise_App_locked.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Generate_batch.aspx.designer.vb">
+      <DependentUpon>Generate_batch.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Generate_batch.aspx.vb">
+      <DependentUpon>Generate_batch.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="GenericErrorsPage.aspx.designer.vb">
+      <DependentUpon>GenericErrorsPage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="GenericErrorsPage.aspx.vb">
+      <DependentUpon>GenericErrorsPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Global.asax.vb">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="HostelFoodController.vb" />
+    <Compile Include="hostel_food.asmx.vb">
+      <DependentUpon>hostel_food.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="index.Master.designer.vb">
+      <DependentUpon>index.Master</DependentUpon>
+    </Compile>
+    <Compile Include="index.Master.vb">
+      <DependentUpon>index.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="IService.vb" />
+    <Compile Include="IService1.vb" />
+    <Compile Include="IService2.vb" />
+    <Compile Include="IsrvMYSYbill.vb" />
+    <Compile Include="Itest2.vb" />
+    <Compile Include="Login_Bean.vb" />
+    <Compile Include="master.vb" />
+    <Compile Include="MimeTypeCheckClass.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\MyExtensions\MyWebExtension.vb">
+      <VBMyExtensionTemplateID>Microsoft.VisualBasic.Web.MyExtension</VBMyExtensionTemplateID>
+      <VBMyExtensionTemplateVersion>1.0.0.0</VBMyExtensionTemplateVersion>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="mysystat.asmx.vb">
+      <DependentUpon>mysystat.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="OpenDoc.aspx.designer.vb">
+      <DependentUpon>OpenDoc.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="OpenDoc.aspx.vb">
+      <DependentUpon>OpenDoc.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="OpenFile.aspx.designer.vb">
+      <DependentUpon>OpenFile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="OpenFile.aspx.vb">
+      <DependentUpon>OpenFile.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="PFMS.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PFMS.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="PFMS\Accveri.asmx.vb">
+      <DependentUpon>Accveri.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PFMS\clsEUPIData.vb" />
+    <Compile Include="PFMS_Batch_History.aspx.designer.vb">
+      <DependentUpon>PFMS_Batch_History.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PFMS_Batch_History.aspx.vb">
+      <DependentUpon>PFMS_Batch_History.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="PFMS_BEnificiary_Registration_pdf.aspx.designer.vb">
+      <DependentUpon>PFMS_BEnificiary_Registration_pdf.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PFMS_BEnificiary_Registration_pdf.aspx.vb">
+      <DependentUpon>PFMS_BEnificiary_Registration_pdf.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="PFMS_BillList.aspx.designer.vb">
+      <DependentUpon>PFMS_BillList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PFMS_BillList.aspx.vb">
+      <DependentUpon>PFMS_BillList.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="PFMS_Genarate_Batch_XML.aspx.designer.vb">
+      <DependentUpon>PFMS_Genarate_Batch_XML.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PFMS_Genarate_Batch_XML.aspx.vb">
+      <DependentUpon>PFMS_Genarate_Batch_XML.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="PFMS_Generate_bill.aspx.designer.vb">
+      <DependentUpon>PFMS_Generate_bill.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PFMS_Generate_bill.aspx.vb">
+      <DependentUpon>PFMS_Generate_bill.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="PFMS_Print_Batch_Generated_data.aspx.designer.vb">
+      <DependentUpon>PFMS_Print_Batch_Generated_data.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PFMS_Print_Batch_Generated_data.aspx.vb">
+      <DependentUpon>PFMS_Print_Batch_Generated_data.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="PFMS_Studentwise_data.aspx.designer.vb">
+      <DependentUpon>PFMS_Studentwise_data.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PFMS_Studentwise_data.aspx.vb">
+      <DependentUpon>PFMS_Studentwise_data.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="PFMS_Total_benificary_batch_generated_Detail.aspx.designer.vb">
+      <DependentUpon>PFMS_Total_benificary_batch_generated_Detail.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PFMS_Total_benificary_batch_generated_Detail.aspx.vb">
+      <DependentUpon>PFMS_Total_benificary_batch_generated_Detail.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="PFMS_Total_benificary_bill_generated_Detail.aspx.designer.vb">
+      <DependentUpon>PFMS_Total_benificary_bill_generated_Detail.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PFMS_Total_benificary_bill_generated_Detail.aspx.vb">
+      <DependentUpon>PFMS_Total_benificary_bill_generated_Detail.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="PFMS_VerifyBill.aspx.designer.vb">
+      <DependentUpon>PFMS_VerifyBill.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PFMS_VerifyBill.aspx.vb">
+      <DependentUpon>PFMS_VerifyBill.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="RawContentTypeMapper.vb" />
+    <Compile Include="Registration.vb" />
+    <Compile Include="Registration_DB.vb">
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Renewal.vb" />
+    <Compile Include="renewalmaster.Master.designer.vb">
+      <DependentUpon>renewalmaster.Master</DependentUpon>
+    </Compile>
+    <Compile Include="renewalmaster.Master.vb">
+      <DependentUpon>renewalmaster.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Renew\Frm_Application_Receipt_ren.aspx.designer.vb">
+      <DependentUpon>Frm_Application_Receipt_ren.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Renew\Frm_Application_Receipt_ren.aspx.vb">
+      <DependentUpon>Frm_Application_Receipt_ren.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Renew\Frm_Application_Recipt_ren_print.aspx.designer.vb">
+      <DependentUpon>Frm_Application_Recipt_ren_print.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Renew\Frm_Application_Recipt_ren_print.aspx.vb">
+      <DependentUpon>Frm_Application_Recipt_ren_print.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Renew\Frm_printform_renewal.aspx.designer.vb">
+      <DependentUpon>Frm_printform_renewal.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Renew\Frm_printform_renewal.aspx.vb">
+      <DependentUpon>Frm_printform_renewal.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Renew\renew.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>renew.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\CMScholarshipDataSet.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CMScholarshipDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\CMScholarshipDataSetPart2.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CMScholarshipDataSetPart2.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\CMScholarshipDataSetPart2.vb">
+      <DependentUpon>CMScholarshipDataSetPart2.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\Frm_Application_Receipt.aspx.designer.vb">
+      <DependentUpon>Frm_Application_Receipt.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\Frm_Application_Receipt.aspx.vb">
+      <DependentUpon>Frm_Application_Receipt.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reports\Frm_PrintForm.aspx.designer.vb">
+      <DependentUpon>Frm_PrintForm.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\Frm_PrintForm.aspx.vb">
+      <DependentUpon>Frm_PrintForm.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Rpt_Aadhar_Info.aspx.designer.vb">
+      <DependentUpon>Rpt_Aadhar_Info.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt_Aadhar_Info.aspx.vb">
+      <DependentUpon>Rpt_Aadhar_Info.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Rpt_Aadhar_summary.aspx.designer.vb">
+      <DependentUpon>Rpt_Aadhar_summary.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt_Aadhar_summary.aspx.vb">
+      <DependentUpon>Rpt_Aadhar_summary.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Rpt_active_user_list.aspx.designer.vb">
+      <DependentUpon>Rpt_active_user_list.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt_active_user_list.aspx.vb">
+      <DependentUpon>Rpt_active_user_list.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Rpt_Appli_Lock_Btw_Datewise.aspx.designer.vb">
+      <DependentUpon>Rpt_Appli_Lock_Btw_Datewise.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt_Appli_Lock_Btw_Datewise.aspx.vb">
+      <DependentUpon>Rpt_Appli_Lock_Btw_Datewise.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Rpt_Appli_Lock_Datewise.aspx.designer.vb">
+      <DependentUpon>Rpt_Appli_Lock_Datewise.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt_Appli_Lock_Datewise.aspx.vb">
+      <DependentUpon>Rpt_Appli_Lock_Datewise.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Rpt_comm_total.aspx.designer.vb">
+      <DependentUpon>Rpt_comm_total.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt_comm_total.aspx.vb">
+      <DependentUpon>Rpt_comm_total.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Rpt_datewise_hod_lock.aspx.designer.vb">
+      <DependentUpon>Rpt_datewise_hod_lock.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt_datewise_hod_lock.aspx.vb">
+      <DependentUpon>Rpt_datewise_hod_lock.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Rpt_datewise_kcg.aspx.designer.vb">
+      <DependentUpon>Rpt_datewise_kcg.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt_datewise_kcg.aspx.vb">
+      <DependentUpon>Rpt_datewise_kcg.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Rpt_datewise_lock.aspx.designer.vb">
+      <DependentUpon>Rpt_datewise_lock.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt_datewise_lock.aspx.vb">
+      <DependentUpon>Rpt_datewise_lock.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Rpt_dist_adh_docverfy_sum.aspx.designer.vb">
+      <DependentUpon>Rpt_dist_adh_docverfy_sum.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt_dist_adh_docverfy_sum.aspx.vb">
+      <DependentUpon>Rpt_dist_adh_docverfy_sum.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Rpt_dist_adh_rec_sahay_summery.aspx.designer.vb">
+      <DependentUpon>Rpt_dist_adh_rec_sahay_summery.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt_dist_adh_rec_sahay_summery.aspx.vb">
+      <DependentUpon>Rpt_dist_adh_rec_sahay_summery.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Rpt_hcwise_lock.aspx.designer.vb">
+      <DependentUpon>Rpt_hcwise_lock.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt_hcwise_lock.aspx.vb">
+      <DependentUpon>Rpt_hcwise_lock.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Rpt_kcg_commi_stu_report.aspx.designer.vb">
+      <DependentUpon>Rpt_kcg_commi_stu_report.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt_kcg_commi_stu_report.aspx.vb">
+      <DependentUpon>Rpt_kcg_commi_stu_report.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Rpt_month_summary.aspx.designer.vb">
+      <DependentUpon>Rpt_month_summary.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt_month_summary.aspx.vb">
+      <DependentUpon>Rpt_month_summary.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Rpt_pend_days.aspx.designer.vb">
+      <DependentUpon>Rpt_pend_days.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt_pend_days.aspx.vb">
+      <DependentUpon>Rpt_pend_days.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Rpt_phase.aspx.designer.vb">
+      <DependentUpon>Rpt_phase.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt_phase.aspx.vb">
+      <DependentUpon>Rpt_phase.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Rpt_phase_kkn.aspx.designer.vb">
+      <DependentUpon>Rpt_phase_kkn.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt_phase_kkn.aspx.vb">
+      <DependentUpon>Rpt_phase_kkn.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Rpt_phase_sent.aspx.designer.vb">
+      <DependentUpon>Rpt_phase_sent.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt_phase_sent.aspx.vb">
+      <DependentUpon>Rpt_phase_sent.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Rpt_reconcile.aspx.designer.vb">
+      <DependentUpon>Rpt_reconcile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt_reconcile.aspx.vb">
+      <DependentUpon>Rpt_reconcile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Rpt_reconcile_btn_date.aspx.designer.vb">
+      <DependentUpon>Rpt_reconcile_btn_date.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt_reconcile_btn_date.aspx.vb">
+      <DependentUpon>Rpt_reconcile_btn_date.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Rpt_sms_count.aspx.designer.vb">
+      <DependentUpon>Rpt_sms_count.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt_sms_count.aspx.vb">
+      <DependentUpon>Rpt_sms_count.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Rpt_StudentData.aspx.designer.vb">
+      <DependentUpon>Rpt_StudentData.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt_StudentData.aspx.vb">
+      <DependentUpon>Rpt_StudentData.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Rpt_Student_stat.aspx.designer.vb">
+      <DependentUpon>Rpt_Student_stat.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt_Student_stat.aspx.vb">
+      <DependentUpon>Rpt_Student_stat.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Rpt_stu_status.aspx.designer.vb">
+      <DependentUpon>Rpt_stu_status.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt_stu_status.aspx.vb">
+      <DependentUpon>Rpt_stu_status.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Rpt_Total_count_Application.aspx.designer.vb">
+      <DependentUpon>Rpt_Total_count_Application.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Rpt_Total_count_Application.aspx.vb">
+      <DependentUpon>Rpt_Total_count_Application.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Scheme_on_off.aspx.designer.vb">
+      <DependentUpon>Scheme_on_off.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Scheme_on_off.aspx.vb">
+      <DependentUpon>Scheme_on_off.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Service.svc.vb">
+      <DependentUpon>Service.svc</DependentUpon>
+    </Compile>
+    <Compile Include="Service1.svc.vb">
+      <DependentUpon>Service1.svc</DependentUpon>
+    </Compile>
+    <Compile Include="Service2.svc.vb">
+      <DependentUpon>Service2.svc</DependentUpon>
+    </Compile>
+    <Compile Include="servicetest.aspx.designer.vb">
+      <DependentUpon>servicetest.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="servicetest.aspx.vb">
+      <DependentUpon>servicetest.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Site.Master.designer.vb">
+      <DependentUpon>Site.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Site.Master.vb">
+      <DependentUpon>Site.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SqltoCouchdbdoctransfer.aspx.designer.vb">
+      <DependentUpon>SqltoCouchdbdoctransfer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SqltoCouchdbdoctransfer.aspx.vb">
+      <DependentUpon>SqltoCouchdbdoctransfer.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="sqltocouchphysicalfile.aspx.designer.vb">
+      <DependentUpon>sqltocouchphysicalfile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="sqltocouchphysicalfile.aspx.vb">
+      <DependentUpon>sqltocouchphysicalfile.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="SQLTopdf.aspx.designer.vb">
+      <DependentUpon>SQLTopdf.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SQLTopdf.aspx.vb">
+      <DependentUpon>SQLTopdf.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="srvMYSYbill.svc.vb">
+      <DependentUpon>srvMYSYbill.svc</DependentUpon>
+    </Compile>
+    <Compile Include="studata.vb" />
+    <Compile Include="table_master.vb" />
+    <Compile Include="testaadh.aspx.designer.vb">
+      <DependentUpon>testaadh.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="testaadh.aspx.vb">
+      <DependentUpon>testaadh.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="um_ser\Ium_data.vb" />
+    <Compile Include="um_ser\Ium_mast.vb" />
+    <Compile Include="um_ser\Ium_prnt.vb" />
+    <Compile Include="um_ser\um_data.svc.vb">
+      <DependentUpon>um_data.svc</DependentUpon>
+    </Compile>
+    <Compile Include="um_ser\um_mast.svc.vb">
+      <DependentUpon>um_mast.svc</DependentUpon>
+    </Compile>
+    <Compile Include="um_ser\um_prnt.svc.vb">
+      <DependentUpon>um_prnt.svc</DependentUpon>
+    </Compile>
+    <Compile Include="Uni_Barcode_insert.aspx.designer.vb">
+      <DependentUpon>Uni_Barcode_insert.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Uni_Barcode_insert.aspx.vb">
+      <DependentUpon>Uni_Barcode_insert.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="uni_hod_home.aspx.designer.vb">
+      <DependentUpon>uni_hod_home.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="uni_hod_home.aspx.vb">
+      <DependentUpon>uni_hod_home.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="uni_hod_update.aspx.designer.vb">
+      <DependentUpon>uni_hod_update.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="uni_hod_update.aspx.vb">
+      <DependentUpon>uni_hod_update.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="uni_hod_update_ren.aspx.designer.vb">
+      <DependentUpon>uni_hod_update_ren.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="uni_hod_update_ren.aspx.vb">
+      <DependentUpon>uni_hod_update_ren.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="uni_lock.aspx.designer.vb">
+      <DependentUpon>uni_lock.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="uni_lock.aspx.vb">
+      <DependentUpon>uni_lock.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="uni_update_enroll.aspx.designer.vb">
+      <DependentUpon>uni_update_enroll.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="uni_update_enroll.aspx.vb">
+      <DependentUpon>uni_update_enroll.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Update_bank_detail.aspx.designer.vb">
+      <DependentUpon>Update_bank_detail.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Update_bank_detail.aspx.vb">
+      <DependentUpon>Update_bank_detail.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="UploadDocument.vb" />
+    <Compile Include="UploadDocumentDB.vb">
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Upload_Data_Excel.aspx.designer.vb">
+      <DependentUpon>Upload_Data_Excel.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Upload_Data_Excel.aspx.vb">
+      <DependentUpon>Upload_Data_Excel.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Validations.vb" />
+    <Compile Include="verification.aspx.designer.vb">
+      <DependentUpon>verification.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="verification.aspx.vb">
+      <DependentUpon>verification.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Verification2.aspx.designer.vb">
+      <DependentUpon>Verification2.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Verification2.aspx.vb">
+      <DependentUpon>Verification2.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Verification_distribution.aspx.designer.vb">
+      <DependentUpon>Verification_distribution.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Verification_distribution.aspx.vb">
+      <DependentUpon>Verification_distribution.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="ViewDocument.aspx.designer.vb">
+      <DependentUpon>ViewDocument.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ViewDocument.aspx.vb">
+      <DependentUpon>ViewDocument.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ViewScanDocumnet.vb">
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Web References\AdminService_local\Reference.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\AdminService\Reference.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\Cmpr_data\Reference.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\SSO_WebService\Reference.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\test2client\Reference.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="ws\mysystatnew.asmx.vb">
+      <DependentUpon>mysystatnew.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="yuva.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>yuva.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="YuvaDataSet.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>YuvaDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="YuvaDataSet1.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>YuvaDataSet1.xsd</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Allocation_report.rdlc" />
+    <EmbeddedResource Include="BarcodeSubReport.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Coomwise_summery.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Copy of Rpt_kcg_reconcile.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Districtwise_Enrollment_Summary.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="obj\Debug\CMScholarship.Resources.resources" />
+    <EmbeddedResource Include="PFMS_Print_Batch_Generated_data.rdlc" />
+    <EmbeddedResource Include="Renew\printform_renew.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Renew\Rpt_Application_Receipt_renew.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <Content Include="Rpt_Aadhar_summary.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Rpt_Aadhar_info.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="rpt_active_user_list.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <EmbeddedResource Include="RPT_Application_Lock.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <Content Include="RPT_Application_Lock_dt_btw.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <EmbeddedResource Include="Rpt_Application_Receipt.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rpt_Appln_Sahay_Verification_sheet.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rpt_Appln_Verification_Sheet.rdlc" />
+    <Content Include="Rpt_Bank_list.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Rpt_Bank_list_axis_dbt.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Rpt_Bank_list_axis_neft.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Rpt_Bank_list_canara_neft.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Rpt_Bank_list_hdfc_neft.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Rpt_Bank_list_icici_dbt.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Rpt_Bank_list_icici_neft.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Rpt_Bank_list_hdfc_dbt.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <EmbeddedResource Include="Rpt_Bank_wise.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <Content Include="Rpt_dist_adh_docverfy_sum.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Rpt_dist_adh_rec_sahay_summery.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <EmbeddedResource Include="Rpt_category_gender_sahay.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <Content Include="Rpt_datewise_lockrdlc.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Rpt_datewise_lockrdlc_sub.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <EmbeddedResource Include="Rpt_dist_commi_sahay_taluka.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rpt_dist_commi_sahay.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RPT_Dynamic.rdlc" />
+    <EmbeddedResource Include="Rpt_GroupWiseSummary.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <Content Include="Rpt_hcwise_lock.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <EmbeddedResource Include="RPT_hod_Lock_by_date.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rpt_Instwise_unilockverification.rdlc" />
+    <Content Include="Rpt_kcg_reconcile.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Rpt_kcg_stu_by_com.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Rpt_kcg_reconcile_btn_date.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <EmbeddedResource Include="rpt_Match_record.rdlc" />
+    <Content Include="Rpt_pend_days.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Rpt_month_summary.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Rpt_pend_days_det.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <EmbeddedResource Include="Rpt_PrintForm.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rpt_SchApproved_BnkDetails.rdlc" />
+    <Content Include="rpt_sms_count.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <EmbeddedResource Include="Rpt_StudentDetails_InstWise_PercentileWise.rdlc" />
+    <EmbeddedResource Include="Rpt_Total_Application.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rpt_Studentdata.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rpt_Total_Application_Sub.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Rpt_Uniwise_Enrollment summery_test.rdlc" />
+    <EmbeddedResource Include="Rpt_UniWise_Enrollment_Summary.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <Content Include="Rpt_user_role.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <EmbeddedResource Include="test.rdlc" />
+    <EmbeddedResource Include="Student_summery_by_uni.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserWise_count_sub.rdlc" />
+    <Content Include="User_Wise_App_Locked.rdlc">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\CMStitle.psd" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="obj\Debug\CMScholarship.vbproj.GenerateResource.Cache" />
+    <None Include="obj\Debug\CMScholarship.vbprojResolveAssemblyReference.cache" />
+    <None Include="obj\Debug\DesignTimeResolveAssemblyReferencesInput.cache" />
+    <None Include="Web References\AdminService\adminservice.wsdl" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Data\" />
+    <Folder Include="Excel\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferences Include="Web References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferenceUrl Include="http://10.154.2.107/yuva/test2.svc%3fsingleWsdl">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\test2client\</RelPath>
+      <UpdateFromURL>http://10.154.2.107/yuva/test2.svc%3fsingleWsdl</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>MySettings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>CMScholarship_test2client_test2</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="https://staging5.gujarat.gov.in/ssotest/adminservice/ssoservice.asmx">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\AdminService_local\</RelPath>
+      <UpdateFromURL>https://staging5.gujarat.gov.in/ssotest/adminservice/ssoservice.asmx</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>MySettings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>CMScholarship_AdminService_AdminService</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://localhost/Webservice_studentid/">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\Cmpr_data\</RelPath>
+      <UpdateFromURL>http://localhost/Webservice_studentid/</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>MySettings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>CMScholarship_Cmpr_data_WebService</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="https://sso.gujarat.gov.in/AdminService/AdminService.asmx">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\AdminService\</RelPath>
+      <UpdateFromURL>https://sso.gujarat.gov.in/AdminService/AdminService.asmx</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>MySettings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>CMScholarship_AdminService_AdminService</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="https://sso.gujarat.gov.in/AdminService/SSOService.asmx">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\SSO_WebService\</RelPath>
+      <UpdateFromURL>https://sso.gujarat.gov.in/AdminService/SSOService.asmx</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>MySettings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>CMScholarship_SSO_WebService_SSOService</CachedSettingsPropName>
+    </WebReferenceUrl>
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.VisualBasic.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>60291</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost/yuva</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>http://10.154.2.71/yuva</CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

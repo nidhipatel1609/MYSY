@@ -1,0 +1,478 @@
+﻿
+
+
+
+
+
+
+<%@ Master Language="VB" AutoEventWireup="false" CodeBehind="Admin.master.vb" Inherits="CMScholarship.Admin" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+   <link rel="icon" type="image/png" href="~/image/favicon.ico"/>
+
+    <title>Mukhyamantri Yuva Swavalamban Yojana</title>
+    <meta http-equiv="Expires" content="0">
+    <meta http-equiv="Cache-Control" content="no-cache">
+    <meta http-equiv="Pragma" content="no-cache">
+    <noscript>
+        <div style="font-size: 25px; top: 0px; left: 0px; color: White; width: 100%; height: 100%;
+            position: absolute; background-color: #000000; opacity: 0.7; vertical-align: middle;
+            padding-top: 300px; text-align: center; z-index: 1005;">
+            Javascript is disabled.<br />
+            Please Enable browser javascript first and then hit F5.
+        </div>
+    </noscript>
+    <link href="styleres\resmysy.css" rel="stylesheet" type="text/css" />
+    <script type="text/javascript">
+        function myFunction() {
+            var x = document.getElementById("myTopnav");
+            if (x.className === "topnav") {
+                x.className += " responsive";
+            } else {
+                x.className = "topnav";
+            }
+        }
+    </script>
+
+
+<style>
+.dropdown-submenu {
+  position: relative;
+}
+
+.dropdown-submenu .dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-top: -1px;
+}
+</style>
+
+    <script type="text/javascript">
+       
+        window.onload = function () {
+            if (document.cookie.indexOf("_instance=true") === -1) {
+                document.cookie = "_instance=true";
+                // Set the onunload function
+                window.onunload = function () {
+                    document.cookie = "_instance=true;expires=Thu, 01-Jan-1970 00:00:01 GMT";
+                };
+                // Load the application
+            }
+            else {
+                alert(" Security Alerts.You Are Opening Multiple Window. This window will now close.Still facing problem then try clearing your browser history.");
+                var win = window.open("about:blank", "_self"); win.close();
+                // Notify the user
+            }
+        };
+    </script>
+    <asp:ContentPlaceHolder ID="Head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body  >
+    <form id="Form1" runat="server" method="post" autocomplete="off" >
+      
+    <div class="header">
+        <img class="img" src="Images/Emblem.png" class="img" />
+        <h1>
+            Mukhyamantri Yuva Swavalamban Yojana</h1>
+        <h2>
+            Education Department, Gujarat State.</h2>
+    </div>
+    <div class="topnav" id="myTopnav" runat="server">
+        <a id="Home_p" runat="server" visible="true" href="~/uni_hod_home.aspx">Home</a>
+        <div class="dropdown" id="University_user" visible="false" runat="server">
+            <button class="dropbtn" class="active">
+                University user <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a id="University_user_p1" visible="false" runat="server" href="~/uni_update_enroll.aspx">
+                    Update Enroll</a> <a id="University_user_p2" visible="false" runat="server" href="~/uni_lock.aspx">
+                        Update Enroll</a>
+            </div>
+        </div>
+
+        <table>
+
+
+   
+
+           <%-- <tr>
+                <td>
+                    <%--<asp:Label ID="Label1" runat="server" Text="Label"></asp:Label>
+                    <asp:Label ID="Label2" runat="server" Text="Label"></asp:Label>
+                    <asp:Label ID="Label3" runat="server" Text="Label"></asp:Label>
+                    <asp:Label ID="Label4" runat="server" Text="Label"></asp:Label>
+                     <asp:Label ID="Label5" runat="server" Text="Label"></asp:Label>
+                     <asp:Label ID="Label6" runat="server" Text="Label"></asp:Label>
+                    <asp:Label ID="Label7" runat="server" Text="Label"></asp:Label>--%>
+                   <%--  <asp:Label ID="Label8" runat="server" Text="Label"></asp:Label>--%>
+                   <%-- <asp:Label ID="Label9" runat="server" Text="Label"></asp:Label>--%>
+
+             <%--   </td>
+
+            </tr>--%>
+        </table>
+       
+        <div class="dropdown" id="KCG_p" visible="false" runat="server">
+            <button class="dropbtn" class="active">
+               KCG <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+               <a id="KCG_p1" visible="false" runat="server" href="~/Rpt_phase.aspx">Phase report</a> 
+               <a id="KCG_p2" visible="false" runat="server" href="~/frm_bank_list.aspx">List for Bank</a>
+               <a id="KCG_p3" visible="false" runat="server" href="~/Frm_send_phase_tobank.aspx">Send phase to bank</a>
+               <a id="KCG_p4" visible="false" runat="server" href="~/Frm_bank_reconcile.aspx">Bank Reconcile</a>
+               <a id="KCG_p5" visible="false" runat="server" href="~/Rpt_datewise_kcg.aspx">Datewise reconcile report</a>
+               <a id="KCG_p6" visible="false" runat="server" href="~/Frm_Unlock_Student.aspx">Unlock the application</a>
+               <a id="KCG_p7" visible="false" runat="server" href="~/Frm_Unlock_Student_ren.aspx">Unlock the application Renewal</a>
+               <a id="KCG_p8" visible="false" runat="server" href="~/Rpt_Student_stat.aspx">Pending Rejected Report</a>
+               <a id="KCG_p9" visible="false" runat="server" href="~/frm_excel_tran.aspx">Update from excel</a>
+               <a id="KCG_p10" visible="false" runat="server" href="~/Frm_Reg_Entry.aspx">Offline Entry</a>
+         
+               <a id="KCG_p11" visible="false" runat="server" href="~/Frm_Doc_Verification.aspx">Document Verification</a>
+               <a id="KCG_p12" visible="false" runat="server" href="~/Frm_Doc_Verification_Ren.aspx">Renewal Document Verification</a>
+               <a id="KCG_p13" visible="false" runat="server" href="~/frm_unlock_phase.aspx">Unlock sent Phase</a>
+               <a id="KCG_p14" visible="false" runat="server" href="~/Frm_stu_block.aspx">block student</a>
+               <a id="KCG_p15" visible="false" runat="server" href="~/frm_change_year.aspx">Change admission year</a>
+                      <a id="KCG_p16" visible="false" runat="server" href="~/Frm_Ren_entry.aspx">Offline Entry(for renewal)</a>
+                       <a id="KCG_p17" visible="false" runat="server" href="~/frm_aadh_verify.aspx">Aadhaar Verify</a>
+                                <a id="KCG_p18" visible="false" runat="server" href="~/frm_bypas_aadh.aspx">Aadhaar Bypass</a>
+                <%--<a id="kcg_p19" visible="false" runat="server" href="~/frm_send_datafor_bankverification.aspx">Benificiary Account verification</a>--%>
+
+            </div>
+        </div>
+
+
+
+          <div class="dropdown" id="div_pfms" visible="false" runat="server">
+            <button class="dropbtn" class="active">
+               PFMS <i class="fa fa-caret-down"></i>
+            </button> 
+
+            <div class="dropdown-content">
+               <%--  <button class="dropbtn"  >
+               PFMS1 <i class="fa fa-caret-down"></i>
+            </button> --%>
+                <%--  <div class="dropdown-content"> <a id="test" visible="false" runat="server" href="~/Generate_batch.aspx">test</a> </div>--%>
+               <a id="pf1" visible="false" runat="server" href="~/Generate_batch.aspx">Beneficary Registration (Create Batch)</a> 
+               <a id="pf2" visible="false" runat="server" href="~/PFMS_Genarate_Batch_XML.aspx">Beneficary Registration Generate XML</a>
+                  <a id="pf6" visible="false" runat="server" href="~/PFMS_Batch_History.aspx">Beneficary Registration (Batch History)</a>
+               <a id="pf3" visible="false" runat="server" href="~/PFMS_Generate_bill.aspx">PFMS PYMT Bill Prepration</a>
+               <a id="pf4" visible="false" runat="server" href="~/PFMS_VerifyBill.aspx">PFMS PYMT Generate XML(Upload/download Bill)</a>
+               <a id="pf5" visible="false" runat="server" href="~/PFMS_BillList.aspx"> PFMS PYMT Bill History</a>
+             <a id="pf7" visible="false" runat="server" href="~/PFMS_Studentwise_data.aspx"> Phase/Student PFMS Status</a>
+              
+
+            </div>
+        </div>
+ 
+
+          <div class="dropdown" id="Superuser" visible="false" runat="server">
+            <button class="dropbtn" class="active">
+               Allocation Module <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+               <a id="A1" visible="false" runat="server" href="~/Rpt_phase.aspx">Phase report</a> 
+               <a id="A2" visible="false" runat="server" href="~/frm_bank_list.aspx">List for Bank</a>
+               <a id="A3" visible="false" runat="server" href="~/Frm_send_phase_tobank.aspx">Send phase to bank</a>
+               <a id="A4" visible="false" runat="server" href="~/Frm_bank_reconcile.aspx">Bank Reconcile</a>
+               <a id="A5" visible="false" runat="server" href="~/Rpt_datewise_kcg.aspx">Datewise reconcile report</a>
+               <a id="A6" visible="false" runat="server" href="~/Frm_Unlock_Student.aspx">Unlock the application</a>
+               <a id="A7" visible="false" runat="server" href="~/Frm_Unlock_Student_ren.aspx">Unlock the application Renewal</a>
+               <a id="A8" visible="false" runat="server" href="~/Rpt_Student_stat.aspx">Pending Rejected Report</a>
+               <a id="A9" visible="false" runat="server" href="~/frm_excel_tran.aspx">Update from excel</a>
+               <a id="A10" visible="false" runat="server" href="~/Frm_Reg_Entry.aspx">Offline Entry</a>
+         
+               <a id="A11" visible="false" runat="server" href="~/Frm_Doc_Verification.aspx">Document Verification</a>
+               <a id="A12" visible="false" runat="server" href="~/Frm_Doc_Verification_Ren.aspx">Renewal Document Verification</a>
+               <a id="A13" visible="false" runat="server" href="~/frm_unlock_phase.aspx">Unlock sent Phase</a>
+               <a id="A14" visible="false" runat="server" href="~/Frm_stu_block.aspx">block student</a>
+               <a id="A15" visible="false" runat="server" href="~/frm_change_year.aspx">Change admission year</a>
+                      <a id="A16" visible="false" runat="server" href="~/Frm_Ren_entry.aspx">Offline Entry(for renewal)</a>
+                       <a id="A17" visible="false" runat="server" href="~/frm_aadh_verify.aspx">Aadhaar Verify</a>
+                                <a id="A18" visible="false" runat="server" href="~/frm_bypas_aadh.aspx">Aadhaar Bypass</a>
+
+           
+    
+                 <a id="veria1" visible="false" runat="server" href="~/Verification2.aspx">Allocation</a>
+                 <a id="A19" visible="false" runat="server" href="~/allocation_report.aspx">Allocation Report</a>
+            </div>
+        </div>
+
+        <div class="dropdown" id="commi_allotte" visible="false" runat="server">
+               <button class="dropbtn" class="active">
+               Sanction Sahay <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+               <a id="A20" visible="false" runat="server" href="~/uni_hod_update.aspx">University wise selection</a>
+               <a id="A21" visible="false" runat="server" href="~/uni_hod_update_ren.aspx">University wise selection Renewal</a>
+                <a id="A22" visible="false" runat="server" href="~/allocation_report.aspx">Allocation Report</a>
+              
+            </div>
+
+            
+
+        </div>
+
+
+
+                <div class="dropdown" id="commi_p" visible="false" runat="server">
+            <button class="dropbtn" class="active">
+               Sanction Sahay <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+               <a id="commi_p1" visible="false" runat="server" href="~/uni_hod_update.aspx">University wise selection</a>
+               <a id="commi_p2" visible="false" runat="server" href="~/uni_hod_update_ren.aspx">University wise selection Renewal</a>
+               <a id="commi_p3" visible="false" runat="server" href="~/Uni_Barcode_insert.aspx">Individual student selection</a>
+               <a id="commi_p4" visible="false" runat="server" href="~/frm_create_phase.aspx">Create Phase</a>
+               <a id="commi_p5" visible="false" runat="server" href="~/frm_edit_phase.aspx">Add Student In Phase.</a>
+               <a id="commi_p6" visible="false" runat="server" href="~/Rpt_phase.aspx">Phase Report</a>
+               <a id="commi_p7" visible="false" runat="server" href="~/Rpt_phase_sent.aspx">Sent Phase Report</a>
+               <a id="commi_p8" visible="false" runat="server" href="~/frm_add_phase.aspx">Send phase to KCG</a>
+               <a id="commi_p9" visible="false" runat="server" href="~/Rpt_datewise_hod_lock.aspx">Date wise student lock report</a>
+               <a id="commi_p10" visible="false" runat="server" href="~/Frm_Modify_Record.aspx">Update Record</a>
+
+
+
+               <a id="commi_p11" visible="false" runat="server" href="~/Rpt_Student_stat.aspx">Pending Rejected Report</a>
+               <a id="commi_p12" visible="false" runat="server" href="~/Frm_Doc_Verification.aspx">Document Verification</a>
+               <a id="commi_p13" visible="false" runat="server" href="~/Reports/Frm_Application_Receipt.aspx">Acknowledgement Receipt</a>
+               <a id="commi_p14" visible="false" runat="server" href="~/Frm_Doc_Verification_Ren.aspx">Renewal Document Verification</a>
+               <a id="commi_p15" visible="false" runat="server" href="~/Renew/Frm_Application_Receipt_ren.aspx">Renewal Acknowledgement Receipt</a>
+               <a id="cmo_16" visible="false" runat="server" href="~/frm_change_year.aspx">Change admission year</a>
+                <a id="cmo_17" visible="false" runat="server" href="~/Bulk_pending.aspx">Bulk Pending</a>
+            </div>
+        </div>
+
+         <div class="dropdown" id="commi_operator_p" visible="false" runat="server">
+            <button class="dropbtn" class="active">
+               Insert Sahay <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+               <a id="commi_operator_p1" visible="false" runat="server" href="~/uni_hod_update.aspx">University wise selection</a>
+               <a id="commi_operator_p2" visible="false" runat="server" href="~/uni_hod_update_ren.aspx">University wise selection Renewal</a>
+               <a id="commi_operator_p3" visible="false" runat="server" href="~/Uni_Barcode_insert.aspx">Individual student selection</a>
+                 <a id="commi_operator_p4" visible="false" runat="server" href="~/Additional_payment.aspx">Additional Payment </a>
+
+            </div>
+        </div>
+
+
+
+          <div class="dropdown" id="bankpend" visible="false" runat="server">
+            <button class="dropbtn" class="active">
+               Bank Pending Document Verification <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+              <%-- <a id="Help_Center_P1" visible="false" runat="server" href="~/frm_stu_det.aspx">Check Percentage/Percentile</a>--%>
+               <a id="A23" visible="false" runat="server" href="~/BankDoc_verification_pen.aspx">Document Verification for Bank</a>
+               
+
+            </div>
+        </div>
+
+
+                 <div class="dropdown" id="Help_Center_P" visible="false" runat="server">
+            <button class="dropbtn" class="active">
+               Help Center <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+              <%-- <a id="Help_Center_P1" visible="false" runat="server" href="~/frm_stu_det.aspx">Check Percentage/Percentile</a>--%>
+               <a id="Help_Center_P2" visible="false" runat="server" href="~/Frm_Doc_Verification.aspx">Document Verification</a>
+               <a id="Help_Center_P3" visible="false" runat="server" href="~/Reports/Frm_Application_Receipt.aspx">Acknowledgement Receipt</a>
+               <a id="Help_Center_P4" visible="false" runat="server" href="~/Frm_Doc_Verification_pen.aspx">Pending Document Verification</a>
+
+            </div>
+        </div>
+
+                      <div class="dropdown" id="Help_Center_ren_p" visible="false" runat="server">
+            <button class="dropbtn" class="active">
+               Renewal Help Center <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+               <a id="Help_Center_ren_p1" visible="false" runat="server" href="~/Frm_Doc_Verification_Ren.aspx">Renewal/Delayed Document Verification</a>
+               <a id="Help_Center_ren_p2" visible="false" runat="server" href="~/Renew/Frm_Application_Receipt_ren.aspx">Renewal/Delayed Acknowledgement Receipt</a>
+               <a id="Help_Center_ren_p3" visible="false" runat="server" href="~/Frm_Doc_Verification_Ren_pen.aspx">Pending Renewal/Delayed Document Verification</a>
+ 
+            </div>
+        </div>
+                      <div class="dropdown" id="System_Admin_p" visible="false" runat="server">
+            <button class="dropbtn" class="active">
+               Update application data <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+               <a id="System_Admin_p1" visible="false" runat="server" href="~/Frm_Modify_Record.aspx">Update Record</a>
+               <a id="System_Admin_p2" visible="false" runat="server" href="~/Frm_Modify_stu_Bank.aspx">Update bank/fee details</a>
+               <a id="System_Admin_p3" visible="false" runat="server" href="~/Frm_UserWise_App_locked.aspx">Application Locked by Help Centr List</a>
+               <a id="System_Admin_p4" visible="false" runat="server" href="~/Frm_stu_block.aspx">Block student application</a>
+               <a id="System_Admin_p5" visible="false" runat="server" href="~/Frm_Studata_insert.aspx">Insert studentdata</a>
+        <a id="System_Admin_p6" visible="false" runat="server" href="~/frm_activity.aspx">Bypass Activity</a>
+               <%--<a id="System_Admin_p7" visible="false" runat="server" href="~/frm_upload_docs.aspx">Upload student documents(Higher commissionarate)</a>--%>
+         
+            </div>
+        </div>
+                      <div class="dropdown" id="MIS_p" visible="false" runat="server">
+            <button class="dropbtn" class="active">
+               MIS Reports <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                  <%--<a id="A25" visible="false" runat="server" href="~/Rpt_Cmdashboard_budgetYearwise.aspx">CMdashboard Report</a>--%>
+                <a id="A24" visible="false" runat="server" href="~/Rpt_comm_total.aspx">Commissionratewise Total</a>
+               <a id="MIS_p1" visible="false" runat="server" href="~/Rpt_comm_total.aspx">Commissionratewise Total</a>
+               <a id="MIS_p2" visible="false" runat="server" href="~/commwise_summery.aspx">Commissionratewise Summary</a>
+               <a id="MIS_p3" visible="false" runat="server" href="~/Districtwise_Enrollment_Summary.aspx">Universitywise Summary</a>
+              <%-- <a id="MIS_p4" visible="false" runat="server" href="~/Rpt_Total_count_Application.aspx">Total Application Received</a>--%>
+             <%--  <a id="MIS_p5" visible="false" runat="server" href="~/Rpt_Aadhar_Info.aspx">List of missing Aadhaar Number</a>--%>
+               <a id="MIS_p6" visible="false" runat="server" href="~/Rpt_kcg_commi_stu_report.aspx">Appl verified at Helpcenter (KCG)</a>
+            <%--   <a id="MIS_p7" visible="false" runat="server" href="~/Rpt_Aadhar_summary.aspx">Summary for pending Aadhaar Number</a>--%>
+               <a id="MIS_p8" visible="false" runat="server" href="~/District_commi_sahay.aspx">District-Departmentwise Sahay Summary</a>
+               <a id="MIS_p9" visible="false" runat="server" href="~/District_commi_sahay_taluka.aspx">District-Taluka-Departmentwise Sahay Summary</a>
+               <a id="MIS_p10" visible="false" runat="server" href="~/category_gender_sahay.aspx">Department-category-genderwise  Sahay Summary</a>
+               <a id="MIS_p11" visible="false" runat="server" href="~/Rpt_dist_adh_rec_sahay_summery.aspx">Districtwise Aadhar-Sahay Summary</a>
+               <a id="MIS_p12" visible="false" runat="server" href="~/Rpt_dist_adh_docverfy_sum.aspx">Districtwise Verified student-Aadhaar summary.</a>
+               <a id="MIS_p13" visible="false" runat="server" href="~/Frm_UserWise_App_locked.aspx">Helpcenter wise lock summary</a>
+               <a id="MIS_p14" visible="false" runat="server" href="~/Rpt_stu_status.aspx">Student Status</a>
+               <a id="MIS_p15" visible="false" runat="server" href="~/Rpt_pend_days.aspx">Unprocessed summary</a>
+               <a id="MIS_p16" visible="false" runat="server" href="~/Rpt_month_summary.aspx">Monthly summary</a>
+               <a id="MIS_p17" visible="false" runat="server" href="~/Rpt_phase.aspx">Phase Report</a>
+               <a id="MIS_p18" visible="false" runat="server" href="~/Rpt_phase_sent.aspx">Sent Phase Report</a>
+               <a id="MIS_p19" visible="false" runat="server" href="~/Rpt_Student_stat.aspx">Pending Rejected Report</a>
+               <a id="MIS_p20" visible="false" runat="server" href="~/Rpt_active_user_list.aspx">Active SSO user list</a>
+               <a id="MIS_p21" visible="false" runat="server" href="~/Rpt_phase_kkn.aspx">KKN Report</a>
+               <a id="MIS_p22" visible="false" runat="server" href="~/Rpt_datewise_lock.aspx">Datewise lock</a>
+                                                <a id="MIS_p23" visible="false" runat="server" href="~/Rpt_sms_count.aspx">MYSY sms count</a>
+            </div>
+        </div>
+
+              <div class="dropdown" id="CMD_A" visible="false" runat="server">
+            <button class="dropbtn" class="active">
+               Reports <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+               <a id="CMD_A1" visible="false" runat="server" href="~/Rpt_comm_total.aspx">Commissionratewise Total</a>
+ 
+                                 
+            </div>
+        </div>
+
+
+
+                      <div class="dropdown" id="Reports_p" visible="false" runat="server">
+            <button class="dropbtn" class="active">
+               Reports <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+               <a id="Reports_p1" visible="false" runat="server" href="~/Rpt_Total_count_Application.aspx">Total Application Received</a>
+               <a id="Reports_p2" visible="false" runat="server" href="~/Rpt_StudentData.aspx">Student Data</a>
+               <a id="Reports_p3" visible="false" runat="server" href="~/Rpt_Appli_Lock_Btw_Datewise.aspx">Application Locked Between Given Dates</a>
+               <a id="Reports_p4" visible="false" runat="server" href="~/Districtwise_Enrollment_Summary.aspx">Universitywise Summary</a>
+               <a id="Reports_p5" visible="false" runat="server" href="~/Rpt_datewise_lock.aspx">Datewise lock</a>
+            </div>
+        </div>
+                      <div class="dropdown" id="Mst_p" visible="false" runat="server">
+            <button class="dropbtn" class="active">
+               Update Master <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+               <a id="Mst_p1" visible="false" runat="server" href="~/frm_add_master.aspx">Add University</a>
+               <a id="Mst_p2" visible="false" runat="server" href="~/frm_add_pmaster_new.aspx">Add Programme</a>
+               <a id="Mst_p3" visible="false" runat="server" href="~/frm_add_Pmaster.aspx">Assign Programme</a>
+               <a id="Mst_p4" visible="false" runat="server" href="~/frm_add_imaster.aspx">Add Institute</a>
+               <a id="Mst_p5" visible="false" runat="server" href="~/frm_add_cmaster.aspx">Add Course</a>
+
+            </div>
+        </div>
+            <a id="Logout_p" runat="server" visible="true" href="~/frm_admin.aspx">Logout</a>
+
+
+
+
+
+        <%--        <a id="n3" runat="server" visible="true" href="Frm_open_stat.aspx">Student status</a>
+        <a id="n4" runat="server" visible="true" href="Frm_Stu_contact.aspx">Contact us</a>--%>
+        <%--  <div class="dropdown" id="n5" runat="server">
+            <button class="dropbtn" class="active">
+                Login/Register for 2018-19<i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                <a id="n51" visible="true" runat="server" href="~/frm_prev_notice2.aspx">Login/Register
+                    for 2018-19 </a><a id="n52" visible="true" runat="server" href="~/Frm_Del_notice.aspx">
+                        Delayed link 2018-19 </a>
+            </div>
+        </div>--%>
+        <%--        <div class="dropdown" id="n6" runat="server">
+            <button class="dropbtn" class="active">
+                Login/Register for 2019-20<i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                 <a id="A1" visible="true" runat="server" href="~/Frm_Stu_Login.aspx">Fresh Application
+                </a>
+                <a id="n61" visible="true" runat="server" href="~/Frm_Stu_Login_ren.aspx">Renewal Application
+                </a>
+                                <a id="A2" visible="true" runat="server" href="~/Frm_Del_notice.aspx">Delayed Application
+                </a>
+            </div>
+        </div>--%>
+        <%--  <a id="A2" runat="server" visible="true">Logout </a>
+        <a href="#about">About</a> --%>
+        <a href="javascript:void(0);" class="icon" onclick="myFunction()">&#9776;</a>
+        <%--     <table width="100%" cellpadding="0" cellspacing="0" class="simtext" >
+            <tr>
+                <td id="Td3" class="noticetitle" align="left" colspan="2">
+                    <asp:Label ID="Label3" runat="server" Width="100%" Font-Bold="True" Height="16px"></asp:Label>
+                </td>
+            </tr>
+        </table>--%>
+    </div>
+    <div style="height: 100%;" class="simtext">
+        <asp:Table ID ="tbluser" runat="server" BackColor ="#FAC001"  Width ="100%" Height ="20px" BorderStyle ="Solid" BorderColor ="#561420" BorderWidth ="1px">
+                <asp:TableRow>
+                    <asp:TableCell HorizontalAlign ="Left" foreColor ="#561420" Font-Bold ="true"  >
+                        <asp:Label ID ="uname" runat ="server"  ></asp:Label>
+
+                    </asp:TableCell>
+                     <asp:TableCell HorizontalAlign ="right" foreColor ="#561420" Font-Bold ="true"  >
+                        <asp:Label ID ="schyr" runat ="server"  ></asp:Label>
+
+                    </asp:TableCell>
+
+                </asp:TableRow>
+
+            </asp:Table>
+        <asp:ContentPlaceHolder ID="MainContent" runat="server"  >
+        </asp:ContentPlaceHolder>
+        <asp:HiddenField ID="HDN_student" runat="server" ClientIDMode="Static" />
+    </div>
+
+    <div class="footer">
+        <table style="width: 100%;" border="0">
+            <tr>
+                <td>
+                    <strong>MYSY helpline numbers: 079-26566000,7043333181 (10:30 AM to 01:00 PM & 02:00
+                        PM to 06:00 PM) </strong>
+                </td>
+            </tr>
+            <tr>
+                <td style="width: 100%; text-align: center; color: #fff;">
+                    <asp:HyperLink ID="hl_contact" runat="server" NavigateUrl="~/Frm_Stu_contact.aspx"
+                        ForeColor="White">Contact Us</asp:HyperLink>
+                    &nbsp;
+                </td>
+            </tr>
+            <tr>
+                <td style="width: 100%; text-align: center; color: #fff;">
+                    Designed, Developed &amp; Hosted by : <a href="https://guj.nic.in/" target="_blank"
+                        style="color: #fff;">National Informatics Centre, Gujarat State Centre </a>-
+                    All Rights Reserved
+                    <asp:LinkButton ID="lnkPrvcy" runat="server" Style="color: #fff;">Privacy Policy</asp:LinkButton>
+                </td>
+            </tr>
+        </table>
+    </div>
+    <div class="clear">
+    </div>
+    </form>
+</body>
+</html>

@@ -1,0 +1,2886 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2016/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="CMScholarshipDataSet">
+      <ConnectionProperties>
+        <DataProvider>System.Data.DataSet</DataProvider>
+        <ConnectString>/* Local Connection */</ConnectString>
+      </ConnectionProperties>
+      <rd:DataSourceID>b335de34-54ec-425a-89b5-984e1cde5647</rd:DataSourceID>
+    </DataSource>
+  </DataSources>
+  <DataSets>
+    <DataSet Name="DS_ApplReceipt">
+      <Query>
+        <DataSourceName>CMScholarshipDataSet</DataSourceName>
+        <CommandText>/* Local Query */</CommandText>
+      </Query>
+      <Fields>
+        <Field Name="StudentId">
+          <DataField>StudentId</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="BoardName">
+          <DataField>BoardName</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="HSCBoardId">
+          <DataField>HSCBoardId</DataField>
+          <rd:TypeName>System.Int16</rd:TypeName>
+        </Field>
+        <Field Name="HSCStreamId">
+          <DataField>HSCStreamId</DataField>
+          <rd:TypeName>System.Int16</rd:TypeName>
+        </Field>
+        <Field Name="HSCYear">
+          <DataField>HSCYear</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="HSCSeatNo">
+          <DataField>HSCSeatNo</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="HSCMonth">
+          <DataField>HSCMonth</DataField>
+          <rd:TypeName>System.Int16</rd:TypeName>
+        </Field>
+        <Field Name="Student">
+          <DataField>Student</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="DOB">
+          <DataField>DOB</DataField>
+          <rd:TypeName>System.DateTime</rd:TypeName>
+        </Field>
+        <Field Name="Gender">
+          <DataField>Gender</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Category">
+          <DataField>Category</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="MobileNo">
+          <DataField>MobileNo</DataField>
+          <rd:TypeName>System.Decimal</rd:TypeName>
+        </Field>
+        <Field Name="STDCode">
+          <DataField>STDCode</DataField>
+          <rd:TypeName>System.Decimal</rd:TypeName>
+        </Field>
+        <Field Name="PhoneNo">
+          <DataField>PhoneNo</DataField>
+          <rd:TypeName>System.Decimal</rd:TypeName>
+        </Field>
+        <Field Name="EmailID">
+          <DataField>EmailID</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="CAdd1">
+          <DataField>CAdd1</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="CCity">
+          <DataField>CCity</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="CDistID">
+          <DataField>CDistID</DataField>
+          <rd:TypeName>System.Int32</rd:TypeName>
+        </Field>
+        <Field Name="District_name">
+          <DataField>District_name</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="CTalukaID">
+          <DataField>CTalukaID</DataField>
+          <rd:TypeName>System.Int32</rd:TypeName>
+        </Field>
+        <Field Name="Taluka">
+          <DataField>Taluka</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="CPinCode">
+          <DataField>CPinCode</DataField>
+          <rd:TypeName>System.Decimal</rd:TypeName>
+        </Field>
+        <Field Name="LossAs">
+          <DataField>LossAs</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Martyr_PH">
+          <DataField>Martyr_PH</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="ServiceIn">
+          <DataField>ServiceIn</DataField>
+          <rd:TypeName>System.Int16</rd:TypeName>
+        </Field>
+        <Field Name="Profession">
+          <DataField>Profession</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Father_Education">
+          <DataField>Father_Education</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Mother_Profession">
+          <DataField>Mother_Profession</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Mother_Education">
+          <DataField>Mother_Education</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Father_Income">
+          <DataField>Father_Income</DataField>
+          <rd:TypeName>System.Decimal</rd:TypeName>
+        </Field>
+        <Field Name="Mother_Income">
+          <DataField>Mother_Income</DataField>
+          <rd:TypeName>System.Decimal</rd:TypeName>
+        </Field>
+        <Field Name="Other_Income">
+          <DataField>Other_Income</DataField>
+          <rd:TypeName>System.Decimal</rd:TypeName>
+        </Field>
+        <Field Name="Total_Income">
+          <DataField>Total_Income</DataField>
+          <rd:TypeName>System.Decimal</rd:TypeName>
+        </Field>
+        <Field Name="School_Name">
+          <DataField>School_Name</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="School_Address">
+          <DataField>School_Address</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="SVIllage">
+          <DataField>SVIllage</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="School_LL_PhoneNo">
+          <DataField>School_LL_PhoneNo</DataField>
+          <rd:TypeName>System.Decimal</rd:TypeName>
+        </Field>
+        <Field Name="Percentage">
+          <DataField>Percentage</DataField>
+          <rd:TypeName>System.Decimal</rd:TypeName>
+        </Field>
+        <Field Name="Percentile">
+          <DataField>Percentile</DataField>
+          <rd:TypeName>System.Decimal</rd:TypeName>
+        </Field>
+        <Field Name="Father_proffession_othr">
+          <DataField>Father_proffession_othr</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Mother_proffession_othr">
+          <DataField>Mother_proffession_othr</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Stream">
+          <DataField>Stream</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Yr_Tut_Fees">
+          <DataField>Yr_Tut_Fees</DataField>
+          <rd:TypeName>System.Int32</rd:TypeName>
+        </Field>
+        <Field Name="Yr_Oth_Fees">
+          <DataField>Yr_Oth_Fees</DataField>
+          <rd:TypeName>System.Int32</rd:TypeName>
+        </Field>
+        <Field Name="Yr_Tot_Fees">
+          <DataField>Yr_Tot_Fees</DataField>
+          <rd:TypeName>System.Int32</rd:TypeName>
+        </Field>
+        <Field Name="Instute_Name">
+          <DataField>Instute_Name</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Programe_Name">
+          <DataField>Programe_Name</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Course_Name">
+          <DataField>Course_Name</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Duration_Course">
+          <DataField>Duration_Course</DataField>
+          <rd:TypeName>System.Int16</rd:TypeName>
+        </Field>
+        <Field Name="Print_ID">
+          <DataField>Print_ID</DataField>
+          <rd:TypeName>System.Int32</rd:TypeName>
+        </Field>
+        <Field Name="Oth_Programe">
+          <DataField>Oth_Programe</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Oth_Course">
+          <DataField>Oth_Course</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Oth_University">
+          <DataField>Oth_University</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Programe_Code">
+          <DataField>Programe_Code</DataField>
+          <rd:TypeName>System.Int32</rd:TypeName>
+        </Field>
+        <Field Name="University_Code">
+          <DataField>University_Code</DataField>
+          <rd:TypeName>System.Int32</rd:TypeName>
+        </Field>
+        <Field Name="Institute_Code">
+          <DataField>Institute_Code</DataField>
+          <rd:TypeName>System.Int32</rd:TypeName>
+        </Field>
+        <Field Name="Course_Code">
+          <DataField>Course_Code</DataField>
+          <rd:TypeName>System.Int32</rd:TypeName>
+        </Field>
+        <Field Name="Oth_Institute">
+          <DataField>Oth_Institute</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="SVIllage1">
+          <DataField>SVIllage</DataField>
+          <rd:TypeName>System.Int32</rd:TypeName>
+        </Field>
+        <Field Name="SDistID">
+          <DataField>SDistID</DataField>
+          <rd:TypeName>System.Int32</rd:TypeName>
+        </Field>
+        <Field Name="STalukaID">
+          <DataField>STalukaID</DataField>
+          <rd:TypeName>System.Int32</rd:TypeName>
+        </Field>
+        <Field Name="oth_district">
+          <DataField>oth_district</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="oth_taluka">
+          <DataField>oth_taluka</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="total_amount">
+          <DataField>total_amount</DataField>
+          <rd:TypeName>System.Int32</rd:TypeName>
+        </Field>
+        <Field Name="Type_Instute">
+          <DataField>Type_Instute</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Instute_Add">
+          <DataField>Instute_Add</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Inst_State">
+          <DataField>Inst_State</DataField>
+          <rd:TypeName>System.Int16</rd:TypeName>
+        </Field>
+        <Field Name="Inst_District">
+          <DataField>Inst_District</DataField>
+          <rd:TypeName>System.Int16</rd:TypeName>
+        </Field>
+        <Field Name="Inst_Taluka">
+          <DataField>Inst_Taluka</DataField>
+          <rd:TypeName>System.Int16</rd:TypeName>
+        </Field>
+        <Field Name="Inst_Pincode">
+          <DataField>Inst_Pincode</DataField>
+          <rd:TypeName>System.Decimal</rd:TypeName>
+        </Field>
+        <Field Name="School_dist">
+          <DataField>School_dist</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="School_taluka">
+          <DataField>School_taluka</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="std">
+          <DataField>std</DataField>
+          <rd:TypeName>System.Byte</rd:TypeName>
+        </Field>
+        <Field Name="Father">
+          <DataField>Father</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="NameOfMother">
+          <DataField>NameOfMother</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="University_Name">
+          <DataField>University_Name</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="oth_state">
+          <DataField>oth_state</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="School_District">
+          <DataField>School_District</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="TFW">
+          <DataField>TFW</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="NRI">
+          <DataField>NRI</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="PAN_Mother">
+          <DataField>PAN_Mother</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="PAN_Father">
+          <DataField>PAN_Father</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="hostel_status">
+          <DataField>hostel_status</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="hostel_type">
+          <DataField>hostel_type</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="hostel_room_no">
+          <DataField>hostel_room_no</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="hostel_block_no">
+          <DataField>hostel_block_no</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="hostel_add">
+          <DataField>hostel_add</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="hdistrict">
+          <DataField>hdistrict</DataField>
+          <rd:TypeName>System.Int32</rd:TypeName>
+        </Field>
+        <Field Name="Other_Scholarship">
+          <DataField>Other_Scholarship</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Bank_ID">
+          <DataField>Bank_ID</DataField>
+          <rd:TypeName>System.Int32</rd:TypeName>
+        </Field>
+        <Field Name="BANK_IFSC_CD">
+          <DataField>BANK_IFSC_CD</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="BANK_NM">
+          <DataField>BANK_NM</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="ADDRESS">
+          <DataField>ADDRESS</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="CITY_NM">
+          <DataField>CITY_NM</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Bank_AC">
+          <DataField>Bank_AC</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Pr_Sci">
+          <DataField>Pr_Sci</DataField>
+          <rd:TypeName>System.Decimal</rd:TypeName>
+        </Field>
+        <Field Name="branchname">
+          <DataField>branchname</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="BANK_CD">
+          <DataField>BANK_CD</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="aadhar_no">
+          <DataField>aadhar_no</DataField>
+          <rd:TypeName>System.Decimal</rd:TypeName>
+        </Field>
+        <Field Name="ration_card_no">
+          <DataField>ration_card_no</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="instdist">
+          <DataField>instdist</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="insttal">
+          <DataField>insttal</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="cadd1tal">
+          <DataField>cadd1tal</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="cadd1vil">
+          <DataField>cadd1vil</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Oth_Schp">
+          <DataField>Oth_Schp</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Details_remarks">
+          <DataField>Details_remarks</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Enroll_no">
+          <DataField>Enroll_no</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="AadhVerfyName">
+          <DataField>AadhVerfyName</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Eligible_amt_scholarship">
+          <DataField>Eligible_amt_scholarship</DataField>
+          <rd:TypeName>System.Decimal</rd:TypeName>
+        </Field>
+        <Field Name="Doc_Lock_date">
+          <DataField>Doc_Lock_date</DataField>
+          <rd:TypeName>System.DateTime</rd:TypeName>
+        </Field>
+        <Field Name="sch_year">
+          <DataField>sch_year</DataField>
+          <rd:TypeName>System.Int32</rd:TypeName>
+        </Field>
+      </Fields>
+      <rd:DataSetInfo>
+        <rd:DataSetName>CMScholarshipDataSet</rd:DataSetName>
+        <rd:SchemaPath>E:\Project\final Mysy Yuva(with diploma &amp; Scholarship Changes)\Yuva\Reports\CMScholarshipDataSet.xsd</rd:SchemaPath>
+        <rd:TableName>RPT_PrintApplForm_A</rd:TableName>
+        <rd:TableAdapterFillMethod>Fill</rd:TableAdapterFillMethod>
+        <rd:TableAdapterGetDataMethod>GetData</rd:TableAdapterGetDataMethod>
+        <rd:TableAdapterName>RPT_PrintApplForm_ATableAdapter</rd:TableAdapterName>
+      </rd:DataSetInfo>
+    </DataSet>
+    <DataSet Name="DataSet1">
+      <Query>
+        <DataSourceName>CMScholarshipDataSet</DataSourceName>
+        <CommandText>/* Local Query */</CommandText>
+      </Query>
+      <Fields>
+        <Field Name="userid">
+          <DataField>userid</DataField>
+          <rd:TypeName>System.Int32</rd:TypeName>
+        </Field>
+        <Field Name="Full_name">
+          <DataField>Full_name</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Login_name">
+          <DataField>Login_name</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Office_Name">
+          <DataField>Office_Name</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Designation">
+          <DataField>Designation</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Mobile_no">
+          <DataField>Mobile_no</DataField>
+          <rd:TypeName>System.Double</rd:TypeName>
+        </Field>
+        <Field Name="Office_id">
+          <DataField>Office_id</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="dist_name">
+          <DataField>dist_name</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="SSOdesID">
+          <DataField>SSOdesID</DataField>
+          <rd:TypeName>System.Int64</rd:TypeName>
+        </Field>
+        <Field Name="SSOofficeID">
+          <DataField>SSOofficeID</DataField>
+          <rd:TypeName>System.Int64</rd:TypeName>
+        </Field>
+      </Fields>
+      <rd:DataSetInfo>
+        <rd:DataSetName>CMScholarshipDataSet</rd:DataSetName>
+        <rd:SchemaPath>E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\Reports\CMScholarshipDataSet.xsd</rd:SchemaPath>
+        <rd:TableName>A_get_ssodata_for_print</rd:TableName>
+        <rd:TableAdapterFillMethod>Fill</rd:TableAdapterFillMethod>
+        <rd:TableAdapterGetDataMethod>GetData</rd:TableAdapterGetDataMethod>
+        <rd:TableAdapterName>A_get_ssodata_for_printTableAdapter</rd:TableAdapterName>
+      </rd:DataSetInfo>
+    </DataSet>
+  </DataSets>
+  <ReportSections>
+    <ReportSection>
+      <Body>
+        <ReportItems>
+          <Textbox Name="Textbox6">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Acknowledgement Receipt</Value>
+                    <Style>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>16pt</FontSize>
+                      <FontWeight>Bold</FontWeight>
+                      <TextDecoration>Underline</TextDecoration>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Center</TextAlign>
+                </Style>
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox6</rd:DefaultName>
+            <Top>0.63208in</Top>
+            <Left>1.79054in</Left>
+            <Height>0.36375in</Height>
+            <Width>2.69622in</Width>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Subreport Name="BarcodeSubReport">
+            <ReportName>BarcodeSubReport</ReportName>
+            <Top>0.85in</Top>
+            <Left>4.66742in</Left>
+            <Height>0.39583in</Height>
+            <Width>2.22554in</Width>
+            <ZIndex>1</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+            </Style>
+          </Subreport>
+          <Textbox Name="Textbox8">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Date of Birth:</Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value xml:space="preserve">  </Value>
+                    <Style />
+                  </TextRun>
+                  <TextRun>
+                    <Value>=CDate(First(Fields!DOB.Value, "DS_ApplReceipt")).ToString("dd.MM.yyyy")</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox2</rd:DefaultName>
+            <Top>1.43687in</Top>
+            <Left>4.20934in</Left>
+            <Height>0.23193in</Height>
+            <Width>2.82722in</Width>
+            <ZIndex>2</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox30">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Family's Annual Income (Rs.): </Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>=First(Fields!Total_Income.Value, "DS_ApplReceipt")</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox2</rd:DefaultName>
+            <Top>2.5688in</Top>
+            <Left>0.1896in</Left>
+            <Height>0.2375in</Height>
+            <Width>3.02514in</Width>
+            <ZIndex>3</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox10">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Category: </Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>=First(Fields!Category.Value, "DS_ApplReceipt")</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox2</rd:DefaultName>
+            <Top>2.26325in</Top>
+            <Left>2.36724in</Left>
+            <Height>0.25in</Height>
+            <Width>1.78848in</Width>
+            <ZIndex>4</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox9">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Gender: </Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>=First(Fields!Gender.Value, "DS_ApplReceipt")</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox2</rd:DefaultName>
+            <Top>1.71884in</Top>
+            <Left>2.36808in</Left>
+            <Height>0.2375in</Height>
+            <Width>1.78709in</Width>
+            <ZIndex>5</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox12">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Name: </Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>=First(Fields!Student.Value, "DS_ApplReceipt")</Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox12</rd:DefaultName>
+            <Top>1.43687in</Top>
+            <Left>0.1896in</Left>
+            <Height>0.25in</Height>
+            <Width>3.96557in</Width>
+            <ZIndex>6</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox13">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Board: </Value>
+                    <Style>
+                      <FontStyle>Normal</FontStyle>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>12pt</FontSize>
+                      <FontWeight>Bold</FontWeight>
+                      <TextDecoration>None</TextDecoration>
+                      <Color>#000000</Color>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>=First(Fields!BoardName.Value, "DS_ApplReceipt")</Value>
+                    <Style>
+                      <FontStyle>Normal</FontStyle>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>12pt</FontSize>
+                      <FontWeight>Normal</FontWeight>
+                      <TextDecoration>None</TextDecoration>
+                      <Color>#000000</Color>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox2</rd:DefaultName>
+            <Top>1.70911in</Top>
+            <Left>0.1896in</Left>
+            <Height>0.24584in</Height>
+            <Width>2.15125in</Width>
+            <ZIndex>7</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox23">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>=IIf(Sum(Fields!HSCStreamId.Value, "DS_ApplReceipt")&lt;3,"Stream:","Admission:")</Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value xml:space="preserve"> </Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>=First(Fields!Stream.Value, "DS_ApplReceipt")</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox23</rd:DefaultName>
+            <Top>1.98963in</Top>
+            <Left>2.36808in</Left>
+            <Height>0.24584in</Height>
+            <Width>1.78709in</Width>
+            <ZIndex>8</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox11">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>=IIf(Sum(Fields!HSCStreamId.Value, "DS_ApplReceipt")&lt;3,"Seat No.","Enrollment no")</Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>:</Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value xml:space="preserve"> </Value>
+                    <Style />
+                  </TextRun>
+                  <TextRun>
+                    <Value>=First(Fields!HSCSeatNo.Value, "DS_ApplReceipt")</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox2</rd:DefaultName>
+            <Top>1.97158in</Top>
+            <Left>0.20294in</Left>
+            <Height>0.25in</Height>
+            <Width>2.15125in</Width>
+            <ZIndex>9</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox17">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>=iif(first(Fields!HSCStreamId.Value, "DS_ApplReceipt")=3,"Diploma Percentage:","Percentage:")</Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value xml:space="preserve"> </Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>=First(Fields!Percentage.Value, "DS_ApplReceipt")</Value>
+                    <Style>
+                      <FontWeight>Normal</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox2</rd:DefaultName>
+            <Top>2.26325in</Top>
+            <Left>0.19034in</Left>
+            <Height>0.25in</Height>
+            <Width>2.15051in</Width>
+            <ZIndex>10</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox76">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>University: </Value>
+                    <Style>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>12pt</FontSize>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>=iif(first(Fields!University_Code.Value,"DS_ApplReceipt")= 0,First(Fields!Oth_University.Value, "DS_ApplReceipt"),First(Fields!University_Name.Value, "DS_ApplReceipt"))</Value>
+                    <Style>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>12pt</FontSize>
+                      <FontWeight>Normal</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox76</rd:DefaultName>
+            <Top>7.25506cm</Top>
+            <Left>0.48158cm</Left>
+            <Height>0.6cm</Height>
+            <Width>17.39128cm</Width>
+            <ZIndex>11</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox77">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Programme: </Value>
+                    <Style>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>12pt</FontSize>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>=iif(first(Fields!Programe_Code.Value,"DS_ApplReceipt")= 0,First(Fields!Oth_Programe.Value, "DS_ApplReceipt"),First(Fields!Programe_Name.Value, "DS_ApplReceipt"))</Value>
+                    <Style>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>12pt</FontSize>
+                      <FontWeight>Normal</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox76</rd:DefaultName>
+            <Top>7.92563cm</Top>
+            <Left>0.46484cm</Left>
+            <Height>0.6cm</Height>
+            <Width>17.40802cm</Width>
+            <ZIndex>12</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox78">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Institute: </Value>
+                    <Style>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>12pt</FontSize>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>=iif(first(Fields!Institute_Code.Value,"DS_ApplReceipt")= 0,First(Fields!Oth_Institute.Value, "DS_ApplReceipt"),First(Fields!Instute_Name.Value, "DS_ApplReceipt"))</Value>
+                    <Style>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>12pt</FontSize>
+                      <FontWeight>Normal</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox76</rd:DefaultName>
+            <Top>8.5609cm</Top>
+            <Left>0.46484cm</Left>
+            <Height>0.6cm</Height>
+            <Width>17.40802cm</Width>
+            <ZIndex>13</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox34">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Yearly Tuition Fees in Rs. : </Value>
+                    <Style>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>12pt</FontSize>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>=First(Fields!Yr_Tut_Fees.Value, "DS_ApplReceipt")</Value>
+                    <Style>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>12pt</FontSize>
+                      <FontWeight>Normal</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox34</rd:DefaultName>
+            <Top>3.66299in</Top>
+            <Left>0.18301in</Left>
+            <Height>0.25in</Height>
+            <Width>6.85355in</Width>
+            <ZIndex>14</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Line Name="Line2">
+            <Top>5.08381in</Top>
+            <Left>0.07522in</Left>
+            <Height>0in</Height>
+            <Width>7.01782in</Width>
+            <ZIndex>15</ZIndex>
+            <Style>
+              <Border>
+                <Style>Solid</Style>
+              </Border>
+            </Style>
+          </Line>
+          <Image Name="Image3">
+            <Source>Embedded</Source>
+            <Value>download</Value>
+            <Sizing>FitProportional</Sizing>
+            <Top>0.05in</Top>
+            <Left>0.30704in</Left>
+            <Height>0.94583in</Height>
+            <Width>0.54377in</Width>
+            <ZIndex>16</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+            </Style>
+          </Image>
+          <Textbox Name="Textbox22">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Mukhyamantri Yuva Swavalamban Yojana</Value>
+                    <Style>
+                      <FontSize>12pt</FontSize>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Center</TextAlign>
+                </Style>
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox1</rd:DefaultName>
+            <Top>0.05in</Top>
+            <Left>0.85081in</Left>
+            <Height>0.25in</Height>
+            <Width>4.66686in</Width>
+            <ZIndex>17</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox27">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Education Department,Gujarat State.</Value>
+                    <Style>
+                      <FontSize>12pt</FontSize>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Center</TextAlign>
+                </Style>
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox1</rd:DefaultName>
+            <Top>0.3in</Top>
+            <Left>1.7133in</Left>
+            <Height>0.25in</Height>
+            <Width>3.17728in</Width>
+            <ZIndex>18</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox4">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>="Locked Date: "+Format(First(Fields!Doc_Lock_date.Value, "DS_ApplReceipt"),"dd-MM-yyyy")</Value>
+                    <Style>
+                      <FontFamily>calibr</FontFamily>
+                      <FontSize>8pt</FontSize>
+                      <Format>dd MMM yyyy</Format>
+                      <Color>DimGray</Color>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Right</TextAlign>
+                </Style>
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox2</rd:DefaultName>
+            <Top>0.59444in</Top>
+            <Left>4.71975in</Left>
+            <Height>0.18056in</Height>
+            <Width>2.1608in</Width>
+            <ZIndex>19</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox14">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Acknowledgement Receipt</Value>
+                    <Style>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>16pt</FontSize>
+                      <FontWeight>Bold</FontWeight>
+                      <TextDecoration>Underline</TextDecoration>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Center</TextAlign>
+                </Style>
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox6</rd:DefaultName>
+            <Top>5.68831in</Top>
+            <Left>1.92179in</Left>
+            <Height>0.36375in</Height>
+            <Width>2.625in</Width>
+            <ZIndex>20</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Subreport Name="BarcodeSubReport2">
+            <ReportName>BarcodeSubReport</ReportName>
+            <Top>5.88123in</Top>
+            <Left>4.66742in</Left>
+            <Height>0.39583in</Height>
+            <Width>2.33334in</Width>
+            <ZIndex>21</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+            </Style>
+          </Subreport>
+          <Textbox Name="Textbox40">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>="Date: "+FormatDateTime(today().Now)</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox35</rd:DefaultName>
+            <Top>8.95469in</Top>
+            <Left>0.24775in</Left>
+            <Height>0.25in</Height>
+            <Width>2.63542in</Width>
+            <ZIndex>22</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox42">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Help Centre:</Value>
+                    <Style />
+                  </TextRun>
+                  <TextRun>
+                    <Value>=First(Fields!Office_Name.Value, "DataSet1")</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox35</rd:DefaultName>
+            <Top>9.49775in</Top>
+            <Left>0.27135in</Left>
+            <Height>0.48194in</Height>
+            <Width>3.05534in</Width>
+            <ZIndex>23</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox43">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Signature of Help Centre Co-ordinator</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox35</rd:DefaultName>
+            <Top>8.95469in</Top>
+            <Left>4.42322in</Left>
+            <Height>0.25in</Height>
+            <Width>2.70169in</Width>
+            <ZIndex>24</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Image Name="Image4">
+            <Source>Embedded</Source>
+            <Value>download</Value>
+            <Sizing>FitProportional</Sizing>
+            <Top>5.10623in</Top>
+            <Left>0.37178in</Left>
+            <Height>0.94583in</Height>
+            <Width>0.52917in</Width>
+            <ZIndex>25</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+            </Style>
+          </Image>
+          <Textbox Name="Textbox32">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Mukhyamantri Yuva Swavalamban Yojana</Value>
+                    <Style>
+                      <FontSize>12pt</FontSize>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Center</TextAlign>
+                </Style>
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox1</rd:DefaultName>
+            <Top>5.10623in</Top>
+            <Left>0.91555in</Left>
+            <Height>0.25in</Height>
+            <Width>4.77465in</Width>
+            <ZIndex>26</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox33">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Education Department,Gujarat State.</Value>
+                    <Style>
+                      <FontSize>12pt</FontSize>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Center</TextAlign>
+                </Style>
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox1</rd:DefaultName>
+            <Top>5.35623in</Top>
+            <Left>1.77804in</Left>
+            <Height>0.25in</Height>
+            <Width>3.28507in</Width>
+            <ZIndex>27</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox5">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>="Locked Date: "+Format(First(Fields!Doc_Lock_date.Value, "DS_ApplReceipt"),"dd-MM-yyyy")</Value>
+                    <Style>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>8pt</FontSize>
+                      <Format>dd MMM yyyy</Format>
+                      <Color>DimGray</Color>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Right</TextAlign>
+                </Style>
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox2</rd:DefaultName>
+            <Top>5.61179in</Top>
+            <Left>5.09089in</Left>
+            <Height>0.19444in</Height>
+            <Width>1.90525in</Width>
+            <ZIndex>28</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox119">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Student Copy</Value>
+                    <Style>
+                      <FontStyle>Normal</FontStyle>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Center</TextAlign>
+                </Style>
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox119</rd:DefaultName>
+            <Top>0.05917in</Top>
+            <Left>5.33295in</Left>
+            <Height>0.22917in</Height>
+            <Width>1.52004in</Width>
+            <ZIndex>29</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox120">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Office Copy</Value>
+                    <Style>
+                      <FontStyle>Normal</FontStyle>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Center</TextAlign>
+                </Style>
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox119</rd:DefaultName>
+            <Top>5.12548in</Top>
+            <Left>5.74576in</Left>
+            <Height>0.25in</Height>
+            <Width>1.25501in</Width>
+            <ZIndex>30</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox44">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Co-ordinator:</Value>
+                    <Style />
+                  </TextRun>
+                  <TextRun>
+                    <Value>=First(Fields!Full_name.Value, "DataSet1")</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox35</rd:DefaultName>
+            <Top>9.49775in</Top>
+            <Left>4.42322in</Left>
+            <Height>0.48194in</Height>
+            <Width>2.70169in</Width>
+            <ZIndex>31</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox1">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>=iif(first(Fields!HSCStreamId.Value, "DS_ApplReceipt")=3,"Merit Percentage",iif((Sum(Fields!Pr_Sci.Value, "DS_ApplReceipt") &lt;&gt; Nothing) and (Sum(Fields!Pr_Sci.Value, "DS_ApplReceipt") &gt; 0), "Science Percentile:","Percentile:"))</Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>=iif((Sum(Fields!Pr_Sci.Value, "DS_ApplReceipt") &lt;&gt; Nothing) and (Sum(Fields!Pr_Sci.Value, "DS_ApplReceipt") &gt; 0), Sum(Fields!Pr_Sci.Value, "DS_ApplReceipt"),Sum(Fields!Percentile.Value, "DS_ApplReceipt"))</Value>
+                    <Style>
+                      <FontWeight>Normal</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox1</rd:DefaultName>
+            <Top>2.25491in</Top>
+            <Left>4.20934in</Left>
+            <Height>0.25in</Height>
+            <Width>2.82722in</Width>
+            <ZIndex>32</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox15">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Aadhaar Card: </Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>="********" &amp; Right(First(Fields!aadhar_no.Value, "DS_ApplReceipt"), 4)</Value>
+                    <Style>
+                      <FontWeight>Normal</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox2</rd:DefaultName>
+            <Top>1.72574in</Top>
+            <Left>4.20934in</Left>
+            <Height>0.25in</Height>
+            <Width>2.82722in</Width>
+            <ZIndex>33</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox28">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Ration Card: </Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>=IIf(First(Fields!ration_card_no.Value, "DS_ApplReceipt") = "0", "----", First(Fields!ration_card_no.Value, "DS_ApplReceipt"))</Value>
+                    <Style>
+                      <FontWeight>Normal</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox2</rd:DefaultName>
+            <Top>1.98963in</Top>
+            <Left>4.20934in</Left>
+            <Height>0.2375in</Height>
+            <Width>2.82722in</Width>
+            <ZIndex>34</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox16">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Date of Birth:</Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value xml:space="preserve">  </Value>
+                    <Style />
+                  </TextRun>
+                  <TextRun>
+                    <Value>=CDate(First(Fields!DOB.Value, "DS_ApplReceipt")).ToString("dd.MM.yyyy")</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox2</rd:DefaultName>
+            <Top>6.44255in</Top>
+            <Left>4.29768in</Left>
+            <Height>0.23193in</Height>
+            <Width>2.82722in</Width>
+            <ZIndex>35</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox31">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Family's Annual Income (Rs.): </Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>=First(Fields!Total_Income.Value, "DS_ApplReceipt")</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox2</rd:DefaultName>
+            <Top>7.5745in</Top>
+            <Left>0.27795in</Left>
+            <Height>0.2375in</Height>
+            <Width>3.02514in</Width>
+            <ZIndex>36</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox18">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Category: </Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>=First(Fields!Category.Value, "DS_ApplReceipt")</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox2</rd:DefaultName>
+            <Top>7.26894in</Top>
+            <Left>2.45559in</Left>
+            <Height>0.25in</Height>
+            <Width>1.78848in</Width>
+            <ZIndex>37</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox19">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Gender: </Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>=First(Fields!Gender.Value, "DS_ApplReceipt")</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox2</rd:DefaultName>
+            <Top>6.72452in</Top>
+            <Left>2.45643in</Left>
+            <Height>0.2375in</Height>
+            <Width>1.78709in</Width>
+            <ZIndex>38</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox20">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Name: </Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>=First(Fields!Student.Value, "DS_ApplReceipt")</Value>
+                    <Style>
+                      <FontWeight>Normal</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox12</rd:DefaultName>
+            <Top>6.44255in</Top>
+            <Left>0.27795in</Left>
+            <Height>0.25in</Height>
+            <Width>3.96557in</Width>
+            <ZIndex>39</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox21">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Board: </Value>
+                    <Style>
+                      <FontStyle>Normal</FontStyle>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>12pt</FontSize>
+                      <FontWeight>Bold</FontWeight>
+                      <TextDecoration>None</TextDecoration>
+                      <Color>#000000</Color>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>=First(Fields!BoardName.Value, "DS_ApplReceipt")</Value>
+                    <Style>
+                      <FontStyle>Normal</FontStyle>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>12pt</FontSize>
+                      <FontWeight>Normal</FontWeight>
+                      <TextDecoration>None</TextDecoration>
+                      <Color>#000000</Color>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox2</rd:DefaultName>
+            <Top>6.71479in</Top>
+            <Left>0.27795in</Left>
+            <Height>0.24584in</Height>
+            <Width>2.15125in</Width>
+            <ZIndex>40</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox24">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>=IIf(Sum(Fields!HSCStreamId.Value, "DS_ApplReceipt")&lt;3,"Stream:","Admission:")</Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value xml:space="preserve"> </Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>=First(Fields!Stream.Value, "DS_ApplReceipt")</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox23</rd:DefaultName>
+            <Top>6.99531in</Top>
+            <Left>2.45643in</Left>
+            <Height>0.24584in</Height>
+            <Width>1.78709in</Width>
+            <ZIndex>41</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox25">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>=IIf(Sum(Fields!HSCStreamId.Value, "DS_ApplReceipt")&lt;3,"Seat No.","Enrollment no")</Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>:</Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value xml:space="preserve"> </Value>
+                    <Style />
+                  </TextRun>
+                  <TextRun>
+                    <Value>=First(Fields!HSCSeatNo.Value, "DS_ApplReceipt")</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox2</rd:DefaultName>
+            <Top>6.98841in</Top>
+            <Left>0.27869in</Left>
+            <Height>0.25in</Height>
+            <Width>2.15125in</Width>
+            <ZIndex>42</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox26">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>=iif(first(Fields!HSCStreamId.Value, "DS_ApplReceipt")=3,"Diploma Percentage:","Percentage:")</Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value xml:space="preserve"> </Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>=First(Fields!Percentage.Value, "DS_ApplReceipt")</Value>
+                    <Style>
+                      <FontWeight>Normal</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox2</rd:DefaultName>
+            <Top>7.26894in</Top>
+            <Left>0.27869in</Left>
+            <Height>0.25in</Height>
+            <Width>2.15051in</Width>
+            <ZIndex>43</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox80">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>University: </Value>
+                    <Style>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>12pt</FontSize>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>=iif(first(Fields!University_Code.Value,"DS_ApplReceipt")= 0,First(Fields!Oth_University.Value, "DS_ApplReceipt"),First(Fields!University_Name.Value, "DS_ApplReceipt"))</Value>
+                    <Style>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>12pt</FontSize>
+                      <FontWeight>Normal</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox76</rd:DefaultName>
+            <Top>19.96955cm</Top>
+            <Left>0.70598cm</Left>
+            <Height>0.6cm</Height>
+            <Width>17.39128cm</Width>
+            <ZIndex>44</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox81">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Programme: </Value>
+                    <Style>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>12pt</FontSize>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>=iif(first(Fields!Programe_Code.Value,"DS_ApplReceipt")= 0,First(Fields!Oth_Programe.Value, "DS_ApplReceipt"),First(Fields!Programe_Name.Value, "DS_ApplReceipt"))</Value>
+                    <Style>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>12pt</FontSize>
+                      <FontWeight>Normal</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox76</rd:DefaultName>
+            <Top>20.64014cm</Top>
+            <Left>0.68924cm</Left>
+            <Height>0.6cm</Height>
+            <Width>17.40802cm</Width>
+            <ZIndex>45</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox82">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Institute: </Value>
+                    <Style>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>12pt</FontSize>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>=iif(first(Fields!Institute_Code.Value,"DS_ApplReceipt")= 0,First(Fields!Oth_Institute.Value, "DS_ApplReceipt"),First(Fields!Instute_Name.Value, "DS_ApplReceipt"))</Value>
+                    <Style>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>12pt</FontSize>
+                      <FontWeight>Normal</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox76</rd:DefaultName>
+            <Top>21.27543cm</Top>
+            <Left>0.68924cm</Left>
+            <Height>0.6cm</Height>
+            <Width>17.40802cm</Width>
+            <ZIndex>46</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox35">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Yearly Tuition Fees in Rs. : </Value>
+                    <Style>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>12pt</FontSize>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>=First(Fields!Yr_Tut_Fees.Value, "DS_ApplReceipt")</Value>
+                    <Style>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>12pt</FontSize>
+                      <FontWeight>Normal</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox34</rd:DefaultName>
+            <Top>8.66872in</Top>
+            <Left>0.27136in</Left>
+            <Height>0.25in</Height>
+            <Width>6.85355in</Width>
+            <ZIndex>47</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox2">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>=iif(first(Fields!HSCStreamId.Value, "DS_ApplReceipt")=3,"Merit Percentage",iif((Sum(Fields!Pr_Sci.Value, "DS_ApplReceipt") &lt;&gt; Nothing) and (Sum(Fields!Pr_Sci.Value, "DS_ApplReceipt") &gt; 0), "Science Percentile:","Percentile:"))</Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>=iif((Sum(Fields!Pr_Sci.Value, "DS_ApplReceipt") &lt;&gt; Nothing) and (Sum(Fields!Pr_Sci.Value, "DS_ApplReceipt") &gt; 0), Sum(Fields!Pr_Sci.Value, "DS_ApplReceipt"),Sum(Fields!Percentile.Value, "DS_ApplReceipt"))</Value>
+                    <Style>
+                      <FontWeight>Normal</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox1</rd:DefaultName>
+            <Top>7.26059in</Top>
+            <Left>4.29768in</Left>
+            <Height>0.25in</Height>
+            <Width>2.82722in</Width>
+            <ZIndex>48</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox29">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Aadhaar Card: </Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>="********" &amp; Right(First(Fields!aadhar_no.Value, "DS_ApplReceipt"), 4)</Value>
+                    <Style>
+                      <FontWeight>Normal</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox2</rd:DefaultName>
+            <Top>6.72452in</Top>
+            <Left>4.29768in</Left>
+            <Height>0.25in</Height>
+            <Width>2.82722in</Width>
+            <ZIndex>49</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox46">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Ration Card: </Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>=IIf(First(Fields!ration_card_no.Value, "DS_ApplReceipt") = "0", "----", First(Fields!ration_card_no.Value, "DS_ApplReceipt"))</Value>
+                    <Style>
+                      <FontWeight>Normal</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox2</rd:DefaultName>
+            <Top>6.99531in</Top>
+            <Left>4.29768in</Left>
+            <Height>0.2375in</Height>
+            <Width>2.82722in</Width>
+            <ZIndex>50</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox41">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>="Date: "+FormatDateTime(today().Now)</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox35</rd:DefaultName>
+            <Top>3.98062in</Top>
+            <Left>0.17787in</Left>
+            <Height>0.25in</Height>
+            <Width>2.63542in</Width>
+            <ZIndex>51</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox45">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Help Centre:</Value>
+                    <Style />
+                  </TextRun>
+                  <TextRun>
+                    <Value>=First(Fields!Office_Name.Value, "DataSet1")</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox35</rd:DefaultName>
+            <Top>4.52369in</Top>
+            <Left>0.17787in</Left>
+            <Height>0.48194in</Height>
+            <Width>3.05534in</Width>
+            <ZIndex>52</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox47">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Signature of Help Centre Co-ordinator</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox35</rd:DefaultName>
+            <Top>3.98062in</Top>
+            <Left>4.35334in</Left>
+            <Height>0.25in</Height>
+            <Width>2.63542in</Width>
+            <ZIndex>53</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox48">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Co-ordinator:</Value>
+                    <Style />
+                  </TextRun>
+                  <TextRun>
+                    <Value>=First(Fields!Full_name.Value, "DataSet1")</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox35</rd:DefaultName>
+            <Top>4.53243in</Top>
+            <Left>4.40114in</Left>
+            <Height>0.48194in</Height>
+            <Width>2.63542in</Width>
+            <ZIndex>54</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox7">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Application Id :</Value>
+                    <Style>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>8pt</FontSize>
+                      <Color>DimGray</Color>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>=First(Fields!Print_ID.Value,"DS_ApplReceipt")</Value>
+                    <Style>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>8pt</FontSize>
+                      <Color>DimGray</Color>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Right</TextAlign>
+                </Style>
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox2</rd:DefaultName>
+            <Top>5.38937in</Top>
+            <Left>4.05734in</Left>
+            <Height>0.18075in</Height>
+            <Width>2.94343in</Width>
+            <ZIndex>55</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox36">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Application Id :</Value>
+                    <Style>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>8pt</FontSize>
+                      <Color>DimGray</Color>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>=First(Fields!Print_ID.Value,"DS_ApplReceipt")</Value>
+                    <Style>
+                      <FontFamily>Calibri</FontFamily>
+                      <FontSize>8pt</FontSize>
+                      <Color>DimGray</Color>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Right</TextAlign>
+                </Style>
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox2</rd:DefaultName>
+            <Top>0.33036in</Top>
+            <Left>3.93712in</Left>
+            <Height>0.18075in</Height>
+            <Width>2.94343in</Width>
+            <ZIndex>56</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox37">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>="ID:"+First(Fields!StudentId.Value, "DS_ApplReceipt")</Value>
+                    <Style>
+                      <FontFamily>calibr</FontFamily>
+                      <FontSize>5pt</FontSize>
+                      <Color>DimGray</Color>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Right</TextAlign>
+                </Style>
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox2</rd:DefaultName>
+            <Top>1.27361in</Top>
+            <Left>4.66851in</Left>
+            <Height>0.06776in</Height>
+            <Width>2.22445in</Width>
+            <ZIndex>57</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox38">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>="ID:"+First(Fields!StudentId.Value, "DS_ApplReceipt")</Value>
+                    <Style>
+                      <FontFamily>calibr</FontFamily>
+                      <FontSize>5pt</FontSize>
+                      <Color>DimGray</Color>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Right</TextAlign>
+                </Style>
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox2</rd:DefaultName>
+            <Top>6.30484in</Top>
+            <Left>4.76431in</Left>
+            <Height>0.06776in</Height>
+            <Width>2.22445in</Width>
+            <ZIndex>58</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox3">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Scholarship Year:</Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>=Sum(Fields!sch_year.Value, "DS_ApplReceipt")</Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Center</TextAlign>
+                </Style>
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox3</rd:DefaultName>
+            <Top>6.12151in</Top>
+            <Left>1.92179in</Left>
+            <Height>0.25in</Height>
+            <Width>2.625in</Width>
+            <ZIndex>59</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox39">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Scholarship Year:</Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value>=Sum(Fields!sch_year.Value, "DS_ApplReceipt")</Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                </TextRuns>
+                <Style>
+                  <TextAlign>Center</TextAlign>
+                </Style>
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox3</rd:DefaultName>
+            <Top>1.06527in</Top>
+            <Left>1.79054in</Left>
+            <Height>0.25in</Height>
+            <Width>2.69622in</Width>
+            <ZIndex>60</ZIndex>
+            <ToolTip>=Sum(Fields!sch_year.Value, "DS_ApplReceipt")</ToolTip>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox49">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Passing Year:</Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value xml:space="preserve"> </Value>
+                    <Style />
+                  </TextRun>
+                  <TextRun>
+                    <Value>=First(Fields!HSCYear.Value, "DS_ApplReceipt")</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox49</rd:DefaultName>
+            <Top>2.5688in</Top>
+            <Left>4.20934in</Left>
+            <Height>0.2375in</Height>
+            <Width>2.82722in</Width>
+            <ZIndex>61</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox50">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>Passing Year:</Value>
+                    <Style>
+                      <FontWeight>Bold</FontWeight>
+                    </Style>
+                  </TextRun>
+                  <TextRun>
+                    <Value xml:space="preserve"> </Value>
+                    <Style />
+                  </TextRun>
+                  <TextRun>
+                    <Value>=First(Fields!HSCYear.Value, "DS_ApplReceipt")</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox49</rd:DefaultName>
+            <Top>7.60026in</Top>
+            <Left>4.27385in</Left>
+            <Height>0.2375in</Height>
+            <Width>2.82722in</Width>
+            <ZIndex>62</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+        </ReportItems>
+        <Height>10.18803in</Height>
+        <Style>
+          <Border>
+            <Style>Solid</Style>
+            <Width>0.5pt</Width>
+          </Border>
+        </Style>
+      </Body>
+      <Width>7.12491in</Width>
+      <Page>
+        <PageHeight>11.69in</PageHeight>
+        <PageWidth>8.27in</PageWidth>
+        <LeftMargin>0.5in</LeftMargin>
+        <RightMargin>0.5in</RightMargin>
+        <TopMargin>0.25in</TopMargin>
+        <BottomMargin>0.25in</BottomMargin>
+        <Style />
+      </Page>
+    </ReportSection>
+  </ReportSections>
+  <ReportParametersLayout>
+    <GridLayoutDefinition>
+      <NumberOfColumns>2</NumberOfColumns>
+      <NumberOfRows>2</NumberOfRows>
+    </GridLayoutDefinition>
+  </ReportParametersLayout>
+  <EmbeddedImages>
+    <EmbeddedImage Name="download">
+      <MIMEType>image/jpeg</MIMEType>
+      <ImageData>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</ImageData>
+    </EmbeddedImage>
+  </EmbeddedImages>
+  <rd:ReportUnitType>Inch</rd:ReportUnitType>
+  <rd:ReportID>4174d859-02ae-4f73-83e4-aac11e858ebc</rd:ReportID>
+</Report>

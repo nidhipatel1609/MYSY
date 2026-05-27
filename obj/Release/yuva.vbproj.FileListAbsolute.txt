@@ -1,0 +1,607 @@
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\User_Wise_App_Lock.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\User_Wise_App_Lock_sub.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_bulk_sahay.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_phase.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Aadhar_seed.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_comm_total.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\rpt_enroll_report.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Aadhar_seed_sub.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Pen_rej_reason.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Aadhar_summary.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Aadhar_info.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\RPT_Application_Lock_dt_btw.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Bank_list.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_dist_adh_docverfy_sum.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_dist_adh_rec_sahay_summery.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_hcwise_lock.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_kcg_reconcile.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_kcg_stu_by_com.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_kcg_reconcile_btn_date.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\User_Wise_App_Locked.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\BarcodeSubReport.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Coomwise_summery.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Copy of Rpt_kcg_reconcile.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Districtwise_Enrollment_Summary.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Renew\printform_renew.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Renew\Rpt_Application_Receipt_renew.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\RPT_Application_Lock.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Application_Receipt.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Appln_Sahay_Verification_sheet.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Bank_wise.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_dist_commi_sahay.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_GroupWiseSummary.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\RPT_hod_Lock_by_date.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_PrintForm.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Total_Application.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Studentdata.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Total_Application_Sub.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_UniWise_Enrollment_Summary.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Student_summery_by_uni.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\CMScholarship.dll.config
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\CMScholarship.dll
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\CMScholarship.XmlSerializers.dll
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\CMScholarship.pdb
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\CMScholarship.xml
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\obj\Release\CMScholarship.Resources.resources
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\obj\Release\yuva.vbproj.GenerateResource.Cache
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\obj\Release\CMScholarship.dll
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\obj\Release\CMScholarship.xml
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\obj\Release\CMScholarship.pdb
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\obj\Release\CMScholarship.XmlSerializers.dll
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_category_gender_sahay.rdlc
+E:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_dist_commi_sahay_taluka.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\frm_unlock_phase.aspx
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\User_Wise_App_Lock.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\User_Wise_App_Lock_sub.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_bulk_sahay.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_phase.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Aadhar_seed.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_comm_total.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\rpt_enroll_report.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Aadhar_seed_sub.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Pen_rej_reason.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Aadhar_summary.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Aadhar_info.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\rpt_active_user_list.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\RPT_Application_Lock_dt_btw.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Bank_list.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Bank_list_axis_dbt.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Bank_list_axis_neft.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Bank_list_canara_neft.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Bank_list_hdfc_neft.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Bank_list_icici_dbt.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Bank_list_icici_neft.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Bank_list_hdfc_dbt.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_dist_adh_docverfy_sum.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_dist_adh_rec_sahay_summery.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_datewise_lockrdlc.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_hcwise_lock.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_kcg_reconcile.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_kcg_stu_by_com.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_kcg_reconcile_btn_date.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_pend_days.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_month_summary.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_pend_days_det.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_user_role.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\User_Wise_App_Locked.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\BarcodeSubReport.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Coomwise_summery.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Copy of Rpt_kcg_reconcile.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Districtwise_Enrollment_Summary.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Renew\printform_renew.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Renew\Rpt_Application_Receipt_renew.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\RPT_Application_Lock.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Application_Receipt.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Appln_Sahay_Verification_sheet.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Bank_wise.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_category_gender_sahay.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_dist_commi_sahay_taluka.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_dist_commi_sahay.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_GroupWiseSummary.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\RPT_hod_Lock_by_date.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_PrintForm.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Total_Application.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Studentdata.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Total_Application_Sub.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_UniWise_Enrollment_Summary.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Student_summery_by_uni.rdlc
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\frm_unlock_phase.aspx.designer.vb
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\frm_unlock_phase.aspx.vb
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\CMScholarship.dll.config
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\CMScholarship.dll
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\CMScholarship.XmlSerializers.dll
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\CMScholarship.pdb
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\CMScholarship.xml
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\bouncycastle.crypto.dll
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Microsoft.ReportViewer.WebForms.dll
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Microsoft.ReportViewer.Common.dll
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Microsoft.ReportViewer.WebForms.xml
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\obj\Release\yuva.vbproj.AssemblyReference.cache
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\obj\Release\CMScholarship.Resources.resources
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\obj\Release\yuva.vbproj.GenerateResource.cache
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\obj\Release\yuva.vbproj.CoreCompileInputs.cache
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\obj\Release\CMScholarship.dll
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\obj\Release\CMScholarship.xml
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\obj\Release\CMScholarship.pdb
+D:\Project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\obj\Release\CMScholarship.XmlSerializers.dll
+E:\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\frm_unlock_phase.aspx
+E:\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\rpt_active_user_list.rdlc
+E:\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Bank_list_axis_dbt.rdlc
+E:\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Bank_list_axis_neft.rdlc
+E:\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Bank_list_canara_neft.rdlc
+E:\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Bank_list_hdfc_neft.rdlc
+E:\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Bank_list_icici_dbt.rdlc
+E:\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Bank_list_icici_neft.rdlc
+E:\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Bank_list_hdfc_dbt.rdlc
+E:\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_datewise_lockrdlc.rdlc
+E:\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_datewise_lockrdlc_sub.rdlc
+E:\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_pend_days.rdlc
+E:\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_month_summary.rdlc
+E:\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_pend_days_det.rdlc
+E:\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\rpt_sms_count.rdlc
+E:\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_user_role.rdlc
+E:\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\frm_unlock_phase.aspx.designer.vb
+E:\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\frm_unlock_phase.aspx.vb
+E:\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\System.Net.Http.dll
+E:\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\System.Net.Http.xml
+E:\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\obj\Release\RdlCompile.cache
+E:\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\obj\Release\RdlCompile.compiled
+E:\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\obj\Release\yuva.vbprojResolveAssemblyReference.cache
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\frm_unlock_phase.aspx
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\User_Wise_App_Lock.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\User_Wise_App_Lock_sub.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_bulk_sahay.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_phase.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Aadhar_seed.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_comm_total.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\rpt_enroll_report.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Aadhar_seed_sub.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Pen_rej_reason.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Aadhar_summary.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Aadhar_info.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\rpt_active_user_list.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\RPT_Application_Lock_dt_btw.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Bank_list.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Bank_list_axis_dbt.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Bank_list_axis_neft.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Bank_list_canara_neft.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Bank_list_hdfc_neft.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Bank_list_icici_dbt.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Bank_list_icici_neft.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Bank_list_hdfc_dbt.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_dist_adh_docverfy_sum.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_dist_adh_rec_sahay_summery.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_datewise_lockrdlc.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_datewise_lockrdlc_sub.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_hcwise_lock.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_kcg_reconcile.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_kcg_stu_by_com.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_kcg_reconcile_btn_date.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_pend_days.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_month_summary.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_pend_days_det.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\rpt_sms_count.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_user_role.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\User_Wise_App_Locked.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\BarcodeSubReport.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Coomwise_summery.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Copy of Rpt_kcg_reconcile.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Districtwise_Enrollment_Summary.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Renew\printform_renew.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Renew\Rpt_Application_Receipt_renew.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\RPT_Application_Lock.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Application_Receipt.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Appln_Sahay_Verification_sheet.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Bank_wise.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_category_gender_sahay.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_dist_commi_sahay_taluka.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_dist_commi_sahay.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_GroupWiseSummary.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\RPT_hod_Lock_by_date.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_PrintForm.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Total_Application.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Studentdata.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_Total_Application_Sub.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Rpt_UniWise_Enrollment_Summary.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\Student_summery_by_uni.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\frm_unlock_phase.aspx.designer.vb
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\frm_unlock_phase.aspx.vb
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\CMScholarship.dll.config
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\CMScholarship.dll
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\CMScholarship.XmlSerializers.dll
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\CMScholarship.pdb
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\CMScholarship.xml
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\System.Net.Http.dll
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\bin\System.Net.Http.xml
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\obj\Release\CMScholarship.Resources.resources
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\obj\Release\yuva.vbproj.GenerateResource.cache
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\obj\Release\CMScholarship.dll
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\obj\Release\CMScholarship.xml
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\obj\Release\CMScholarship.pdb
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\obj\Release\CMScholarship.XmlSerializers.dll
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\obj\Release\yuva.vbprojResolveAssemblyReference.cache
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\obj\Release\RdlCompile.cache
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma & Scholarship Changes)\Yuva\obj\Release\RdlCompile.compiled
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\frm_unlock_phase.aspx
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\User_Wise_App_Lock.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\User_Wise_App_Lock_sub.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_bulk_sahay.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_phase.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Aadhar_seed.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_comm_total.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\rpt_enroll_report.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Aadhar_seed_sub.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Pen_rej_reason.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Aadhar_summary.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Aadhar_info.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\rpt_active_user_list.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\RPT_Application_Lock_dt_btw.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Bank_list.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Bank_list_axis_dbt.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Bank_list_axis_neft.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Bank_list_canara_neft.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Bank_list_hdfc_neft.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Bank_list_icici_dbt.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Bank_list_icici_neft.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Bank_list_hdfc_dbt.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_dist_adh_docverfy_sum.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_dist_adh_rec_sahay_summery.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_datewise_lockrdlc.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_datewise_lockrdlc_sub.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_hcwise_lock.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_kcg_reconcile.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_kcg_stu_by_com.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_kcg_reconcile_btn_date.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_pend_days.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_month_summary.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_pend_days_det.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\rpt_sms_count.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_user_role.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\User_Wise_App_Locked.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\BarcodeSubReport.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Coomwise_summery.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Copy of Rpt_kcg_reconcile.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Districtwise_Enrollment_Summary.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Renew\printform_renew.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Renew\Rpt_Application_Receipt_renew.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\RPT_Application_Lock.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Application_Receipt.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Appln_Sahay_Verification_sheet.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Bank_wise.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_category_gender_sahay.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_dist_commi_sahay_taluka.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_dist_commi_sahay.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_GroupWiseSummary.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\RPT_hod_Lock_by_date.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_PrintForm.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Total_Application.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Studentdata.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Total_Application_Sub.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_UniWise_Enrollment_Summary.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Student_summery_by_uni.rdlc
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\frm_unlock_phase.aspx.designer.vb
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\frm_unlock_phase.aspx.vb
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\CMScholarship.dll
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\CMScholarship.XmlSerializers.dll
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\CMScholarship.pdb
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\CMScholarship.xml
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Net.Http.dll
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Net.Http.xml
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\obj\Release\CMScholarship.Resources.resources
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\obj\Release\yuva.vbproj.GenerateResource.Cache
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\obj\Release\CMScholarship.dll
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\obj\Release\CMScholarship.xml
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\obj\Release\CMScholarship.pdb
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\obj\Release\CMScholarship.XmlSerializers.dll
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\CMScholarship.dll.config
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\CaptchaGen.dll
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\DocumentFormat.OpenXml.dll
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Microsoft.ReportViewer.WebForms.dll
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.Mvc.dll
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Microsoft.ReportViewer.Common.dll
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.Razor.dll
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.WebPages.Razor.dll
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.WebPages.dll
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Microsoft.Web.Infrastructure.dll
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.WebPages.Deployment.dll
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\DocumentFormat.OpenXml.xml
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Microsoft.ReportViewer.WebForms.xml
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.Mvc.xml
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.Razor.xml
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.WebPages.Razor.xml
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.WebPages.xml
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Microsoft.Web.Infrastructure.xml
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.WebPages.Deployment.xml
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\obj\Release\yuva.vbproj.AssemblyReference.cache
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\obj\Release\yuva.vbproj.CoreCompileInputs.cache
+F:\AAshish_E_drive\project\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\obj\Release\yuva.vbproj.CopyComplete
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\SqlServerTypes\x64\msvcr120.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\SqlServerTypes\x64\SqlServerSpatial140.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\SqlServerTypes\x86\msvcr120.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\SqlServerTypes\x86\SqlServerSpatial140.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\frm_unlock_phase.aspx
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\User_Wise_App_Lock.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\User_Wise_App_Lock_sub.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_bulk_sahay.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_phase.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Aadhar_seed.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_comm_total.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\rpt_enroll_report.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Aadhar_seed_sub.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Pen_rej_reason.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Aadhar_summary.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Aadhar_info.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\rpt_active_user_list.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\RPT_Application_Lock_dt_btw.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Bank_list.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Bank_list_axis_dbt.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Bank_list_axis_neft.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Bank_list_canara_neft.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Bank_list_hdfc_neft.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Bank_list_icici_dbt.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Bank_list_icici_neft.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Bank_list_hdfc_dbt.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_dist_adh_docverfy_sum.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_dist_adh_rec_sahay_summery.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_datewise_lockrdlc.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_datewise_lockrdlc_sub.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_hcwise_lock.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_kcg_reconcile.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_kcg_stu_by_com.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_kcg_reconcile_btn_date.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_pend_days.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_month_summary.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_pend_days_det.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\rpt_sms_count.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_user_role.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\User_Wise_App_Locked.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\BarcodeSubReport.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Coomwise_summery.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Copy of Rpt_kcg_reconcile.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Districtwise_Enrollment_Summary.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Renew\printform_renew.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Renew\Rpt_Application_Receipt_renew.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\RPT_Application_Lock.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Application_Receipt.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Appln_Sahay_Verification_sheet.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Bank_wise.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_category_gender_sahay.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_dist_commi_sahay_taluka.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_dist_commi_sahay.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_GroupWiseSummary.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\RPT_hod_Lock_by_date.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_PrintForm.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Total_Application.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Studentdata.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Total_Application_Sub.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_UniWise_Enrollment_Summary.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Student_summery_by_uni.rdlc
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\frm_unlock_phase.aspx.designer.vb
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\frm_unlock_phase.aspx.vb
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\CMScholarship.dll.config
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\CMScholarship.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\CMScholarship.XmlSerializers.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\CMScholarship.pdb
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\CMScholarship.xml
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\CaptchaGen.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\DocumentFormat.OpenXml.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Microsoft.ReportViewer.Common.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Microsoft.ReportViewer.DataVisualization.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Microsoft.ReportViewer.Design.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Microsoft.ReportViewer.ProcessingObjectModel.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Microsoft.ReportViewer.WebDesign.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Microsoft.SqlServer.Types.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Net.Http.Formatting.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.Http.WebHost.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.Mvc.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\EnvDTE.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.Razor.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.WebPages.Razor.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.WebPages.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Microsoft.Web.Infrastructure.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\stdole.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.WebPages.Deployment.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Microsoft.MSXML.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\DocumentFormat.OpenXml.xml
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Net.Http.Formatting.xml
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.Http.WebHost.xml
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.Mvc.xml
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.Razor.xml
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.WebPages.Razor.xml
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.WebPages.xml
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Microsoft.Web.Infrastructure.xml
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.WebPages.Deployment.xml
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\de\Microsoft.ReportViewer.Common.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\es\Microsoft.ReportViewer.Common.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\fr\Microsoft.ReportViewer.Common.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\it\Microsoft.ReportViewer.Common.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\ja\Microsoft.ReportViewer.Common.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\ko\Microsoft.ReportViewer.Common.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\pt\Microsoft.ReportViewer.Common.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\ru\Microsoft.ReportViewer.Common.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\de\Microsoft.ReportViewer.Design.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\es\Microsoft.ReportViewer.Design.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\fr\Microsoft.ReportViewer.Design.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\it\Microsoft.ReportViewer.Design.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\ja\Microsoft.ReportViewer.Design.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\ko\Microsoft.ReportViewer.Design.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\pt\Microsoft.ReportViewer.Design.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\ru\Microsoft.ReportViewer.Design.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\de\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\es\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\fr\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\it\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\ja\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\ko\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\pt\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\ru\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\zh-CHS\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\zh-CHT\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\obj\Release\yuva.vbproj.AssemblyReference.cache
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\obj\Release\CMScholarship.Resources.resources
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\obj\Release\yuva.vbproj.GenerateResource.cache
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\obj\Release\yuva.vbproj.CoreCompileInputs.cache
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\obj\Release\yuva.vbproj.CopyComplete
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\obj\Release\CMScholarship.dll
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\obj\Release\CMScholarship.xml
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\obj\Release\CMScholarship.pdb
+E:\MYSY_bacvkup_23-07-2025\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\obj\Release\CMScholarship.XmlSerializers.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\SqlServerTypes\x64\msvcr120.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\SqlServerTypes\x64\SqlServerSpatial140.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\SqlServerTypes\x86\msvcr120.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\SqlServerTypes\x86\SqlServerSpatial140.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\frm_unlock_phase.aspx
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\User_Wise_App_Lock.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\User_Wise_App_Lock_sub.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_bulk_sahay.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_phase.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Aadhar_seed.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_comm_total.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\rpt_enroll_report.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Aadhar_seed_sub.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Pen_rej_reason.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Aadhar_summary.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Aadhar_info.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\rpt_active_user_list.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\RPT_Application_Lock_dt_btw.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Bank_list.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Bank_list_axis_dbt.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Bank_list_axis_neft.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Bank_list_canara_neft.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Bank_list_hdfc_neft.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Bank_list_icici_dbt.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Bank_list_icici_neft.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Bank_list_hdfc_dbt.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_dist_adh_docverfy_sum.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_dist_adh_rec_sahay_summery.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_datewise_lockrdlc.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_datewise_lockrdlc_sub.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_hcwise_lock.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_kcg_reconcile.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_kcg_stu_by_com.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_kcg_reconcile_btn_date.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_pend_days.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_month_summary.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_pend_days_det.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\rpt_sms_count.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_user_role.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\User_Wise_App_Locked.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\BarcodeSubReport.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Coomwise_summery.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Copy of Rpt_kcg_reconcile.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Districtwise_Enrollment_Summary.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Renew\printform_renew.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Renew\Rpt_Application_Receipt_renew.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\RPT_Application_Lock.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Application_Receipt.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Appln_Sahay_Verification_sheet.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Bank_wise.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_category_gender_sahay.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_dist_commi_sahay_taluka.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_dist_commi_sahay.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_GroupWiseSummary.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\RPT_hod_Lock_by_date.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_PrintForm.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Total_Application.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Studentdata.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_Total_Application_Sub.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Rpt_UniWise_Enrollment_Summary.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Student_summery_by_uni.rdlc
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\frm_unlock_phase.aspx.designer.vb
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\frm_unlock_phase.aspx.vb
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\CMScholarship.dll.config
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\CMScholarship.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\CMScholarship.pdb
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\CMScholarship.xml
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\CaptchaGen.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\DocumentFormat.OpenXml.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Microsoft.ReportViewer.Common.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Microsoft.ReportViewer.DataVisualization.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Microsoft.ReportViewer.Design.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Microsoft.ReportViewer.ProcessingObjectModel.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Microsoft.ReportViewer.WebDesign.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Microsoft.SqlServer.Types.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Net.Http.Formatting.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.Http.WebHost.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.Mvc.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\EnvDTE.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.Razor.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.WebPages.Razor.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.WebPages.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Microsoft.Web.Infrastructure.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\stdole.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.WebPages.Deployment.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Microsoft.MSXML.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\DocumentFormat.OpenXml.xml
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Net.Http.Formatting.xml
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.Http.WebHost.xml
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.Mvc.xml
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.Razor.xml
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.WebPages.Razor.xml
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.WebPages.xml
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\Microsoft.Web.Infrastructure.xml
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\System.Web.WebPages.Deployment.xml
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\de\Microsoft.ReportViewer.Common.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\es\Microsoft.ReportViewer.Common.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\fr\Microsoft.ReportViewer.Common.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\it\Microsoft.ReportViewer.Common.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\ja\Microsoft.ReportViewer.Common.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\ko\Microsoft.ReportViewer.Common.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\pt\Microsoft.ReportViewer.Common.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\ru\Microsoft.ReportViewer.Common.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\de\Microsoft.ReportViewer.Design.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\es\Microsoft.ReportViewer.Design.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\fr\Microsoft.ReportViewer.Design.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\it\Microsoft.ReportViewer.Design.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\ja\Microsoft.ReportViewer.Design.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\ko\Microsoft.ReportViewer.Design.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\pt\Microsoft.ReportViewer.Design.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\ru\Microsoft.ReportViewer.Design.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\de\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\es\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\fr\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\it\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\ja\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\ko\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\pt\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\ru\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\zh-CHS\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\zh-CHT\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\obj\Release\yuva.vbproj.AssemblyReference.cache
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\obj\Release\CMScholarship.Resources.resources
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\obj\Release\yuva.vbproj.GenerateResource.cache
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\obj\Release\yuva.vbproj.CoreCompileInputs.cache
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\obj\Release\yuva.vbproj.CopyComplete
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\obj\Release\CMScholarship.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\obj\Release\CMScholarship.xml
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\obj\Release\CMScholarship.pdb
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\bin\CMScholarship.XmlSerializers.dll
+E:\Projects\Yuva\final Mysy Yuva(with diploma Scholarship Changes)\Yuva\obj\Release\CMScholarship.XmlSerializers.dll

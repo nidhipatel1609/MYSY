@@ -1,0 +1,1 @@
+https://sso.gujarat.gov.in:8550/AdminService/AdminService.asmx

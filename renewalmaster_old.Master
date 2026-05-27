@@ -1,0 +1,148 @@
+﻿<%@ Master Language="VB" AutoEventWireup="false" CodeBehind="renewalmaster.master.vb" Inherits="CMScholarship.renewalmaster" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<head id="Head1" runat="server">
+    <title>Mukhyamantri Yuva Swavalamban Yojana</title>
+    <meta http-equiv="Expires" content="0">
+    <meta http-equiv="Cache-Control" content="no-cache">
+    <meta http-equiv="Pragma" content="no-cache">
+    <noscript>
+        <div style="font-size: 25px; top: 0px; left: 0px; color: White; width: 100%; height: 100%;
+            position: absolute; background-color: #000000; opacity: 0.7; vertical-align: middle;
+            padding-top: 300px; text-align: center; z-index: 1005;">
+            Javascript is disabled.<br />
+            Please Enable browser javascript first and then hit F5.
+        </div>
+    </noscript>
+        <script type="text/javascript">
+            window.onload = function () {
+                if (document.cookie.indexOf("_instance=true") === -1) {
+                    document.cookie = "_instance=true";
+                    // Set the onunload function
+                    window.onunload = function () {
+                        document.cookie = "_instance=true;expires=Thu, 01-Jan-1970 00:00:01 GMT";
+                    };
+                    // Load the application
+                }
+                else {
+                    alert("Security Alert:You Are opening Multiple Window tab. Please work on single window tab.");
+                    var win = window.open("about:blank", "_self"); win.close();
+                    // Notify the user
+                }
+            };
+</script>
+<script type="text/javascript">
+    window.onload = function () {
+        if (document.cookie.indexOf("_instance=true") === -1) {
+            document.cookie = "_instance=true";
+            // Set the onunload function
+            window.onunload = function () {
+                document.cookie = "_instance=true;expires=Thu, 01-Jan-1970 00:00:01 GMT";
+            };
+            // Load the application
+        }
+        else {
+            alert(" Security Alerts.You Are Opening Multiple Window. This window will now close.");
+            var win = window.open("about:blank", "_self"); win.close();
+            // Notify the user
+        }
+    };
+</script>
+    <link href="~/Styles/Site.css" rel="stylesheet" type="text/css" />
+    <link href="Styles/Manualy_site/style.css" rel="stylesheet" type="text/css" />
+    <link href="Styles/Manualy_site/cms.css" rel="stylesheet" type="text/css" />
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="Form1" runat="server" method="post" autocomplete="off">
+    <div class="page">
+        <div class="header">
+            <div class="title" style="height: 100px">
+                <asp:Image ID="Image1" runat="server" ImageUrl="./Images/CMSTitle3.jpg"></asp:Image>
+                <%--                <h1>
+                    CMScholarship
+                </h1>--%>
+            </div>
+            <%--  <div class="loginDisplay">
+                <asp:LinkButton ID="btn_logout" runat="server">Logout</asp:LinkButton>
+               <asp:LoginView ID="HeadLoginView" runat="server" EnableViewState="false">
+                    <AnonymousTemplate>
+                        [ <a href="~/Account/Login.aspx" ID="HeadLoginStatus" runat="server">Log In</a> ]
+                    </AnonymousTemplate>
+                    <LoggedInTemplate>
+                        Welcome <span class="bold"><asp:LoginName ID="HeadLoginName" runat="server" /></span>!
+                        [ <asp:LoginStatus ID="HeadLoginStatus" runat="server" LogoutAction="Redirect" LogoutText="Log Out" LogoutPageUrl="~/"/> ]
+                    </LoggedInTemplate>
+                </asp:LoginView> 
+            </div>--%>
+            <div class="clear hideSkiplink" dir="ltr" runat="server" id="menu">
+                <asp:Menu ID="NavigationMenu" runat="server" CssClass="menu" EnableViewState="false"
+                    IncludeStyleBlock="false" Orientation="Horizontal" Width="100%" RenderingMode="List"
+                    SkipLinkText="">
+                    <Items>
+                        <%--  <asp:MenuItem Text="Bank Loan Application" Value="Bank Loan Application" NavigateUrl="~/frm_BnkLoanApplication.aspx">
+                        </asp:MenuItem>--%>
+                        <asp:MenuItem NavigateUrl="~/frm_stu_Ren.aspx" 
+                            Text="Renewal Application" Value="Renewal Application" />
+                        <asp:MenuItem Text="Scan Document" Value="Scan Document" 
+                            NavigateUrl="~/Frm_Renewal_Scan_document.aspx">
+                        </asp:MenuItem>
+                        <asp:MenuItem Text="Action">
+                            <asp:MenuItem NavigateUrl="~/Frm_Lock_application_ren.aspx" 
+                                Text="Lock Application Renewal" Value="Lock Application Ren" />
+                            <asp:MenuItem NavigateUrl="~/Frm_print_renew.aspx" Value="print" Text="Print Application"
+                                Target="_blank" />
+                        </asp:MenuItem>
+                        <asp:MenuItem NavigateUrl="~/Frm_unlock_bystu_ren.aspx" Text="Unlock Application" Value="Unlock Application">
+                        </asp:MenuItem>
+
+                       <%-- <asp:MenuItem NavigateUrl="~/frm_stu_status.aspx" Text="Status" Value="Status">
+                        </asp:MenuItem>--%>
+                        <asp:MenuItem Text="Logout" Value="Logout" ></asp:MenuItem>
+                             <%--  <asp:MenuItem NavigateUrl="~/Frm_Ren_entry.aspx" Text="Back" Value="Back">
+                        </asp:MenuItem>--%>
+                    </Items>
+                </asp:Menu>
+            </div>
+        </div>
+        <div class="main">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+                    <asp:HiddenField ID="HDN_student" runat="server"  ClientIDMode = "Static" />
+        </div>
+        <div class="footer">
+            <table style="width: 100%;" border="0">
+                <tbody>
+               <%--     <tr>
+                        <td style="width: 100%; text-align: center; color: #fff;">
+                            Contact Us:Knowledge Consortium of Gujarat,Opp:PRL,Nr:L.D.College of Engineering,Navrangpura,Ahmedabad.
+                       
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="width: 100%; text-align: center; color: #fff;">
+                            <strong> E-mail:cmssgujarat@gmail.com   Help Line No.(079-26566000)</strong></td>
+                    </tr>--%>
+                                        <tr>
+                        <td style="width: 100%; text-align: center; color: #fff;">
+                        <asp:HyperLink ID="hl_contact" runat="server" NavigateUrl="~/Frm_Stu_contact.aspx">Contact Us</asp:HyperLink>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="width: 100%; text-align: center; color: #fff;">
+                            Designed, Developed &amp; Hosted by : <a href="http://www.guj.nic.in" target="_blank">
+                                National Informatics Centre, Gujarat State Centre </a>- All Rights Reserved
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="clear">
+        </div>
+    </div>
+    </form>
+</body>
+</html>

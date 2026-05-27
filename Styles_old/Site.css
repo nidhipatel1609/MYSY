@@ -1,0 +1,316 @@
+﻿/* DEFAULTS
+----------------------------------------------------------*/
+
+body
+{
+   /* background: #b6b7bc;*/
+   background: #6E6568;
+    font-size: .80em;
+    font-family: "Helvetica Neue" , "Lucida Grande" , "Segoe UI" , Arial, Helvetica, Verdana, sans-serif;
+    margin: 0px;
+    padding: 0px;
+    color: #696969;
+}
+a:link, a:visited
+{
+    color: #034af3;
+    font-weight: 700;
+}
+
+a:hover
+{
+    color: #1d60ff;
+    text-decoration: none;
+}
+
+a:active
+{
+    color: #034af3;
+}
+
+p
+{
+    margin-bottom: 10px;
+    line-height: 1.6em;
+}
+
+
+/* HEADINGS   
+----------------------------------------------------------*/
+
+h1, h2, h3, h4, h5, h6
+{
+    font-size: 1.5em;
+    color: #666666;
+    font-variant: small-caps;
+    text-transform: none;
+    font-weight: 200;
+    margin-bottom: 0px;
+}
+
+h1
+{
+    font-size: 1.6em;
+    padding-bottom: 0px;
+    margin-bottom: 0px;
+}
+
+h2
+{
+    font-size: 1.5em;
+    font-weight: 600;
+}
+
+h3
+{
+    font-size: 1.2em;
+}
+
+h4
+{
+    font-size: 1.1em;
+}
+
+h5, h6
+{
+    font-size: 1em;
+}
+
+/* this rule styles <h1> and <h2> tags that are the 
+first child of the left and right table columns */
+.rightColumn > h1, .rightColumn > h2, .leftColumn > h1, .leftColumn > h2
+{
+    margin-top: 0px;
+}
+
+
+/* PRIMARY LAYOUT ELEMENTS   
+----------------------------------------------------------*/
+
+.page
+{
+    width: 960px;
+    
+    background-color: #fff;
+    margin: 10px auto 0px auto;
+    border: 1px solid #561420;
+    float: none;
+}
+
+.header
+{
+    position: relative;
+    margin: 0px;
+    padding: 0px;
+    background: #561420;
+    width: 100%;
+    float: left;
+}
+
+.header h1
+{
+    font-weight: 700;
+    margin: 0px;
+    padding: 0px 0px 0px 20px;
+    color: #f9f9f9;
+    border: none;
+    line-height: 2em;
+    font-size: 2em;
+}
+
+.main
+{
+    
+    min-height: 460px;
+    float: left;
+    width: 100%;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+
+.leftCol
+{
+    padding: 6px 12px;
+    margin: 12px 8px 8px 8px;
+    width: 200px;
+    min-height: 200px;
+}
+
+.footer
+{
+    color: #fff;
+    padding: 0px 0px 0px 0px;
+    text-align: center;
+    line-height: normal;
+    background-color: #561420;
+    float: left;
+    width: 100%;
+}
+.footer a
+{
+    color: #fff;
+}
+.footer a:hover
+{
+    color: #fff;
+}
+
+.main_extra
+{
+    
+    min-height: 580px !important;
+}
+.login_middel_main
+{
+    float: left;
+    width: 100%;
+}
+.login_middel_left
+{
+    float: left;
+    width: 60%;
+    height: 73px;
+}
+.login_middel_left_data
+{
+    float: left;
+    width: 40%;
+}
+.login_middel_right
+{
+    float: right;
+    width: 40%;
+}
+.login_middel_right_data
+{
+    float: left;
+    width: 60%;
+}
+
+/* TAB MENU   
+----------------------------------------------------------*/
+
+
+/* FORM ELEMENTS   
+----------------------------------------------------------*/
+
+fieldset
+{
+    margin-top: 0px;
+    margin-left: 1em;
+    margin-right: 1em;
+    margin-bottom: 0px;
+    padding-top: 0px;
+    padding-bottom: 5px;
+    padding-left: 1em;
+    padding-right: 1em;
+    border: 1px solid #000066;
+    
+}
+
+fieldset p
+{
+    margin: 2px  12px 10px 10px;
+}
+
+fieldset.login label, fieldset.register label, fieldset.changePassword label
+{
+    display: block;
+}
+
+fieldset label.inline
+{
+    display: inline;
+}
+
+legend
+{
+    font-size: 1.1em;
+    font-weight: 600;
+    padding: 2px 4px 8px 4px;
+}
+
+input.textEntry
+{
+    width: 320px;
+    border: 1px solid #ccc;
+}
+
+input.passwordEntry
+{
+    width: 320px;
+    border: 1px solid #ccc;
+}
+
+div.accountInfo
+{
+    width: 42%;
+    
+}
+
+.highlight
+{
+    text-decoration: none;
+    color: black !important;
+    background: yellow !important;
+}
+/* MISC  
+----------------------------------------------------------*/
+
+.clear
+{
+    clear: both;
+}
+
+.title
+{
+    display: block;
+    float: left;
+    text-align: left;
+    width: 100%;
+}
+
+.loginDisplay
+{
+    font-size: 1.1em;
+    display: block;
+    text-align: right;
+    padding: 10px;
+    color: White;
+}
+
+.loginDisplay a:link
+{
+    color: white;
+}
+
+.loginDisplay a:visited
+{
+    color: white;
+}
+
+.loginDisplay a:hover
+{
+    color: white;
+}
+
+.failureNotification
+{
+    font-size: 1.2em;
+    color: Red;
+}
+
+.bold
+{
+    font-weight: bold;
+}
+
+.submitButton
+{
+    text-align: right;
+    padding-right: 10px;
+}
+.dropdown
+{
+}

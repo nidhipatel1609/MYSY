@@ -1,0 +1,162 @@
+﻿<%@ Master Language="VB" AutoEventWireup="false" CodeBehind="index.Master.vb" Inherits="CMScholarship.index" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<head id="Head1" runat="server">
+    <link rel="icon" type="image/png" href="~/image/favicon.ico" />
+    <title>Mukhyamantri Yuva Swavalamban Yojana</title>
+    <meta http-equiv="Expires" content="0">
+    <meta http-equiv="Cache-Control" content="no-cache">
+    <meta http-equiv="Pragma" content="no-cache">
+    <noscript>
+        <div style="font-size: 25px; top: 0px; left: 0px; color: White; width: 100%; height: 100%; position: absolute; background-color: #000000; opacity: 0.7; vertical-align: middle; padding-top: 300px; text-align: center; z-index: 1005;">
+            Javascript is disabled.<br />
+            Please Enable browser javascript first and then hit F5.
+        </div>
+    </noscript>
+    <link href="styleres\resmysy.css" rel="stylesheet" type="text/css" />
+    <script src="http://localhost/yuva/js/jquery-3.7.0.min.js"></script>
+   <%-- <script src="js/jquery.min.js"></script>--%>
+    <script src="js/bootstrap.min.js"></script>
+    <script type="text/javascript">
+        function myFunction() {
+            var x = document.getElementById("myTopnav");
+            if (x.className === "topnav") {
+                x.className += " responsive";
+            } else {
+                x.className = "topnav";
+            }
+        }
+    </script>
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="Form1" runat="server" method="post" autocomplete="off">
+        <div class="header">
+            <img class="img" src="Images/Emblem.png" class="img" />
+            <h1>Mukhyamantri Yuva Swavalamban Yojana</h1>
+            <h2>Education Department, Gujarat State.</h2>
+        </div>
+        <div class="topnav" id="myTopnav" runat="server" visible="true">
+            <a id="n1" runat="server" visible="true" target="_newtab" href="Noticeboard/MYSY FAQ 25-26.pdf">FAQ'S</a>
+            <div class="dropdown1" id="n2" runat="server" visible="true" style="float: left; overflow: hidden; color: white; background-color: #561420;">
+                <button class="dropbtn" class="active" style="float: left; overflow: hidden; color: white; padding: 14px 16px; background-color: #561420;">
+                    User manual <i class="fa fa-caret-down"></i>
+                </button>
+                <div class="dropdown-content" runat="server" visible="true" >
+                    <a id="n21" visible="true" runat="server" href="~/frm_admin_inst.aspx">For Officers
+                    (SSO users)</a>
+                </div>
+            </div>
+            <a id="n3" runat="server" visible="true" href="Frm_open_stat.aspx">Student status</a>
+            <a id="n4" runat="server" visible="true" href="Noticeboard/Department list new_latest.pdf" target="_newtab">Contact us</a>
+            <%--     <div class="dropdown" id="n5" runat="server">
+            <button class="dropbtn" class="active">
+                Login/Register for 2021-22<i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                 <a id="A3" visible="true" runat="server" href="~/Frm_Prev_Login.aspx?p=1">Fresh for 2021-22 </a>
+                <a id="n51" visible="true" runat="server" href="~/Frm_Prev_Login.aspx?p=2">Renewal for 2021-22 </a>
+            </div>
+    </div>--%>
+            <div class="dropdown1" id="n6" runat="server" style="text-align: right;" visible="true">
+                <button class="dropbtn" class="active">
+                    Login/Register for 2025-2026<i class="fa fa-caret-down"></i>
+                </button>
+                <div class="dropdown-content">
+                    <a id="A1" visible="true" runat="server" href="~/Frm_Stu_Login.aspx">Fresh Application
+                    </a>
+                    <a id="n61" visible="true" runat="server" href="~/Frm_Stu_Login_ren.aspx">Renewal Application
+                    </a>
+                    <a id="A2" visible="true" runat="server" href="~/Frm_Del_notice.aspx">Delayed Application
+                    </a>
+                </div>
+            </div>
+
+
+            <%--        <div class="dropdown" id="n6" runat="server">
+            <button class="dropbtn" class="active">
+                Login/Register for 2019-20<i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+                 <a id="A1" visible="true" runat="server" href="~/Frm_Stu_Login.aspx">Fresh Application
+                </a>
+                <a id="n61" visible="true" runat="server" href="~/Frm_Stu_Login_ren.aspx">Renewal Application
+                </a>
+                                <a id="A2" visible="true" runat="server" href="~/Frm_Del_notice.aspx">Delayed Application
+                </a>
+            </div>
+        </div>--%>
+            <%--  <a id="A2" runat="server" visible="true">Logout </a>
+        <a href="#about">About</a> --%>
+            <a href="javascript:void(0);" class="icon" onclick="myFunction()">&#9776;</a>
+            <%--     <table width="100%" cellpadding="0" cellspacing="0" class="simtext" >
+            <tr>
+                <td id="Td3" class="noticetitle" align="left" colspan="2">
+                    <asp:Label ID="Label3" runat="server" Width="100%" Font-Bold="True" Height="16px"></asp:Label>
+                </td>
+            </tr>
+        </table>--%>
+        </div>
+        <div style="min-height: 50%;" class="simtext">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+        <div class="footer">
+            <table style="width: 100%;" border="0">
+                <tr>
+                    <td>
+                        <strong>MYSY helpline numbers: 079-26566000,7043333181 (10:30 AM to 6:00 PM) </strong></td>
+                </tr>
+
+
+
+                
+                <tr>
+
+                    <td>
+                      
+                         <a 
+                        style="color: #fff;">Kcg Emailid :- mysy-kcg[at]gujgov[dot]edu[dot]in </a>
+                    </td>
+                </tr>
+
+                <tr>
+<tr>
+                    <td>
+<strong>Follow us on Instagram for regular updates. </strong>
+
+                    </td>
+
+                </tr>
+                       
+
+                    <td>
+                        <%--<strong>Instagram id- mysykcg&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; https://instagram.com/mysykcg?igshid=ZDdkNTZiNTM=</strong>--%>
+                         <a href="https://instagram.com/mysykcg?igshid=ZDdkNTZiNTM=" target="_blank"
+                        style="color: #fff;">Instagram id- mysykcg </a>-
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <asp:HyperLink ID="hl_contact" runat="server" NavigateUrl="~/Frm_Stu_contact.aspx"
+                            Style="color: #fff;">Contact Us</asp:HyperLink>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="width: 100%; text-align: center; color: #fff;">Designed, Developed &amp; Hosted by : <a href="https://guj.nic.in/" target="_blank"
+                        style="color: #fff;">National Informatics Centre, Gujarat State Centre </a>-
+                    All Rights Reserved
+                    <asp:LinkButton ID="lnkPrvcy" runat="server" Style="color: #fff;">Privacy Policy</asp:LinkButton>
+                        <asp:HiddenField ID="STUDENTID_" runat="server" ClientIDMode="Static" />
+                        <asp:HiddenField ID="HDN_student" runat="server" ClientIDMode="Static" />
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div class="clear">
+        </div>
+    </form>
+</html>

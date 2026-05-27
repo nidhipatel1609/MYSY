@@ -1,0 +1,1 @@
+﻿<%@ WebService Language="vb" CodeBehind="hostel_food.asmx.vb" Class="CMScholarship.hostel_food" %>

@@ -1,0 +1,1087 @@
+body
+{
+}
+.Btn_User_Level_Selection
+{
+    border-right: medium none;
+    border-top: medium none;
+    font-weight: bold;
+    font-size: smaller;
+    background-image: url(../Images/btn.jpg);
+    border-left: medium none;
+    cursor: hand;
+    color: #ffffff;
+    border-bottom: medium none;
+    font-family: tahoma;
+    background-color: #4a508b;
+    text-align: center;
+    font-size: 13px;
+}
+
+.Btn_User_Level_Selection_onfocus
+{
+    background-color: #FF9900;
+    color: #3162A6;
+    font-weight: bold;
+    cursor: hand;
+    font-size: smaller;
+    border: none;
+    text-align: center;
+    font-family: tahoma;
+    border: groove 1 navy;
+    text-decoration: underline;
+    font-size: 13px;
+}
+.Main_mnu_Text
+{
+    background-color: #003366;
+    color: #ffffff;
+    cursor: hand;
+    font-size: 13px;
+    border: none;
+    text-align: center;
+    font-family: tahoma;
+}
+.Sub_mnu_Text
+{
+    background-color: #003366;
+    color: #ffffff;
+    cursor: hand;
+    font-size: 13px;
+    border: none;
+    text-align: left;
+    font-family: tahoma;
+}
+.Sub_mnu_Text_Focus
+{
+    background-color: #FF9900;
+    color: #ffffff;
+    cursor: hand;
+    font-size: 13px;
+    border: none;
+    text-align: left;
+    font-family: tahoma;
+}
+.Useralert
+{
+    color: Blue;
+    font-size: 11px;
+    border: none;
+    text-align: left;
+    font-family: tahoma;
+}
+
+
+
+.MenuClickedButton
+{
+    background-color: #FF9900;
+    color: #000000;
+    font-weight: bold;
+    cursor: hand;
+    font-size: 13px;
+    border: none;
+    text-align: center;
+    font-family: arial;
+}
+.LoginInfo
+{
+    background-color: #ffcc99;
+    color: Black;
+    font-family: arial;
+    font-size: 2px;
+    font-weight: bold;
+    border-bottom: solid 1px black;
+}
+.tbl_border
+{
+    border-bottom: darkgreen 1px solid;
+    border-left: darkgreen 1px solid;
+    border-right: darkgreen 1px solid;
+    border-top: darkgreen 1px solid;
+}
+.tbl_Header
+{
+    background-color: #808040;
+    color: White;
+    font-family: tahoma;
+    font-size: 13px;
+    text-align: center;
+    font-weight: bold;
+}
+.lbl
+{
+    /*font-family: Arial Unicode MS;     font-size: 14px; font-weight:bold;     background-color: #FF8040;     height: 26px;     width: 100%;*/
+    display: block;
+    font-family: Tahoma;
+    font-size: 12px;
+}
+.lbl_tab_4
+{
+    font-family: Arial;
+    font-size: 13px;
+    font-weight: bold;
+    background-color: #FFE0C0;
+    height: 20px;
+    width: 100%;
+}
+.txtBox_Entry
+{
+    background-color: #E8E8DB;
+    border: groove 1 #792700;
+    font-family: Arial;
+    font-size: 13px;
+    color: #000000;
+    font-weight: bold;
+    height: 20;
+    text-align: left;
+}
+.MainBtn
+{
+    /*color: white;     font-weight: bold;     cursor: hand;     text-align: center;     background-color: #FF8040;     border: groove 1 black;     height: 22px;*/
+    border-left: 1px solid #696;
+    border-right: 1px solid #363;
+    border-top: 1px solid #696;
+    border-bottom: 1px solid #363;
+    color: #050;
+    font: bold 84% tahoma;
+    background-color: #fff;
+    height: 24px;
+    cursor: hand;
+}
+.MainBtn1
+{
+    color: white;
+    font-weight: bold;
+    cursor: hand;
+    text-align: center;
+    background-color: #FF8040;
+    border: groove 1 black;
+    height: auto;
+}
+.EditBtn
+{
+    /*     color: Black;     font-weight: normal;     cursor: hand;     text-align: center;     background-color: #99CCFF;     border: groove 1 black;     height: 20px;*/
+    border-left: 1px solid #696;
+    border-right: 1px solid #363;
+    border-top: 1px solid #696;
+    border-bottom: 1px solid #363;
+    color: #050;
+    font: bold 84% tahoma;
+    background-color: #fff;
+    height: 24px;
+    cursor: hand;
+}
+.GoBtn
+{
+    /*     color: White;     font-weight: bold;     cursor: hand;     text-align: center;     background-color: #FF8040;     border: groove 1 green;     height: 20px;*/
+    border-left: 1px solid #696;
+    border-right: 1px solid #363;
+    border-top: 1px solid #696;
+    border-bottom: 1px solid #363;
+    color: #050;
+    font: bold 84% tahoma;
+    background-color: #fff;
+    height: 24px;
+    cursor: hand;
+}
+.ResetBtn
+{
+    /*     color: Black;     font-weight: bold;     cursor: hand;     text-align: center;     background-color: #FECC80;     border: groove 1 green;     height: 20px;*/
+    border-left: 1px solid #696;
+    border-right: 1px solid #363;
+    border-top: 1px solid #696;
+    border-bottom: 1px solid #363;
+    color: #050;
+    font: bold 84% tahoma;
+    background-color: #fff;
+    height: 24px;
+    cursor: hand;
+}
+.DelBtn
+{
+    /*     color: White;     font-weight: bold;     cursor: hand;     text-align: center;     background-color: #993416;     border: groove 1 green;     height: 20px;*/
+    border-left: 1px solid #696;
+    border-right: 1px solid #363;
+    border-top: 1px solid #696;
+    border-bottom: 1px solid #363;
+    color: #050;
+    font: bold 84% tahoma;
+    background-color: #fff;
+    height: 24px;
+    cursor: hand;
+}
+.PrintBtn
+{
+    color: white;
+    cursor: hand;
+    text-align: center;
+    background-color: #003333;
+    border: groove 1 red;
+    height: 20px;
+    font-size: 10px;
+}
+.dg_Header
+{
+    font-family: Tahoma;
+    font-size: 13px;
+    font-weight: bold;
+    background-color: #5D7B9D;
+    color: White;
+    vertical-align: middle;
+}
+.dg_Item
+{
+    font-family: Tahoma;
+    font-size: 11px;
+    background-color: #F7F6F3;
+    color: #333333;
+}
+.dg_alternate_Item
+{
+    font-family: Tahoma;
+    font-size: 11px;
+    background-color: White;
+    color: #284775;
+}
+.dg_Header_print
+{
+    font-family: Tahoma;
+    font-size: 11px;
+    font-weight: bold;
+    background-color: white;
+    color: #000000;
+    border: groove 1 black;
+}
+.dg_Item_print
+{
+    font-family: verdana;
+    font-size: 11px;
+    background-color: white;
+    color: #000000;
+}
+.dg_alternate_Item_print
+{
+    font-family: verdana;
+    font-size: 11px;
+    background-color: white;
+    color: #000000;
+}
+
+.legend_current
+{
+    font-size: 13px;
+    font-weight: bold;
+    color: #FF6347;
+    font-family: verdana;
+    letter-spacing: 1px;
+}
+.legend_Sub
+{
+    font-size: 13px;
+    font-weight: bold;
+    color: #330000;
+    font-family: verdana;
+    letter-spacing: 1px;
+}
+.legend_sub_long
+{
+    font-size: 10px;
+    font-weight: bold;
+    color: #330000;
+    font-family: verdana;
+    letter-spacing: 1px;
+}
+.btn_Disp
+{
+    width: 100%;
+    height: 25px;
+    border: none 1 black;
+    background-color: #A0CFCF;
+    color: navy;
+    font-weight: bold;
+    font-size: 13px;
+    cursor: hand;
+}
+.txtBox_borderless
+{
+    width: 100%;
+    background-color: #F0F0E8;
+    border: groove 0 black;
+    font-family: Arial;
+    font-size: 13px;
+    color: #000000;
+    height: 20;
+    text-align: left;
+}
+.txtBoxEdit
+{
+    width: 100%;
+    background-color: #F0F0E8;
+    border: groove 1 black;
+    font-family: Arial;
+    font-size: 13px;
+    color: #000000;
+    height: 20px;
+    text-align: right;
+}
+.txtBox1
+{
+    width: 100%;
+    background-color: #F0F0E8;
+    border: groove 1 black;
+    font-family: Arial;
+    font-size: 13px;
+    color: #000000;
+    height: 20px;
+    text-align: left;
+}
+.txtBox1_Tag0
+{
+    width: 100%;
+    background-color: #FFFFFF;
+    border: groove 1 black;
+    font-family: Arial;
+    font-size: 13px;
+    color: black;
+    height: 20;
+    text-align: left;
+}
+.txtBox1_Tag1
+{
+    width: 100%;
+    background-color: #FFC0C0;
+    border: groove 1 black;
+    font-family: Arial;
+    font-size: 13px;
+    color: #000000;
+    height: 20;
+    text-align: left;
+}
+.txtBox1_Tag2
+{
+    width: 100%;
+    background-color: #FFFFC0;
+    border: groove 1 black;
+    font-family: Arial;
+    font-size: 13px;
+    color: #000000;
+    height: 20;
+    text-align: left;
+}
+.txtBox1_Tag0_Selected
+{
+    width: 100%;
+    background-color: #DBE1DB;
+    border: groove 1 black;
+    font-family: Arial;
+    font-size: 13px;
+    color: #000000;
+    height: 20;
+    text-align: left;
+}
+.txtBox1_Tag1_Selected
+{
+    width: 100%;
+    background-color: #FF8080;
+    border: groove 1 black;
+    font-family: Arial;
+    font-size: 13px;
+    color: #000000;
+    height: 20;
+    text-align: left;
+}
+.txtBox1_Tag2_Selected
+{
+    width: 100%;
+    background-color: #C0C000;
+    border: groove 1 black;
+    font-family: Arial;
+    font-size: 13px;
+    color: #000000;
+    height: 20;
+    text-align: left;
+}
+.txtbox_mult_line1
+{
+    width: 100%;
+    background-color: #F0F0E8;
+    border: groove 1 black;
+    font-family: Arial;
+    font-size: 13px;
+    color: #000000;
+    font-weight: bold;
+    height: 30;
+    text-align: left;
+}
+.btn_DataEntry
+{
+    width: 100%;
+    height: 21px;
+    border: outset 1 black;
+    background-color: #FFC0C0;
+    color: black;
+    font-weight: bold;
+    font-size: 13px;
+    cursor: hand;
+}
+.btn_DataEntry_Click
+{
+    width: 100%;
+    height: 21px;
+    border: inset 1 red;
+    background-color: #cccc33;
+    color: black;
+    font-weight: bold;
+    font-size: 13px;
+    cursor: hand;
+}
+.chk_box
+{
+    width: 100%;
+    background-color: #ECE9D8;
+    font-size: 13px;
+    color: black;
+    font-weight: bold;
+    cursor: hand;
+}
+.lbl_Display
+{
+    width: 100%;
+    background-color: #FFFFC0;
+    font-family: Verdana;
+    font-size: 10px;
+    color: Black;
+    font-weight: bold;
+}
+.lbl_Message
+{
+    width: 100%;
+    background-color: #CCFFCC;
+    font-family: Verdana;
+    font-size: large;
+    text-align: center;
+    color: Black;
+    font-weight: bold;
+}
+.lbl_Info
+{
+    font-family: Verdana;
+    font-size: x-small;
+    text-align: left;
+    color: Blue;
+    font-weight: normal;
+}
+.td_center
+{
+    background-color: #C7B7C8;
+    font-family: Verdana;
+    font-size: 10px;
+    color: Black;
+    font-weight: bold;
+    font-size: 13px;
+}
+.td_Face
+{
+    font-family: Verdana;
+    font-size: 12px;
+    color: #985C7E;
+    font-weight: bold;
+    text-align: center;
+}
+.td_Face_new
+{
+    font-family: Verdana;
+    font-size: 12px;
+    color: #5E2C0D;
+    font-weight: bold;
+    text-align: center;
+}
+
+.td_Face1
+{
+    font-family: Verdana;
+    font-size: 9px;
+    color: #985C7E;
+    font-weight: bold;
+    text-align: center;
+}
+.td_Footer
+{
+    font-family: Verdana;
+    font-size: 12px;
+    color: #985C7E;
+    font-weight: bold;
+    text-align: center;
+}
+.lbl_Msg_Proceed
+{
+    font-family: Shruti;
+    font-size: 20px;
+    font-weight: bolder;
+    color: #FF0000;
+    text-decoration: blink;
+    margin: auto;
+    padding: inherit;
+    border: thick double #000080;
+    width: 100%;
+    height: 35px;
+}
+/*
+CSS for new Login Page
+*/
+.cnthead
+{
+    color: #FFFFFF;
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    height: 24px;
+    text-align: left;
+    border-top: 1px solid #006B94;
+    border-left: 1px solid #006B94;
+    border-right: 1px solid #006B94;
+}
+.whitebold
+{
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+.tabborder
+{
+    border: 1px solid #006B94;
+}
+.cellheightfive
+{
+    height: 5px;
+}
+.cellheightten
+{
+    height: 10px;
+}
+.redtext
+{
+    color: Red;
+    font-weight: bold;
+}
+.lbltext
+{
+    color: #000000;
+    font-size: 12px;
+    font-weight: normal;
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    line-height: 14px;
+}
+.Extlbltext
+{
+    color: #000000;
+    font-size: 12px;
+    font-weight: normal;
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    line-height: 14px;
+}
+.Headerlbltext
+{
+    color: #000000;
+    font-size: 12px;
+    font-weight: normal;
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    line-height: 14px;
+    text-align: center;
+}
+.boldtext
+{
+    font-weight: bold;
+    color: #000000;
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.txtCurrency
+{
+    text-align: right;
+    font-family: Verdana, Arial, Arial, Sans-Serif;
+    font-size: 11px;
+}
+
+.txtCurrency_Demand
+{
+    text-align: center;
+    background-color: #E5E5F1;
+    font-family: Verdana, Arial, Arial, Sans-Serif;
+    font-size: 11px;
+    border-right-width: 1px;
+    border-right-style: solid;
+    border-right-color: #000000;
+    border-left-width: 1px;
+    border-left-style: solid;
+    border-left-color: #000000;
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    border-bottom-color: #000000;
+    border-top-width: 1px;
+    border-top-style: solid;
+    border-top-color: #000000;
+}
+
+.tbl_Address
+{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+}
+.txt_Bal_Qty
+{
+    background-color: #E4F2FF;
+    color: #000000;
+    text-align: center;
+    border-right-width: 1px;
+    border-right-style: solid;
+    border-right-color: #000000;
+    border-left-width: 1px;
+    border-left-style: solid;
+    border-left-color: #000000;
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    border-bottom-color: #000000;
+    border-top-width: 1px;
+    border-top-style: solid;
+    border-top-color: #000000;
+}
+.txt_Insert_Qty
+{
+    background-color: #E8E8DB;
+    border: groove 1 #792700;
+    font-family: Arial;
+    font-size: 13px;
+    color: #000000;
+    font-weight: bold;
+    height: 20;
+    text-align: right;
+}
+.dg_Item_Cell
+{
+    border-right-width: 1px;
+    border-right-style: solid;
+    border-right-color: #000000;
+    border-left-width: 1px;
+    border-left-style: solid;
+    border-left-color: #000000;
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    border-bottom-color: #000000;
+    border-top-width: 1px;
+    border-top-style: solid;
+    border-top-color: #000000;
+}
+.hr_line
+{
+    color: #800000;
+    width: 90%;
+}
+/* NEW CHANGE */
+.fieldset
+{
+    padding: 2px 15px 2px 15px;
+    border: 1px solid #000066;
+}
+.fieldsetTD
+{
+    padding: 2px;
+}
+.Legend
+{
+    padding: 0.2em 0.5em;
+    border: 1px solid #000066;
+    color: #000066;
+    font-family: tahoma;
+    font-size: 0.7em;
+    font-variant: normal;
+}
+.label
+{
+    float: left;
+    text-align: right;
+    margin-right: 0.5em;
+    display: block;
+    font-family: Tahoma;
+    font-size: 12px;
+    padding-right: 2px;
+}
+
+.labelLeft
+{
+    float: left;
+    text-align: left;
+    margin-left: 0.5em;
+    display: block;
+    font-family: Tahoma;
+    font-size: 12px;
+    padding-left: 2px;
+}
+.labelRight
+{
+    float: right;
+    text-align: right;
+    margin-right: 0.5em;
+    display: block;
+    font-family: Tahoma;
+    font-size: 12px;
+    padding-left: 2px;
+}
+.labelCenter
+{
+    float: none;
+    text-align: center;
+    margin-right: 0.5em;
+    display: block;
+    font-family: Tahoma;
+    font-size: 12px;
+    padding-left: 2px;
+}
+.labelEmphasis
+{
+    width: 50%;
+    text-align: justify;
+    margin-right: 0.5em;
+    display: block;
+    font-family: Tahoma;
+    font-size: 12px;
+    font-variant: small-caps;
+    font-weight: bold;
+    padding-right: 5px;
+}
+.labelDisplay
+{
+    float: left;
+    text-align: left;
+    margin-left: 0.5em;
+    display: block;
+    font-family: Tahoma;
+    font-size: 12px;
+    font-variant: small-caps;
+    font-weight: bold;
+    padding-left: 5px;
+}
+.labelTitle
+{
+    padding: 1px;
+    margin: 1px;
+    border-width: 1px;
+    border-style: solid;
+    float: left;
+    text-align: center;
+    display: block;
+    font-family: Tahoma;
+    font-size: 16px;
+    font-weight: bolder;
+    background-color: #F7F6F3;
+    color: #333333;
+    letter-spacing: 0.3em;
+    word-spacing: 1em;
+}
+.btnGO
+{
+    margin: 5px;
+    border: 1px solid #006;
+    color: #000066;
+    font: bold 84% tahoma;
+    background-color: #E9F4F8;
+    cursor: hand;
+}
+.defInput
+{
+    border-style: solid;
+    border-width: 1px;
+    color: #363;
+    font: 90% 'Arial Unicode MS';
+    border-color: #696 #363 #363 #696;
+    padding: 1px 2px 0px 2px;
+}
+.defLabel
+{
+    color: #363;
+    font: 90% 'Arial Unicode MS';
+    padding: 1px 2px 0px 2px;
+}
+.lnkHov
+{
+    color: #0000FF;
+    font: 13px tahoma;
+}
+.lnkSelect
+{
+    color: #363;
+    font: 13px tahoma;
+    float: left;
+}
+.ExportToExcel
+{
+    width: 16px;
+    height: auto;
+    float: right;
+    background-position: center center;
+    border-right: medium none;
+    border-top: medium none;
+    background-image: url(../Images/excel_small.gif);
+    border-left: medium none;
+    cursor: hand;
+    border-bottom: medium none;
+    border-width: thin;
+    vertical-align: middle;
+    background-repeat: no-repeat;
+    border-color: inherit;
+    background-color: #FF8040;
+}
+.ImageRight
+{
+    float: right;
+    padding-left: 2em;
+}
+.HeaderImg
+{
+    background-color: #E3EBF5;
+}
+.ribbon
+{
+    background-color: #5D7B9D;
+}
+.rightAlign
+{
+    float: right;
+    display: inline;
+}
+.defInputRed
+{
+    border: 1px solid #f21;
+    color: #f21;
+    font: 84% tahoma;
+    padding: 1px 2px 0px 2px;
+}
+.DelBtnRed
+{
+    /*     color: White;     font-weight: bold;     cursor: hand;     text-align: center;     background-color: #993416;     border: groove 1 green;     height: 20px;*/
+    border: 1px solid #f21;
+    color: #f21;
+    font: 84% tahoma;
+    background-color: #fff;
+    height: 24px;
+    cursor: hand;
+}
+.InputSimple
+{
+    color: #363;
+    font: 84% tahoma;
+}
+
+/* Menu */
+
+#menu
+{
+    float: left;
+}
+
+#menu ul
+{
+    margin: 0px;
+    padding: 5px 0px 0px 0px;
+    list-style: none;
+    line-height: normal;
+    z-index :9999999;
+}
+
+#menu li
+{
+    /*float: left;*/ /* comented for menuitems positions issue 29/06/2016*/
+    margin: 0px;
+    font-family: tahoma;
+    font-size: 12px;
+    height: 25px;
+    
+}
+
+#menu a
+{
+    display: inline;
+    width: auto;
+    padding: 6px 20px;
+    text-decoration: none;
+    color: #000;
+}
+
+#menu a:hover
+{
+    text-decoration: underline;
+}
+
+#menu .active
+{
+    background: #5D7B9D;
+}
+
+#menu .active a
+{
+}
+
+
+div.hideSkiplink
+{
+    background-color: #561420;
+    width: 100%;
+    height: 28px;
+}
+
+div.menu
+{
+    padding: 0px 0px 0px 0px;
+}
+# div.menu ul
+{
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+    width: auto;
+}
+div.menu ul li ul
+{
+    background-color: #561420 !important;
+    top: 93% !important;
+}
+
+div.menu ul li a, div.menu ul li a:visited
+{
+    background-color: #561420 !important; /*border-bottom: 1px #4e667d solid;*/
+    color: #dde4ec !important;
+    display: block;
+    line-height: 1.35em;
+    padding: 4px 20px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+div.menu ul li a:hover
+{
+    background-color: #bfcbd6;
+    color: #465c71;
+    text-decoration: none;
+}
+
+div.menu ul li a:active
+{
+    background-color: #465c71;
+    color: #cfdbe6;
+    text-decoration: none;
+}
+
+/*----- Tab Panel CSS ----*/
+
+.tab
+{
+    font-family: verdana,sans-serif;
+    font-size: 14px; /*width: 150px;*/
+    white-space: nowrap;
+    text-align: center;
+    border-style: solid;
+    border-color: black;
+    border-left-width: 1px;
+    border-right-width: 1px;
+    border-top-width: 1px;
+    border-bottom-width: 0px;
+    padding: 5px; /*padding-top: 5px; 	padding-bottom: 5px;*/
+    cursor: hand;
+}
+.tabhold
+{
+    background-color: #F7F6F3;
+    color: #333333;
+}
+.tabfocus
+{
+    background-color: #5D7B9D;
+    color: White;
+}
+.tabcontent
+{
+    /*font-family: sans-serif; 	font-size: 14px; 	width: 400px; 	height: 275px;*/
+    border-style: solid;
+    border-color: black;
+    border-width: 1px;
+    padding-top: 15px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.style2
+{
+    width: 75%;
+}
+.style3
+{
+    width: 25%;
+    height: 44px;
+}
+.style4
+{
+    width: 75%;
+    height: 44px;
+}
+.style5
+{
+    height: 18px;
+}
+.br_table
+{
+    border: 1px outset #000000; /* the following is OPTIONAL, try it to see if it's an effect you want */
+    border-collapse: collapse;
+}
+.br_td
+{
+    border: 1px solid #000000;
+}
+
+/* Frmrenewal.aspx start css */
+/*.Frmrenewal_defInput*/
+.style10 tr td input[type=text]
+{
+    border-left: 1px solid #696;
+    border-right: 1px solid #363;
+    border-top: 1px solid #696;
+    border-bottom: 1px solid #363;
+    color: #363;
+    font: 90% 'Arial Unicode MS';
+    padding: 1px 2px 0px 2px;
+    margin-left: 1px;
+    width: 98%;
+}
+.search_renewal tr td input[type=text]
+{
+    border-left: 1px solid #696;
+    border-right: 1px solid #363;
+    border-top: 1px solid #696;
+    border-bottom: 1px solid #363;
+    color: #363;
+    font: 90% 'Arial Unicode MS';
+    padding: 1px 2px 0px 2px;
+}
+.style10 tr td span, .search_renewal tr td span
+{
+    float: left;
+    margin-right: 0.5em;
+    display: block;
+    font-family: Tahoma;
+    font-size: 12px;
+    padding-right: 2px;
+    margin-left: 0px;
+    height: 14px;
+}
+
+.style15
+{
+    font-weight: bold;
+}
+/* Frmrenewal.aspx end css */

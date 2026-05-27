@@ -1,0 +1,1 @@
+﻿<%@ ServiceHost Language="VB" Debug="true" Service="CMScholarship.get_mysy_stat" CodeBehind="get_mysy_stat.svc.vb" %>

@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2011/08/nuspec.xsd">
+  <metadata>
+    <id>CaptchaGen</id>
+    <version>1.0.0</version>
+    <title>CaptchaGen</title>
+    <authors>vishnuprasadv</authors>
+    <owners>vishnuprasadv</owners>
+    <licenseUrl>https://en.wikipedia.org/wiki/MIT_License</licenseUrl>
+    <projectUrl>https://github.com/vishnuprasadv/CaptchaGen</projectUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description>Captcha generator class library</description>
+    <summary>Generates Audio and image captcha to be used in Applications.</summary>
+    <releaseNotes>Initial version</releaseNotes>
+    <copyright>Copyright 2016</copyright>
+    <tags>Captcha recaptcha audio captcha</tags>
+  </metadata>
+</package>
